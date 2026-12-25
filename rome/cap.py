@@ -1,7 +1,7 @@
 from tn import *
 import sys
 # (point ou x,z ; heure ; k ; fichier ; zoom)
-V=[((-28,0),'jour','r1'),((-28,0),'nuit','r2'),((52,34),'nuit','r3'),((-4,-37),'jour','r4'),((40,-1),'soir','r5'),((-60,52),'nuit','r6'),((66,0),'nuit','r7'),((-20,-37),'nuit','r8')]
+V=[((-39,-6),'jour','r1'),((-39,-6),'nuit','r2'),((-39,136),'jour','r3'),((-114,10),'soir','r5'),((-62,-122),'nuit','r6'),((74,-104),'nuit','r8'),((-62,124),'nuit','r9'),((94,54),'jour','r7')]
 sel=sys.argv[1].split(',') if len(sys.argv)>1 else [v[2] for v in V]
 W,H=1920,1080
 with sync_playwright() as p:
