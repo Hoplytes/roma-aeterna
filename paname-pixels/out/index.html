@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Paname en pixels</title>
+<meta name="claude:search" content="Jeu 2D isométrique en pixel art dans le navigateur : balade à vélo, à pied ou en voiture sur l'île de la Cité et dans le Quartier latin à Paris, vus comme une maquette. Vraies rues, immeubles qui s'effacent, circulation, passants, jour, soir et nuit, pluie et neige, bouquinistes, bateaux-mouches, pigeons, métro, missions des habitants. Prototype d'un quartier.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:VT323;src:url(font/vt323.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Pixelify Sans";src:url(font/pixelify.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--bleu:#1d4e9e;--nuit:#122f63;--vert:#2f6b4f;--creme:#fbf3dc;--rouge:#d3222a;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#20344a;color:var(--nuit);font:400 22px/1.2 VT323,ui-monospace,monospace}
+canvas{image-rendering:pixelated}#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline:0}
+button{font:400 23px/1 VT323,ui-monospace,monospace;min-height:44px;padding:0 14px;border:3px solid var(--nuit);background:var(--creme);color:var(--nuit);cursor:pointer;box-shadow:0 4px 0 var(--nuit)}
+button:hover{background:#fff}button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--nuit)}button:focus-visible{outline:3px solid #ffcf4a;outline-offset:3px}button[aria-pressed=true]{background:var(--bleu);color:#fff}
+.plaque{background:var(--bleu);color:#fff;border:4px solid var(--vert);box-shadow:inset 0 0 0 3px #fff,0 4px 0 #0006;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Paris en vue isométrique"></canvas>
+<style>
+#intro{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:clamp(18px,6vh,64px) 16px clamp(16px,4vh,36px);overflow:auto}
+#intro h1,#map h2{font-family:"Pixelify Sans",VT323,monospace}#intro h1{margin:0;font-size:clamp(40px,8vw,84px);line-height:1;font-weight:700}#intro .plaque{padding:16px clamp(22px,5vw,56px) 20px}#intro .plaque p{margin:0;font-size:24px}
+.carte{width:min(620px,100%);background:var(--creme);border:4px solid var(--nuit);box-shadow:0 6px 0 #0007;padding:18px;display:grid;gap:14px;justify-items:center;text-align:center}.carte p{margin:0;max-width:52ch}
+#go{background:var(--rouge);color:#fff;font-size:36px;min-height:62px;padding:0 34px}#go:disabled{background:#7d8aa3;cursor:progress}.src{font-size:18px;line-height:1.15;color:#465a83}.src a{color:inherit}
+</style>
+<main id="intro"><div class="plaque"><p>Prototype 2D</p><h1>Paname en pixels</h1></div>
+<div class="carte"><p>L'île de la Cité et le Quartier latin en maquette. Huit habitants ont besoin d'un coup de main, et 24 croissants dorés se cachent dans les rues.</p><button id="go" disabled>Chargement…</button>
+<p class="src">Données : IGN BD TOPO et RGE ALTI, Île-de-France Mobilités (Licence Ouverte 2.0), arbres de la Ville de Paris (ODbL), via <a href="https://github.com/DorianG-Epitech/ParisGuessr3JS">ParisGuessr</a>. Voitures, personnages et arbres adaptés de <a href="https://github.com/mrdoob/slop-newyork">Slop New York</a> (MIT). Boutiques et passants inventés.</p></div></main>
+<style>
+#hud{pointer-events:none}#hud>*{position:fixed}#hud button,#stick,#mini{pointer-events:auto}
+#sign{top:14px;left:14px;padding:6px 18px 8px;max-width:min(360px,56vw)}#arr{font-size:19px;line-height:1}#street{font-size:30px;line-height:1}
+#mini{top:14px;right:14px;width:176px;height:132px;border:4px solid var(--creme);box-shadow:0 4px 0 #0006;background:#8fb0cf;cursor:pointer}
+#cmd{top:162px;right:14px;display:grid;gap:10px;justify-items:end}#bas{left:0;right:0;bottom:18px;display:grid;justify-items:center;gap:12px}#modes{display:flex;gap:8px}
+#hint{color:#fff;text-shadow:2px 2px 0 #0009;font-size:22px;text-align:center;transition:opacity .5s}#info{left:16px;bottom:20px;color:#fff;font-size:24px;text-shadow:2px 2px 0 #0009}
+#toast{top:20%;left:50%;transform:translateX(-50%);background:var(--creme);border:3px solid var(--nuit);box-shadow:0 4px 0 #0006;padding:8px 18px;font-size:27px;opacity:0;transition:opacity .25s;text-align:center;max-width:90vw}#toast.on{opacity:1}
+#job,#toast{width:max-content;max-width:min(560px,92vw)}#job{top:14px;left:50%;transform:translateX(-50%);background:var(--rouge);color:#fff;border:3px solid #fff;padding:6px 14px;font-size:24px;text-align:center}
+#stick{display:none;left:24px;bottom:96px;width:128px;height:128px;border-radius:50%;background:#fff4;border:4px solid #fffa;touch-action:none}#stick i{position:absolute;inset:36px;border-radius:50%;background:var(--creme)}
+.touch #stick{display:block}.touch #hint{display:none}
+@media(max-width:700px){#mini{width:116px;height:88px}#cmd{top:116px}#street{font-size:25px}#sign{padding:5px 12px 7px}#modes button{padding:0 12px;font-size:22px}#job{top:auto;bottom:auto;top:290px;font-size:21px;padding:6px 10px}#toast{top:auto;bottom:250px;font-size:23px}#info{bottom:76px;font-size:21px;left:auto;right:16px}}
+</style>
+<div id="hud" hidden><div id="sign" class="plaque"><div id="arr">4e</div><div id="street">Parvis Notre-Dame</div></div><div id="job" hidden></div><canvas id="mini" width="176" height="132" title="Agrandir la carte"></canvas>
+<div id="cmd"><button id="b-h">Jour (T)</button><button id="b-p">Beau temps (N)</button><button id="b-c">Carnet (C)</button><button id="b-s">Son</button></div>
+<div id="suivi" hidden></div><div id="info"></div><div id="toast" role="status"></div><div id="stick"><i></i></div><div id="bas"><button id="act" hidden></button><div id="hint"></div><div id="modes"><button data-m="velo">Vélo</button><button data-m="pied">À pied</button><button data-m="auto">Voiture</button></div></div></div>
+<style>#map{position:fixed;inset:0;background:var(--creme);display:grid;grid-template-rows:auto 1fr}#map header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px}#map h2{margin:0;font-size:26px}#mapc{width:100%;height:100%;cursor:crosshair;min-height:0}</style>
+<section id="map" hidden><header><h2>Où veux-tu aller ?</h2><button id="close">Fermer</button></header><canvas id="mapc"></canvas></section>
+<style>
+#suivi{top:100px;left:14px;display:grid;gap:4px;font-size:22px;line-height:1}#suivi div{background:#122f63e0;color:#fff;padding:6px 12px;width:max-content;max-width:62vw}#act{background:#ffcf33;font-size:27px;min-height:52px}
+#hud #act:hover{background:#ffe07a}.bo{position:fixed;left:50%;transform:translateX(-50%);background:var(--creme);border:4px solid var(--nuit);box-shadow:0 6px 0 #0007;padding:16px 20px;width:min(640px,94vw)}.bo h2{margin:0 0 6px;font-size:30px;font-weight:400;color:var(--bleu)}.bo p{margin:0 0 14px;font-size:26px;line-height:1.1}
+#dial{bottom:24px}#do{display:flex;gap:10px;flex-wrap:wrap}#do.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}#carnet{top:50%;transform:translate(-50%,-50%);max-height:94vh;overflow:auto}#cl{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 18px}#cl li{display:grid;padding:4px 0;border-bottom:2px solid #122f6326;font-size:23px;line-height:1}#cl b{font-weight:400}#cl span{color:#566b95;font-size:20px}#cl .ok span{color:#1f7a4a}#ct{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}#ct button{width:44px;padding:0}#ct button[aria-pressed=true]{outline:4px solid #ffcf33}
+#noir,#flash{position:fixed;inset:0;pointer-events:none;opacity:0}#noir{background:#0a1220;transition:opacity .5s}#noir.on{opacity:1}#flash{background:#fff}#flash.on{animation:fl .6s}@keyframes fl{0%{opacity:.95}100%{opacity:0}}
+@media(max-width:700px){#suivi{top:96px;font-size:19px}#cmd button{font-size:20px;padding:0 10px}#job{top:330px}.bo p{font-size:23px}#act{font-size:23px;position:fixed;right:16px;bottom:112px;max-width:52vw}#bas{gap:8px}}
+</style>
+<section id="dial" class="bo" role="dialog" aria-labelledby="dn" hidden><h2 id="dn"></h2><p id="dt"></p><div id="do"></div></section>
+<section id="carnet" class="bo" role="dialog" aria-label="Carnet" hidden><h2>Carnet</h2><ul id="cl"></ul><p id="cc"></p><p style="margin-bottom:6px">Couleur du vélo</p><div id="ct"></div><button id="fermec">Fermer</button></section>
+<div id="flash"></div><div id="noir"></div>
+<script type="module" src="js/iso.js"></script>
+</body></html>

@@ -1,0 +1,65 @@
+// Monuments modélisés par le code. [bas (x est, y nord), azimut de l'axe, altitude]
+import { GB, S } from './geo.js';
+const GOTH = 29, RED = 30, cs = (x, z, w, h, d) => ({ x, z, w, d, h });
+function eiffel(g, sol) {
+  const Y = [0, 14, 28, 42, 57, 72, 90, 115, 135, 155, 175, 200, 225, 250, 276], W = [62, 53.5, 46, 39.5, 33.5, 28.5, 23.8, 18.8, 15.2, 12.5, 10.4, 8.4, 6.9, 5.8, 5], T = [25, 22, 19.5, 17.5, 16, 14, 12, 10.2, 9.6, 9.6, 10.4, 8.4, 6.9, 5.8, 5];
+  for (const sx of [1, -1]) for (const sz of [1, -1]) for (let i = 0; i < Y.length - 1; i++) {
+    const C = k => { const a = W[k], b = W[k] - T[k], y = Y[k]; return [[a, a], [b, a], [b, b], [a, b]].map(([x, z]) => [x * sx, y, z * sz]); }, A = C(i), B = C(i + 1), n = Math.max(1, Math.round((Y[i + 1] - Y[i]) / T[i] * 1.3));
+    for (let k = 0; k < 4; k++) { const q = (k + 1) % 4; g.quad(A[k], A[q], B[q], B[k], S.LATTICE, 0, 1, 1, [0, 0, 1, 0, 1, n, 0, n]); }
+  }
+  for (const sx of [1, -1]) for (const sz of [1, -1]) { g.box(sx * 49.5, -1, sz * 49.5, 28, 4, 28, 1, 0, S.STONE); sol.push(cs(sx * 48, sz * 48, 28, 40, 28)); }
+  const ring = (y, r, h, st) => { for (const [x, z, w, d] of [[0, r, 2 * r, 5], [0, -r, 2 * r, 5], [r, 0, 5, 2 * r], [-r, 0, 5, 2 * r]]) g.box(x, y, z, w, h, d, 1, 0, st, 0, st, true); };
+  ring(54, 35, 4.5, S.IRON); g.box(0, 57.5, 0, 70, .8, 70, 1, 0, S.IRON, 0, S.IRON, true); ring(58.3, 31, 5, S.GLASS); ring(113, 19.4, 3.5, S.IRON); g.box(0, 115.6, 0, 40, .8, 40, 1, 0, S.IRON, 0, S.IRON, true); ring(116, 15, 4, S.GLASS);
+  g.box(0, 274, 0, 14, 4, 14, 1, 0, S.IRON, 0, S.IRON, true); g.box(0, 278, 0, 9, 6, 9, 1, 0, S.IRON); g.lathe(0, 284, 0, [[4.5, 0], [4, 4], [1.6, 8], [1.2, 18], [.5, 20], [.35, 46], [0, 46]], 8, S.IRON);
+  for (let k = 0; k < 4; k++) { const c = Math.cos(k * Math.PI / 2), s = Math.sin(k * Math.PI / 2), P = (x, y, z) => [x * c - z * s, y, x * s + z * c]; for (let i = 0; i < 28; i++) { const a = Math.PI * i / 28, b = Math.PI * (i + 1) / 28, F = (t, r) => { const y = 14 + Math.sin(t) * r; return P(-Math.cos(t) * r, y, 50 - y * .28); }; g.quad(F(a, 37), F(b, 37), F(b, 41), F(a, 41), S.LATTICE, 0, 1, 1, [0, 0, 1, 0, 1, 1, 0, 1]); } }
+}
+const gable = (g, x, z, w, y0, y1, l, ax, st, end) => { const h = w / 2, L = l / 2, P = (a, y, b) => ax ? [x + a, y, z + b] : [x + b, y, z - a]; g.quad(P(-L, y0, h), P(L, y0, h), P(L, y1, 0), P(-L, y1, 0), st, .3); g.quad(P(L, y0, -h), P(-L, y0, -h), P(-L, y1, 0), P(L, y1, 0), st, .3); g.quad(P(L, y0, h), P(L, y0, -h), P(L, y1, 0), P(L, y1, 0), end, .3); g.quad(P(-L, y0, -h), P(-L, y0, h), P(-L, y1, 0), P(-L, y1, 0), end, .3); };
+function notredame(g, sol) { // axe : x+ = chevet (est)
+  g.box(-2, -1, 0, 108, 11, 42, 1, 0, GOTH, .3, S.SLATE); g.box(0, 9, 0, 104, 12, 28, 1, 0, GOTH, .3, S.SLATE); g.box(0, 20, 0, 100, 13, 14, 1, 0, GOTH, .3); gable(g, 0, 0, 14.6, 33, 44, 100, true, S.SLATE, S.STONE);
+  g.box(6, -1, 0, 14, 34, 48, 1, 0, GOTH, .3); gable(g, 6, 0, 14.6, 33, 44, 48, false, S.SLATE, S.STONE);
+  g.lathe(50, -1, 0, [[21, 0], [21, 11], [14, 12], [14, 21], [7.2, 22], [7.2, 34], [0, 44]], 18, GOTH, .3);
+  for (const s of [1, -1]) { g.box(-57, -1, s * 14, 14, 47, 14.5, 1, 0, S.STONE, .3); g.box(-57, 23, s * 14, 14.3, 17, 8.4, 1, 0, GOTH, .3); g.box(-57, 46, s * 14, 11.5, 23, 11.5, 1, 0, GOTH, .3, S.SLATE); for (const a of [1, -1]) for (const b of [1, -1]) g.box(-57 + a * 5.8, 46, s * 14 + b * 5.8, 2.4, 24.5, 2.4, 1, 0, S.STONE, .3);
+    for (let x = -42; x < 50; x += 7) { if (Math.abs(x - 6) < 9) continue; g.box(x, -1, s * 21, 1.6, 21, 4, 1, 0, S.STONE, .3); g.quad([x - .5, 19, s * 20], [x + .5, 19, s * 20], [x + .5, 30, s * 7], [x - .5, 30, s * 7], S.STONE, .3); g.quad([x - .5, 17, s * 20], [x - .5, 19, s * 20], [x - .5, 30, s * 7], [x - .5, 28, s * 7], S.STONE, .3); g.quad([x + .5, 17, s * 20], [x + .5, 19, s * 20], [x + .5, 30, s * 7], [x + .5, 28, s * 7], S.STONE, .3); } }
+  g.box(-57, -1, 0, 13, 45, 15, 1, 0, S.STONE, .3); for (const z of [-21, -7, 7, 21]) { g.box(-64.6, -1, z, 2.2, 20, 2.4, 1, 0, S.STONE, .2); g.box(-64.4, 19, z, 1.7, 25, 2, 1, 0, S.STONE, .2); }
+  g.box(-64.2, 14.6, 0, 1, .7, 43, 1, 0, S.STONE); g.box(-64.1, 15.3, 0, .7, 4.4, 43, 1, 0, GOTH, .3); g.box(-64, 20, 0, 1.5, 1, 43, 1, 0, S.STONE); g.box(-64, 38, 0, .9, 5.4, 43, 1, 0, GOTH, .3); g.box(-64, 43.5, 0, 1.4, 2, 43, 1, 0, S.STONE);
+  const disc = (x, y, z, r, ax) => { for (let i = 0; i < 24; i++) { const a = i / 24 * 6.2832, b = (i + 1) / 24 * 6.2832, F = (t, q) => ax ? [x, y + Math.sin(t) * q, z + Math.cos(t) * q] : [x + Math.cos(t) * q, y + Math.sin(t) * q, z]; g.quad(F(a, 0), F(a, r), F(b, r), F(b, 0), S.GLASS, i % 2, 3, 3); g.quad(F(a, r), F(a, r + .7), F(b, r + .7), F(b, r), S.STONE, .9); } };
+  disc(-64.1, 30, 0, 4.9, true); disc(6, 25, 24.15, 5.6, false); disc(6, 25, -24.15, 5.6, false);
+  for (const z of [-14, 0, 14]) for (let i = 0; i < 4; i++) { const w = 4 - i * .8, h = 11 - i; g.quad([-64.1 - i * .07, 0, z - w], [-64.1 - i * .07, 0, z + w], [-64.1 - i * .07, h - 4, z + w], [-64.1 - i * .07, h - 4, z - w], i === 3 ? RED : i % 2 ? S.CHIM : S.STONE, i * .2); g.quad([-64.1 - i * .07, h - 4, z - w], [-64.1 - i * .07, h - 4, z + w], [-64.1 - i * .07, h, z], [-64.1 - i * .07, h, z], i === 3 ? S.SLATE : i % 2 ? S.CHIM : S.STONE, i * .2); }
+  g.lathe(6, 40, 0, [[2.6, 0], [2.6, 12], [3, 13], [1.5, 24], [.2, 53], [0, 56]], 8, S.SLATE);
+  sol.push(cs(2, 0, 124, 45, 44));
+}
+function arc(g, sol) { // axe x = Champs-Élysées (traversée), z = largeur
+  const D = 22.2, st = S.WHITE; for (const s of [1, -1]) { // piles percées latéralement
+    for (const a of [1, -1]) { g.box(a * (D / 2 - 3.5), -1, s * 14.9, 7, 30, 15.2, 1, 0, S.STONE, .5); sol.push(cs(a * (D / 2 - 3.5), s * 14.9, 7, 50, 15.2)); g.box(a * (D / 2 + .5), 5, s * 14.9, 1.6, 10, 6.5, 1, 0, st); g.box(a * (D / 2 + .2), -1, s * 14.9, 1.4, 5, 9, 1, 0, S.STONE, .2); }
+    g.box(0, 19, s * 14.9, 9, 10, 15.2, 1, 0, S.STONE, .5, S.STONE, true); }
+  for (let i = 0; i < 16; i++) { const a = Math.PI * i / 16, b = Math.PI * (i + 1) / 16, F = (t, x) => [x, 21.8 + Math.sin(t) * 7.3, -Math.cos(t) * 7.3], T = (t, x) => [x, 29.2, -Math.cos(t) * 7.3]; g.quad(F(a, D / 2), F(b, D / 2), F(b, -D / 2), F(a, -D / 2), S.STONE, .7); for (const s of [1, -1]) g.quad(F(a, s * D / 2), F(b, s * D / 2), T(b, s * D / 2), T(a, s * D / 2), S.STONE, .5); }
+  g.box(0, 29, 0, D, 9, 45, 1, 0, S.STONE, .5, S.STONE, true); g.box(0, 37, 0, D + 2.6, 1.6, 47.6, 1, 0, st, .5, st, true); g.box(0, 34, 0, D + .5, 2.2, 45.5, 1, 0, st); g.box(0, 38.6, 0, D - 1, 9.5, 43.6, 1, 0, S.STONE, .5); g.box(0, 47.6, 0, D + 1, 1.4, 45.6, 1, 0, st, .5, st, true);
+}
+const pyr = (g, x, z, w, h) => { const a = w / 2, c = [[-a, a], [a, a], [a, -a], [-a, -a]]; c.forEach((p, i) => { const q = c[(i + 1) % 4]; g.quad([x + p[0], 0, z + p[1]], [x + q[0], 0, z + q[1]], [x, h, z], [x, h, z], S.GLASS, 0, w, h, [0, 0, w, 0, w / 2, h * 1.2, w / 2, h * 1.2]); }); };
+function pyramide(g, sol) { g.box(0, -1, 0, 37, 1.3, 37, 1, 0, S.STONE, .4); pyr(g, 0, 0, 35.4, 21.6); for (const [x, z] of [[33, 0], [0, 33], [0, -33]]) pyr(g, x, z, 8, 5); sol.push(cs(0, 0, 33, 12, 33)); }
+function sacre(g, sol) { // x+ = nord
+  const w = S.WHITE; g.box(8, -6, 0, 74, 28, 34, 1, 0, GOTH, .3, w); g.box(8, 21, 0, 60, 7, 22, 1, 0, w); g.box(-31, -6, 0, 9, 22, 32, 1, 0, w); g.box(-35.9, 15.2, 0, 1.4, 1.2, 33.5, 1, 0, w, .3, w, true); g.box(-35.6, 11.6, 0, .8, .5, 32.6, 1, 0, w); for (const z of [-15.4, -5, 5, 15.4]) g.box(-36, -1, z, 1.4, 12.4, 1.7, 1, 0, w); for (const z of [-10, 0, 10]) { const A = (t, r) => [-35.7, 6 + Math.sin(t) * r, z + Math.cos(t) * r]; g.quad([-35.7, 0, z - 3.3], [-35.7, 0, z + 3.3], [-35.7, 6, z + 3.3], [-35.7, 6, z - 3.3], S.SLATE); for (let i = 0; i < 12; i++) { const a = Math.PI * i / 12, b = Math.PI * (i + 1) / 12, M = (t, r) => [-35.9, A(t, r)[1], A(t, r)[2]]; g.quad(A(a, 0), A(a, 3.3), A(b, 3.3), A(b, 0), S.SLATE); g.quad(M(a, 3.3), M(a, 4), M(b, 4), M(b, 3.3), S.STONE); } } gable(g, -29, 0, 14, 22, 30, 8, true, w, w);
+  const dome = (x, z, r, y, k) => g.lathe(x, y, z, [[r, 0], [r, r * 1.25 * k], [r * 1.12, r * 1.3 * k], [r * 1.02, r * 1.6 * k], [r * .97, r * 2.1 * k], [r * .82, r * 2.7 * k], [r * .55, r * 3.25 * k], [r * .26, r * 3.6 * k], [r * .24, r * 4.2 * k], [r * .3, r * 4.3 * k], [0, r * 4.9 * k]], 24, w);
+  dome(4, 0, 9.4, 28, 1.15); for (const a of [1, -1]) for (const b of [1, -1]) dome(4 + a * 15, b * 13.5, 4.1, 22, 1.05);
+  g.box(58, -6, 0, 11, 62, 11, 1, 0, GOTH, .3, w); dome(58, 0, 4.8, 56, .95); for (let i = 0; i < 12; i++) g.box(-37 - i * 1.4, -1 - i * .75, 0, 1.4, .8, 38, 1, 0, w); sol.push(cs(12, 0, 92, 30, 34));
+}
+const colonnade = (g, r, y, h, n, st) => { for (let i = 0; i < n; i++) { const a = i / n * 6.2832; g.lathe(Math.cos(a) * r, y, Math.sin(a) * r, [[.85, 0], [.75, h]], 7, st); } };
+function pantheon(g) { const w = S.STONE; g.lathe(0, 20, 0, [[17, 0], [17, 9], [13, 9.2], [13, 26], [17.4, 26.2], [17.4, 28], [12.6, 28.2], [12.6, 34], [13.2, 34.4]], 32, w, .5); colonnade(g, 15.8, 29, 17, 32, w); g.lathe(0, 54.4, 0, [[12.8, 0], [12, 5], [9.6, 10], [6, 13.6], [2.8, 15.4], [2.8, 22], [3.3, 22.4], [1.6, 25.4], [.2, 28], [0, 32]], 32, S.SLATE, .4); }
+function invalides(g) { const w = S.STONE; g.lathe(0, 22, 0, [[15, 0], [15, 10], [13.4, 10.2], [13.4, 26], [15, 26.5], [13, 27], [13, 36], [14, 36.4]], 32, w, .3); colonnade(g, 14.6, 32, 15, 24, w); g.lathe(0, 58.4, 0, [[13.4, 0], [12.9, 6], [10.8, 12], [7.2, 16.6], [3.4, 19], [3.2, 19.4], [3.2, 27], [3.6, 27.4], [1.8, 30], [.4, 46], [0, 48]], 32, S.GOLD); for (let i = 0; i < 12; i++) { const a = i / 12 * 6.2832, c = Math.cos(a), s = Math.sin(a); g.quad([c * 13.5 - s * .5, 58.5, s * 13.5 + c * .5], [c * 13.5 + s * .5, 58.5, s * 13.5 - c * .5], [c * 11 + s * .4, 70.4, s * 11 - c * .4], [c * 11 - s * .4, 70.4, s * 11 + c * .4], S.SLATE); } }
+function opera(g) { g.lathe(0, 30, 0, [[18, 0], [18, 5], [16.5, 6], [14.5, 12], [9.5, 17], [3, 19.5], [2.6, 23], [0, 25]], 32, S.COPPER); }
+function obelisque(g, sol) { g.box(0, -.5, 0, 9, 2, 9, 1, 0, S.STONE); g.box(0, 1.5, 0, 4, 6, 4, 1, 0, S.STONE, .4); const P = (a, y, r) => [Math.cos(a) * r, y, Math.sin(a) * r]; for (let i = 0; i < 4; i++) { const a = -i * Math.PI / 2, b = a - Math.PI / 2; g.quad(P(a, 7.5, 1.7), P(b, 7.5, 1.7), P(b, 28, 1.1), P(a, 28, 1.1), S.CHIM, .4); g.quad(P(a, 28, 1.1), P(b, 28, 1.1), [0, 30.6, 0], [0, 30.6, 0], S.GOLD); } sol.push(cs(0, 0, 9, 30, 9)); }
+function colonne(st, h, top) { return (g, sol) => { g.box(0, -1, 0, 8, 6, 8, 1, 0, S.STONE, .4); g.lathe(0, 5, 0, [[2.6, 0], [2, .8], [1.85, h - 10], [2.6, h - 9], [2.6, h - 8], [1.2, h - 8], [1.1, h - 5]], 20, st); g.lathe(0, h, 0, [[.9, 0], [.6, 2], [.7, 3], [.3, 4], [0, 4.6]], 8, top); sol.push(cs(0, 0, 8, h, 8)); }; }
+function moulin(g) { g.lathe(0, 0, 0, [[5, 0], [4.2, 13], [4.6, 13.2], [3.6, 16], [0, 19]], 16, RED); for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2 + .5, c = Math.cos(a), s = Math.sin(a), P = (r, w) => [c * r - s * w, 14 + s * r + c * w, 5.6]; g.quad(P(0, -.25), P(10, -.25), P(10, 1.7), P(0, 1.7), S.LATTICE, 0, 1, 1, [0, 0, 0, 6, 1, 6, 1, 0]); } }
+function republique(g, sol) { g.lathe(0, 0, 0, [[9, 0], [9, 1.2], [5, 1.3], [4.4, 8], [2.4, 9], [2.2, 15], [2.8, 15.4]], 24, S.STONE, .4); g.lathe(0, 15.4, 0, [[1.5, 0], [1.2, 4], [1.4, 6], [.6, 8], [.7, 9], [0, 10]], 10, S.COPPER); sol.push(cs(0, 0, 9, 25, 9)); }
+// n : nom, x/y : repère local en mètres, b : azimut de l'axe x local, h : altitude, f : modèle, v : point d'arrivée conseillé [distance, azimut]
+export const PLACES = [
+  { n: 'Notre-Dame', x: 9495, y: 4439, b: 115, h: 34, f: notredame, v: [105, 295] }, { n: 'Tour Eiffel', x: 5438, y: 5056, b: 45, h: 33.9, f: eiffel, v: [260, 135] },
+  { n: 'Arc de Triomphe', x: 5492, y: 6781, b: 116, h: 58.6, f: arc, v: [170, 116] }, { n: 'Sacré-Cœur', x: 9023, y: 8181, b: 356, h: 124, f: sacre, v: [105, 176] },
+  { n: 'Pyramide du Louvre', x: 8474, y: 5336, b: 112, h: 34.1, f: pyramide, v: [75, 292] }, { n: 'Panthéon', x: 9216, y: 3682, b: 109, h: 58.4, f: pantheon, v: [130, 289] },
+  { n: 'Invalides', x: 6757, y: 4685, b: 3, h: 38.6, f: invalides, v: [130, 183] }, { n: 'Opéra Garnier', x: 8180, y: 6562, b: 345, h: 35.6, f: opera, v: [150, 165] },
+  { n: 'Place de la Concorde', x: 7398, y: 5841, b: 27, h: 0, f: obelisque, v: [60, 300] }, { n: 'Colonne Vendôme', x: 8010, y: 6061, b: 27, h: 0, f: colonne(S.IRON, 40, S.IRON), v: [45, 200] },
+  { n: 'Place de la Bastille', x: 10909, y: 4438, b: 0, h: 0, f: colonne(S.COPPER, 45, S.GOLD), v: [70, 270] }, { n: 'Place de la République', x: 10534, y: 6046, b: 170, h: 0, f: republique, v: [60, 200] },
+  { n: 'Moulin Rouge', x: 8234, y: 7909, b: 180, h: 0, f: moulin, v: [35, 170] }, { n: 'Centre Pompidou', x: 9689, y: 5272, v: [95, 270] }, { n: 'Tour Montparnasse', x: 7438, y: 3243, v: [190, 20] },
+  { n: 'Canal Saint-Martin', x: 10665, y: 6473 }, { n: 'Place des Vosges', x: 10646, y: 4716 }, { n: 'Jardin du Luxembourg', x: 8559, y: 3766 }, { n: 'Butte-aux-Cailles', x: 9540, y: 1612 }, { n: 'Buttes-Chaumont', x: 11934, y: 7364 },
+];
+export function buildLandmark(p) { const g = new GB(8000), sol = []; p.f(g, sol); return { geo: g.done(), sol }; }

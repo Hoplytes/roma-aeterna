@@ -1,0 +1,31 @@
+// Tous les sons sont fabriqués en direct (aucun fichier audio).
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+// petite valse musette originale : [demi-tons depuis la3, durée en croches]
+const VALSE = [[0, 2], [3, 1], [7, 3], [8, 1], [7, 1], [5, 1], [3, 3], [2, 2], [5, 1], [8, 3], [7, 1], [5, 1], [2, 1], [3, 3], [5, 2], [8, 1], [12, 3], [10, 1], [8, 1], [5, 1], [7, 3], [3, 1], [2, 1], [-1, 1], [2, 1], [5, 1], [8, 1], [7, 3], [0, 3]], BASSE = [[-24, 0, 3], [-24, 0, 3], [-24, 0, 3], [-17, 2, 5], [-17, 2, 5], [-17, 2, 5], [-24, 0, 3], [-19, 5, 8], [-19, 5, 8], [-24, 0, 3], [-24, 0, 3], [-17, 2, 5], [-24, 0, 3], [-24, 0, 3]];
+export const son = {
+  on: true, x: null,
+  init() {
+    if (this.x) return; try {
+      const a = this.x = new AudioContext(), m = this.m = a.createGain(); m.gain.value = this.on ? .55 : 0; const cp = a.createDynamicsCompressor(); m.connect(cp).connect(a.destination);
+      const b = this.b = a.createBuffer(1, a.sampleRate * 2, a.sampleRate), d = b.getChannelData(0); let l = 0; for (let i = 0; i < d.length; i++) { l = l * .97 + (Math.random() * 2 - 1) * .03; d[i] = l * 6; }
+      const w = this.w = a.createBuffer(1, a.sampleRate * 2, a.sampleRate), e = w.getChannelData(0); for (let i = 0; i < e.length; i++) e[i] = Math.random() * 2 - 1;
+      const loop = (u, f, q, t) => { const s = a.createBufferSource(), g = a.createGain(), k = a.createBiquadFilter(); s.buffer = u; s.loop = true; k.type = t; k.frequency.value = f; k.Q.value = q; g.gain.value = 0; s.connect(k).connect(g).connect(m); s.start(); return { g: g.gain, f: k.frequency }; };
+      this.ville = loop(b, 300, .4, 'lowpass'); this.vent = loop(b, 900, .5, 'bandpass'); this.pluie = loop(w, 5200, .4, 'bandpass'); this.eau = loop(b, 620, .7, 'bandpass'); this.foule = loop(b, 480, 2.2, 'bandpass');
+      const o = a.createOscillator(), og = a.createGain(), of = a.createBiquadFilter(); o.type = 'sawtooth'; o.frequency.value = 40; of.type = 'lowpass'; of.frequency.value = 260; og.gain.value = 0; o.connect(of).connect(og).connect(m); o.start(); this.mot = { g: og.gain, f: o.frequency };
+      this.acc = a.createGain(); this.acc.gain.value = 0; const lp = a.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600; this.acc.connect(lp).connect(m); this.next = 0; this.i = 0; this.beat = 0;
+    } catch { this.x = null; }
+  },
+  regle(v) { this.on = v; if (this.x) { this.m.gain.setTargetAtTime(v ? .55 : 0, this.x.currentTime, .05); this.x.resume(); } },
+  bip(f, d, g, type = 'sine', to, q = 0, out) { if (!this.x || !this.on) return; const a = this.x, o = a.createOscillator(), k = a.createGain(), t = a.currentTime + q; o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d); k.gain.setValueAtTime(g, t); k.gain.exponentialRampToValueAtTime(.0008, t + d); o.connect(k).connect(out || this.m); o.start(t); o.stop(t + d); },
+  bruit(f, d, g, q = 0) { if (!this.x || !this.on) return; const a = this.x, s = a.createBufferSource(), k = a.createGain(), b = a.createBiquadFilter(), t = a.currentTime + q; s.buffer = this.w; b.type = 'bandpass'; b.frequency.value = f; k.gain.setValueAtTime(g, t); k.gain.exponentialRampToValueAtTime(.0008, t + d); s.connect(b).connect(k).connect(this.m); s.start(t, Math.random()); s.stop(t + d); },
+  sonnette() { for (const q of [0, .13]) { this.bip(2350, .5, .15, 'sine', 0, q); this.bip(3570, .4, .06, 'sine', 0, q); } }, klaxon() { this.bip(392, .32, .09, 'square'); this.bip(494, .32, .09, 'square'); },
+  gagne() { [523, 659, 784, 1047].forEach((f, i) => this.bip(f, .35, .12, 'triangle', 0, i * .09)); }, prend() { this.bip(880, .12, .1, 'triangle'); this.bip(1320, .2, .1, 'triangle', 0, .07); }, plouf() { this.bruit(700, .5, .5); this.bip(420, .35, .15, 'triangle', 80); }, photo() { this.bruit(3500, .05, .5); this.bruit(2200, .07, .4, .09); }, miaou() { this.bip(620, .16, .09, 'sawtooth', 900); this.bip(900, .34, .08, 'sawtooth', 480, .16); }, envol() { for (let i = 0; i < 9; i++) this.bruit(1300 + i * 90, .05, .16 - i * .014, i * .06); }, parle() { for (let i = 0; i < 4; i++) this.bip(260 + Math.random() * 160, .06, .05, 'square', 0, i * .075); },
+  metro() { this.bruit(160, 1.5, 1.2); [784, 659, 523].forEach((f, i) => this.bip(f, .3, .1, 'triangle', 0, i * .16)); }, corne() { for (const f of [147, 185]) this.bip(f, 1.3, .07, 'sawtooth'); }, fusee(v) { this.bip(500, .5, .03 * v, 'sine', 1500); this.bruit(260, .9, 1.1 * v, .7); this.bruit(3800, .7, .12 * v, .95); },
+  cloche(v, q = 0) { for (const [r, d, g] of [[1, 4.5, .16], [2.02, 3, .09], [2.42, 2.4, .07], [3.01, 1.8, .05], [4.1, 1, .03]]) this.bip(164 * r, d, g * v, 'sine', 0, q); },
+  // e : { v, m (mode), eau, foule, pluie, neige, musique (0-1) }
+  tick(dt, e) {
+    if (!this.x) return; const t = this.x.currentTime, s = (p, v) => p.setTargetAtTime(v, t, .15), v = Math.abs(e.v), calme = e.neige ? .45 : 1; s(this.ville.g, .11 * calme); s(this.vent.g, clamp(v / 45, 0, .3) * .6); s(this.vent.f, 500 + v * 40); s(this.pluie.g, e.pluie ? .05 : 0); s(this.eau.g, .16 * e.eau); s(this.foule.g, .3 * e.foule * calme); s(this.mot.g, e.m === 'auto' ? .1 : 0); s(this.mot.f, 38 + (v % 9) * 7 + v);
+    if (e.m === 'velo' && v > 1 && !e.pousse) { this.tk = (this.tk || 0) - dt * v * 3.2; if (this.tk <= 0) { this.tk = 1; this.bip(2600, .012, .04, 'square'); } } if (e.m === 'pied' && v > .5) { this.pa = (this.pa || 0) - dt * v; if (this.pa <= 0) { this.pa = .85; this.bruit(e.neige ? 2400 : 320, e.neige ? .09 : .05, e.neige ? .16 : .45); } }
+    s(this.acc.gain, e.musique * .55); if (e.musique > .01 && this.on) { if (this.next < t) this.next = t + .05; while (this.next < t + .25) { const q = this.next - t, C = .21, [n, d] = VALSE[this.i % VALSE.length]; for (const x of [-5, 5]) this.bip(220 * 2 ** (n / 12) * 2 ** (x / 1200) * 2, d * C * 1.05, .07, 'sawtooth', 0, q, this.acc); for (let j = 0; j < d; j++) { const b = this.beat + j, m = BASSE[(b / 6 | 0) % BASSE.length]; if (b % 2 === 0) { const c = (b % 6) / 2; if (!c) this.bip(220 * 2 ** (m[0] / 12), .3, .12, 'triangle', 0, q + j * C, this.acc); else for (const h of [m[1], m[2]]) this.bip(220 * 2 ** (h / 12), .13, .035, 'sawtooth', 0, q + j * C, this.acc); } } this.beat += d; this.next += d * C; this.i++; if (this.i % VALSE.length === 0) this.beat = 0; } }
+  },
+};

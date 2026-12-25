@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Balade dans Paris</title>
+<meta name="claude:search" content="Jeu 3D en monde ouvert dans le navigateur : tout Paris à explorer à vélo, à pied, en voiture ou en hélicoptère, avec les vraies rues, les vrais bâtiments, la Seine, les ponts, les arbres et les monuments. Carte de téléportation, heure du jour réglable, lieux à découvrir et livraisons de baguettes. Dans l'esprit de Slop New York.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bleu:#1d4e9e;--nuit:#122f63;--vert:#2f6b4f;--creme:#fbf7ea;--rouge:#d3222a;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#8fb0cf;color:var(--nuit);font:16px/1.45 Barlow,system-ui,sans-serif}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:grab}
+button{font:600 17px/1 "Barlow Condensed",sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:var(--creme);color:var(--nuit);cursor:pointer}
+button:hover{background:#fff}button:focus-visible,input:focus-visible{outline:3px solid #ffd35a;outline-offset:2px}
+.plaque{background:var(--bleu);color:#fff;border:3px solid var(--vert);box-shadow:inset 0 0 0 2px #fff,0 3px 14px #0005;border-radius:5px;text-align:center;font-family:"Barlow Condensed",sans-serif;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Vue 3D de Paris"></canvas>
+<style>
+#intro{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:clamp(20px,5vh,52px) 16px clamp(14px,3vh,28px);transition:opacity .6s;pointer-events:none;overflow:auto}
+#intro.off{opacity:0}#intro>*{pointer-events:auto}
+#intro .plaque{padding:16px clamp(24px,5vw,54px) 20px;border-width:5px}
+#intro h1{margin:0;font-size:clamp(38px,7vw,68px);line-height:1;font-weight:600}#intro .plaque p{margin:0 0 6px;font-size:20px}
+.depart{width:min(760px,100%);display:grid;gap:12px;justify-items:center;background:var(--creme);border-radius:8px;padding:18px 18px 14px;box-shadow:0 8px 34px #0004}
+.depart p{margin:0;text-align:center;max-width:56ch}
+#go{background:var(--rouge);color:#fff;font-size:26px;min-height:58px;min-width:min(300px,100%);position:relative;overflow:hidden}#go:disabled{background:#7d8aa3;cursor:progress}
+#bar{position:absolute;left:0;bottom:0;height:5px;width:0;background:#ffd35a;transition:width .4s}
+.lieux{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.lieux button{background:#fff;box-shadow:inset 0 0 0 1.5px var(--bleu)}#intro:not(.ready) .lieux button{opacity:.5;pointer-events:none}
+.src{font-size:13px;line-height:1.35;color:#44547a}.src a{color:inherit}
+</style>
+<main id="intro"><div class="plaque"><p>20 arrondissements</p><h1>Balade dans Paris</h1></div>
+<div class="depart"><p>Tout Paris, avec ses vraies rues et ses vrais bâtiments. Pars à vélo du parvis de Notre-Dame, puis change de véhicule quand tu veux.</p>
+<button id="go" disabled>La ville se construit…<span id="bar"></span></button><p id="load"></p>
+<button data-options>Options graphiques</button>
+<div class="lieux"><button data-go="Tour Eiffel">Tour Eiffel</button><button data-go="Sacré-Cœur">Montmartre</button><button data-go="Arc de Triomphe">Champs-Élysées</button><button data-go="Pyramide du Louvre">Louvre</button><button data-go="Butte-aux-Cailles">Butte-aux-Cailles</button></div>
+<p class="src">Données : IGN BD TOPO et RGE ALTI, Île-de-France Mobilités (Licence Ouverte 2.0), arbres de la Ville de Paris (ODbL), via <a href="https://github.com/DorianG-Epitech/ParisGuessr3JS">ParisGuessr</a>. Façades, boutiques et passants sont inventés. Voitures, personnages et arbres adaptés de <a href="https://github.com/mrdoob/slop-newyork">Slop New York</a> de mrdoob (licence MIT).</p></div></main>
+<style>
+#hud{opacity:0;transition:opacity .5s;pointer-events:none}.play #hud{opacity:1}#hud>*{position:fixed}.play #hud button,.play #hud input,.play #mini,.play #stick{pointer-events:auto}
+#sign{top:14px;left:14px;padding:7px 18px 9px;min-width:150px;max-width:min(330px,52vw)}#arr{font-size:15px;line-height:1.1}#street{font-size:23px;line-height:1.08}
+#right{top:14px;right:14px;display:grid;gap:8px;justify-items:end}#mini{width:168px;height:168px;border-radius:50%;border:4px solid var(--creme);box-shadow:0 3px 14px #0005;cursor:pointer;background:#cbc6ba}
+#time{display:flex;align-items:center;gap:8px;background:var(--creme);border-radius:4px;padding:0 10px;height:44px;font:600 16px "Barlow Condensed",sans-serif}#time input{width:92px;accent-color:var(--rouge)}#clock{min-width:48px;text-align:right}
+.col{display:flex;gap:8px}
+#bas{left:0;right:0;bottom:14px;display:grid;justify-items:center;gap:8px}#modes{display:flex;gap:4px;background:var(--creme);padding:4px;border-radius:6px;box-shadow:0 3px 14px #0004}#modes button{background:none}#modes button[aria-pressed=true]{background:var(--bleu);color:#fff}#modes small{font-size:13px;opacity:.65;margin-right:5px}
+#hint{color:#fff;font-weight:500;font-size:15px;text-shadow:0 1px 4px #000b;text-align:center;transition:opacity .6s}#hint:empty{display:none}
+#speed{left:14px;bottom:18px;color:#fff;font:600 30px/1 "Barlow Condensed",sans-serif;text-shadow:0 1px 6px #000a}#count{left:14px;bottom:54px;color:#fff;font:600 17px "Barlow Condensed",sans-serif;text-shadow:0 1px 5px #000a}
+#toast{top:22%;left:50%;transform:translate(-50%,-8px);background:var(--creme);padding:11px 20px;border-radius:5px;font:600 21px/1.2 "Barlow Condensed",sans-serif;opacity:0;transition:.3s;box-shadow:0 4px 18px #0004;max-width:88vw;text-align:center}#toast.on{opacity:1;transform:translate(-50%,0)}
+#job{top:14px;left:50%;transform:translateX(-50%);background:var(--rouge);color:#fff;border-radius:4px;padding:10px 16px;font:600 18px/1.1 "Barlow Condensed",sans-serif;text-align:center}
+#stick{display:none;left:22px;bottom:92px;width:124px;height:124px;border-radius:50%;background:#fff4;border:2px solid #fff9;touch-action:none}#stick i{position:absolute;inset:34px;border-radius:50%;background:var(--creme)}#pads{display:none;right:18px;bottom:96px;gap:10px}#pads button{width:66px;height:66px;border-radius:50%;padding:0;touch-action:none;background:#fbf7eadd}
+.touch #stick{display:block}.touch #pads{display:grid}body:not([data-mode=heli]) [data-b=down]{display:none}
+#map{position:fixed;inset:0;background:var(--creme);display:grid;grid-template-rows:auto 1fr}#map header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px}#map h2{margin:0;font:600 26px/1.1 "Barlow Condensed",sans-serif}#map p{margin:0;font-size:15px}#map div{position:relative;overflow:hidden}#mapc{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#veil{position:fixed;inset:0;background:var(--bleu);opacity:0;pointer-events:none;transition:opacity .25s;display:grid;place-items:center;color:#fff;font:600 30px "Barlow Condensed",sans-serif}#veil.on{opacity:1}
+@media(max-width:700px){#mini{width:112px;height:112px}#street{font-size:19px}#sign{min-width:0;padding:6px 12px 8px}#modes small{display:none}#modes button{padding:0 11px;font-size:16px}#job{top:auto;bottom:240px}#speed{bottom:226px;font-size:24px}#count{display:none}.col button{padding:0 11px;font-size:16px}#time input{width:62px}.depart{padding:14px 12px}}
+@media(max-height:520px){#mini{width:92px;height:92px}#hint,#count{display:none}#speed{bottom:auto;top:84px;font-size:22px}#stick{bottom:22px}#pads{bottom:22px;grid-auto-flow:column}#intro{justify-content:flex-start;gap:12px}}
+</style>
+<div id="hud"><div id="sign" class="plaque"><div id="arr">Paris</div><div id="street">Parvis Notre-Dame</div></div><div id="job" hidden></div>
+<div id="right"><canvas id="mini" width="200" height="200" title="Ouvrir la carte"></canvas><label id="time"><input id="hour" type="range" min="5" max="24" step="0.1" value="10.5" aria-label="Heure du jour"><span id="clock"></span></label><div class="col"><button id="mapb">Carte (M)</button><button id="liv">Livrer (B)</button></div><div class="col"><button data-options>Options (O)</button><button id="snd">Couper le son</button></div></div>
+<div id="count"></div><div id="speed"></div><div id="fps" hidden></div><div id="toast" role="status"></div><div id="stick"><i></i></div><div id="pads"><button data-b="run">Vite</button><button data-b="jump">Haut</button><button data-b="down">Bas</button></div>
+<div id="bas"><div id="hint"></div><div id="modes"><button data-m="velo"><small>1</small>Vélo</button><button data-m="pied"><small>2</small>À pied</button><button data-m="auto"><small>3</small>Voiture</button><button data-m="heli"><small>4</small>Hélico</button></div></div></div>
+<div id="veil">En route…</div>
+<section id="map" hidden aria-label="Carte de Paris"><header><div><h2>Où veux-tu aller ?</h2><p>Touche un lieu ou n'importe quelle rue. Molette ou pincement pour zoomer.</p></div><button id="close">Fermer</button></header><div><canvas id="mapc"></canvas></div></section>
+<style>
+#fps{left:14px;top:92px;color:#fff;font:600 17px/1 "Barlow Condensed",sans-serif;text-shadow:0 1px 5px #000a}
+#options{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--creme);box-shadow:-6px 0 30px #0005;overflow-y:auto;padding:16px 20px 24px;overscroll-behavior:contain}
+#options header{display:flex;justify-content:space-between;align-items:center;gap:12px}#options h2{margin:0;font:600 30px/1.1 "Barlow Condensed",sans-serif}#options h3{margin:22px 0 4px;font:600 20px/1.2 "Barlow Condensed",sans-serif}
+#options header button{background:#fff;box-shadow:inset 0 0 0 1.5px var(--bleu)}#o-live{margin:4px 0 14px;min-height:1.45em;font-variant-numeric:tabular-nums}
+#options fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:6px}#options legend{font:600 20px/1.2 "Barlow Condensed",sans-serif;padding:0 0 8px}
+.pre{position:relative;grid-column:span 2}.pre:nth-of-type(1){grid-column:span 6}.pre:nth-of-type(n+2){grid-column:span 3}.pre input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.pre span{display:grid;place-items:center;min-height:46px;background:#fff;border-radius:4px;box-shadow:inset 0 0 0 1.5px #1d4e9e66;font:600 18px/1.1 "Barlow Condensed",sans-serif}.pre input:checked+span{background:var(--bleu);color:#fff}.pre input:focus-visible+span{outline:3px solid #ffd35a;outline-offset:2px}
+.note{margin:10px 0 0;font-size:14.5px;line-height:1.4}
+.ligne{display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:12px;align-items:center;min-height:52px;padding:6px 0;border-bottom:1px solid #122f6322}.ligne small{display:block;font-size:13.5px;line-height:1.3;color:#44547a}
+.ligne select{font:500 16px Barlow,sans-serif;color:inherit;min-height:44px;width:100%;padding:0 8px;border:1.5px solid #1d4e9e88;border-radius:4px;background:#fff}.ligne select:focus-visible{outline:3px solid #ffd35a;outline-offset:2px}.ligne input[type=range]{width:100%;height:44px;accent-color:var(--rouge)}.ligne input[type=checkbox]{width:24px;height:24px;justify-self:end;accent-color:var(--bleu)}
+@media(max-width:700px){#fps{top:78px}.ligne{grid-template-columns:minmax(0,1fr) 140px}}
+</style>
+<section id="options" hidden role="dialog" aria-label="Options graphiques"><header><h2>Options graphiques</h2><button id="o-close">Fermer</button></header>
+<p id="o-live" aria-live="off"></p>
+<fieldset><legend>Qualité</legend><label class="pre"><input type="radio" name="preset" value="auto"><span>Automatique</span></label><label class="pre"><input type="radio" name="preset" value="bas"><span>Bas</span></label><label class="pre"><input type="radio" name="preset" value="moyen"><span>Moyen</span></label><label class="pre"><input type="radio" name="preset" value="eleve"><span>Élevé</span></label><label class="pre"><input type="radio" name="preset" value="ultra"><span>Ultra</span></label></fieldset>
+<p class="note" id="o-auto"></p><p class="note" id="o-perso" hidden>Réglages personnalisés. Choisis un niveau ci-dessus pour repartir de zéro.</p>
+<h3>Météo</h3>
+<label class="ligne" for="o-meteo"><span>Temps qu'il fait<small>Touche N pour changer en jeu</small></span><select id="o-meteo"><option value="soleil">Soleil</option><option value="couvert">Couvert</option><option value="pluie">Pluie</option><option value="neige">Neige</option></select></label>
+<h3>Réglages fins</h3>
+<label class="ligne" for="o-res"><span>Résolution <b id="o-resv"></b><small>Le plus gros effet sur la fluidité</small></span><input id="o-res" type="range" min="40" max="200" step="5"></label>
+<label class="ligne" for="o-sh"><span>Ombres</span><select id="o-sh"><option value="0">Désactivées</option><option value="1024">Basses</option><option value="2048">Moyennes</option><option value="4096">Élevées</option><option value="8192">Ultra</option></select></label><label class="ligne" for="o-dist"><span>Distance de détail<small>Au-delà, les immeubles sont simplifiés</small></span><select id="o-dist"><option value="350">Courte</option><option value="480">Moyenne</option><option value="620">Longue</option><option value="1100">Très longue</option></select></label><label class="ligne" for="o-trees"><span>Arbres</span><select id="o-trees"><option value="0">Simples</option><option value="1">Moyens</option><option value="2">Détaillés</option><option value="3">Très détaillés</option></select></label><label class="ligne" for="o-life"><span>Passants et voitures</span><select id="o-life"><option value="0">Aucun</option><option value="0.35">Peu</option><option value="0.65">Moyen</option><option value="1">Beaucoup</option><option value="1.35">Foule</option></select></label><label class="ligne" for="o-aa"><span>Lissage des contours</span><select id="o-aa"><option value="0">Désactivé</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></label><label class="ligne" for="o-ao"><span>Ombres de contact<small>Assombrit les coins et le dessous des objets</small></span><select id="o-ao"><option value="0">Désactivées</option><option value="14">Normales</option><option value="28">Fines</option></select></label><label class="ligne" for="o-bloom"><span>Halo des lumières</span><select id="o-bloom"><option value="0">Désactivé</option><option value="1">Activé</option></select></label>
+<label class="ligne" for="o-det"><span>Relief des façades<small>Encadrements et moulures en volume</small></span><select id="o-det"><option value="0">Simple</option><option value="1">3D</option></select></label><label class="ligne" for="o-refl"><span>Reflets dans la Seine</span><select id="o-refl"><option value="0">Simples</option><option value="1">Ville entière</option></select></label><label class="ligne" for="o-fx"><span>Rayons et sol mouillé</span><select id="o-fx"><option value="0">Désactivés</option><option value="1">Activés</option></select></label>
+<label class="ligne" for="o-fps"><span>Afficher les images par seconde</span><input id="o-fps" type="checkbox"></label>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+<script type="module" src="js/main.js"></script>
+</body></html>

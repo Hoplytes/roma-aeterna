@@ -1,0 +1,9 @@
+// Rome 2026, maquette : une foule qui se promène, sans histoire.
+export function creeQuetes(J, E) {
+  const { p, pts } = J, rnd = (() => { let s = 9; return () => (s = s * 16807 % 2147483647) / 2147483647; })();
+  const G = ['r_citoyen', 'r_citoyenne', 'matrona', 'senateur', 'r_marchande', 'r_philosophe', 'salarie_', 'tribun', 'r_pretresse', 'imper', 'androide', 'r_enfant', 'r_ariane', 'cadre', 'encapuche', 'r_marchand', 'r_acteur', 'r_fillette'].filter(n => n !== 'salarie_');
+  const met = (n, x0, z0, x1, z1, l = G) => { for (let i = 0; i < n; i++) { const x = x0 + rnd() * (x1 - x0), z = z0 + rnd() * (z1 - z0); if (!J.atteint(x, z)) continue; const s = l[rnd() * l.length | 0]; J.ajoute({ s, n: 'un Romain', x, z, a: rnd() * 6.28, erre: rnd() < .6 ? 14 : 0, vit: 1.3 + rnd() * .6, async parle() { await J.dit('Un Romain', s, 'Ave.'); } }); } };
+  met(150, -100, -6, 44, 6); met(60, 70, -14, 102, 14); met(70, -84, 30, -48, 64); met(60, -28, 40, 26, 62); met(46, -30, -44, 40, -36); met(24, -100, -22, 50, -18); met(24, -100, 18, 50, 22); met(70, 49, 14, 53, 98); met(60, 49, -98, 53, -14); met(26, -100, 64, 50, 69); met(20, -96, -40, -46, -37); for (const z of [-24, 24]) met(12, 41, Math.min(z, z / 2), 47, Math.max(z, z / 2));
+  const gar = (x, z, a) => J.ajoute({ s: 'legion', n: 'un légionnaire', x, z, a, async parle() { await J.dit('Un légionnaire', 'legion', 'Circulez.'); } }); for (const s of [-1, 1]) { gar(42.5, s * 4.6, Math.PI / 2); gar(42.5, s * 9.6, Math.PI / 2); gar(71.5, s * 6, Math.PI / 2); gar(71.5, s * 11, Math.PI / 2); gar(-46.5, s * 5, Math.PI / 2); } for (const [x, z] of [[-14, -41], [6, -41], [-62, 60], [50, 30], [50, -34]]) gar(x, z, 2.4); for (let i = 0; i < 4; i++) for (let k = 0; k < 2; k++) gar(-24 + i * 2.6, -1.4 + k * 2.8, -Math.PI / 2);
+  return { objectif: () => null, reperes: () => [], journal: () => [], porte: () => ({}), tue() { }, tick() { J.lyre = 0; }, lampes() { }, demarre() { }, sommet() { }, aube() { } };
+}

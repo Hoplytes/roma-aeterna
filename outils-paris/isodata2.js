@@ -1,0 +1,12 @@
+async([i0,i1,j0,j1])=>{
+ const g=__g,C=g.city,q=Math.SQRT1_2,W=(i1-i0)*256,H=(j1-j0)*512,A0=(i0-11)*128,B0=(3.5-j0)*256,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),I=x.createImageData(W,H),D=I.data;
+ const inv=(X,Z)=>{const a=((X-ISO.cx)+(Z-ISO.cz))*q,b=((X-ISO.cx)-(Z-ISO.cz))*q;return[(a-A0)*2,(B0-b)*2]};
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){const a=(i+.5)/2+A0,b=B0-(j+.5)/2,X=ISO.cx+(a+b)*q,Z=ISO.cz+(a-b)*q,G=C.ground(X,Z,999),r=C.roof(X,Z),h=Math.max(0,Math.min(65535,Math.round(G.h*100))),o=(j*W+i)*4;D[o]=h>>8;D[o+1]=h&255;D[o+2]=(r>G.h+.9?1:0)|(G.water?2:0)|(G.road||G.bridge?4:0)|(G.bridge?8:0);D[o+3]=255}
+ for(const t of C.tiles.values())for(let i=0;i<t.cars.length;i+=5){const X=t.g.position.x+t.cars[i],Z=t.g.position.z+t.cars[i+2],a=t.cars[i+3];for(let l=-1.9;l<=1.9;l+=.3)for(let w=-.75;w<=.75;w+=.3){const[p,r]=inv(X-Math.sin(a)*l+Math.cos(a)*w,Z-Math.cos(a)*l-Math.sin(a)*w),k=((r|0)*W+(p|0))*4;if(p>=0&&r>=0&&p<W&&r<H)D[k+2]|=1}}
+ x.putImageData(I,0,0);const inR=(X,Z)=>{const[p,r]=inv(X,Z);return p>-40&&r>-40&&p<W+40&&r<H+40},f=v=>Math.round(v*10)/10,roads=[],walks=[];
+ for(const t of C.tiles.values()){for(const r of t.roads){if(r.w<4.5||r.n<3)continue;const a=[];let ok=0;for(let i=0;i<r.n;i++){a.push(f(r.p[i*3]),f(r.p[i*3+1]),f(r.p[i*3+2]));ok|=inR(r.p[i*3],r.p[i*3+2])}if(ok)roads.push({w:f(r.w),c:r.c,p:a})}
+  for(const w of t.walks){const a=[];let ok=0;for(let i=0;i<w.length;i+=3){const X=t.g.position.x+w[i],Z=t.g.position.z-w[i+1];a.push(f(X),f(w[i+2]),f(Z));ok|=inR(X,Z)}if(ok)walks.push(a)}}
+ const sp=C.sp.map(s=>[s[0]-9400,4450-s[1],s[2],s[3]]).filter(s=>inR(s[0],s[1])),names={};for(const s of sp)names[s[3]]=C.names[s[3]];
+ const P=g.city.P,ex={table:[],metroA:[],metroB:[],bench:[],kiosk:[],wallace:[],boat:[],morris:[]},m4=new T.Matrix4(),w4=new T.Matrix4();for(const t of g.city.tiles.values()){t.g.updateMatrixWorld(true);t.g.traverse(o=>{if(!o.isInstancedMesh)return;for(const k in ex){if(o.geometry===P[k]||(k==='boat'&&P.boats.includes(o.geometry)))for(let i=0;i<o.count;i++){o.getMatrixAt(i,m4);w4.multiplyMatrices(o.matrixWorld,m4);const e=w4.elements;ex[k].push([e[12],e[13],e[14],Math.atan2(e[8],e[0])].map(v=>Math.round(v*100)/100))}}})}
+ const cars=[];for(const t of C.tiles.values())for(let i=0;i<t.cars.length;i+=5)cars.push([f(t.g.position.x+t.cars[i]),f(t.g.position.z+t.cars[i+2])]);
+ return{img:c.toDataURL(),json:{iso:ISO,roads,walks,sp,names,ex}}}

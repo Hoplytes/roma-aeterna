@@ -1,0 +1,9 @@
+Nostos, l'ile d'Alkyone. Decors, personnages, musiques et textes originaux.
+Polices Jersey 15 et Jersey 25 : SIL Open Font License 1.1 (voir font/OFL-Jersey.txt).
+
+Voix francaises : synthese vocale Piper, puis transformees (hauteur, echo) pour chaque personnage.
+- Modele francais "UPMC" (Universite Pierre et Marie Curie) : CC BY-SA 4.0. Les enregistrements qui en derivent (fichiers de voix/, hors voix/el/) sont partages sous la meme licence.
+- Modele francais "SIWIS" (Universite d'Edimbourg / Idiap) : CC BY 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/ - https://creativecommons.org/licenses/by/4.0/
+
+Voix grecques (dossier voix/el/) : generees par intelligence artificielle avec Supertonic 3 (Supertone Inc., licence BigScience Open RAIL-M), puis transformees pour chaque personnage. Traduction en grec moderne faite pour le jeu.
