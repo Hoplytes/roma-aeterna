@@ -58,7 +58,7 @@ def run(a):
     (i,j),L=a;d,s,n,g,m,y,w,veg=prep(i,j);h=np.clip(np.round((y+20)*200),0,65535).astype(np.uint16);D,Q,N=ap(L[0],d),ap(L[1],s),ap(L[2],n);G=np.dstack([ap(L[3],g)*m[:,:,None],m*255]);w=np.maximum(w,veg*(w==0))
     nom=f'c{i}_{j}.webp' if i<40 else f'int_{NOMS[(i-40)//4]}{"_b" if i%4 else ""}.webp';b=enc(N)+enc(G)+enc(np.dstack([h>>8,h&255,w]).astype(np.uint8))+enc(lumi(D,Q,N,(w>=96)&(w<121)))
     if i<40:b+=enc(D)+enc(Q)
-    open(O+nom,'wb').write(b);return i,j,len(b),cv2.resize(N,(256,256),interpolation=cv2.INTER_AREA)
+    open(O+nom,'wb').write(b);return i,j,len(b),cv2.resize(D if i<40 else N,(256,256),interpolation=cv2.INTER_AREA)
 def fin():
     g=np.fromfile(B+'grille',np.uint8).reshape(1004,960,3);Image.fromarray(g).save(O+'grille.webp',lossless=True)
     import shutil;shutil.copy(B+'monde.json',O+'monde.json');h=np.fromfile(B+'herbes.bin',np.uint8);u=np.concatenate([np.array([len(h)&255,len(h)>>8&255,len(h)>>16],np.uint8),h]);k=-(-len(u)//(512*3));u=np.pad(u,(0,k*512*3-len(u)));Image.fromarray(u.reshape(k,512,3)).save(O+'herbes.webp',lossless=True)
@@ -77,5 +77,5 @@ if __name__=='__main__':
                 T+=n
                 if i<40:e=2048/9;y0,y1,x0,x1=round(j*e),min(1365,round(j*e+e)),round(i*e),round(i*e+e);M[y0:y1,x0:x1]=cv.resize(t,(x1-x0,y1-y0),interpolation=cv.INTER_AREA)
         print('total Mo',T/1e6)
-    M=np.clip(((M/255.)**.72)*255*1.05,0,255).astype(np.uint8);Image.fromarray(M).save(O+'map.webp',quality=88)
+    M=np.clip(((M/255.)**1.0)*255*1.0,0,255).astype(np.uint8);Image.fromarray(M).save(O+'map.webp',quality=88)
     fin()

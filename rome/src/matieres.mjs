@@ -53,6 +53,7 @@ vec3 matiere(int m,vec3 p,inout vec3 n,vec3 c,float nuit,inout float em,inout fl
  else if(m==8){vec2 a=abs(n.x)>abs(n.z)?p.zy:p.xy;float s=step(.5,fract(a.x/.86));c=mix(c,c*.45+vec3(.05),s*.85);c*=.93+.10*ns(p.xz*4.)+.05*gr;float pl=sin(a.x*7.3)+.5*sin(a.x*15.+p.z*2.);b.x=pl*.13;}
  else if(m==9){em=1.;c*=1.2;}
  else if(m==13){c*=.90+.16*n3(p*6.);c*=1.-.2*smoothstep(.6,.86,cou);sp=.9;}
+ else if(m==16){float t=dot(n,normalize(vec3(-.74,.62,.24)))*.5+.5+(n3(p*vec3(9.,2.5,9.))-.5)*.16;float lm=dot(c,vec3(.3,.59,.11));vec3 so=mix(vec3(lm),c,1.05)*vec3(.40,.31,.34),mo=c*vec3(.74,.62,.52),cl=c,ha=mix(c,vec3(1.,.96,.80),.45)*1.12;c=t<.36?so:t<.58?mo:t<.86?cl:ha;float co=smoothstep(.60,.74,n3(vec3(p.x*7.,p.y*.9,p.z*7.)))*step(t,.62);c=mix(c,vec3(.36,.50,.42)*(.7+.4*lm),co*.55);sp=t>.86?.35:0.;}
  else if(m==14){float a=n3(p*vec3(1.1,2.6,1.1)),d=n3(p*4.3);c*=.72+.34*a+.24*d;c*=1.-.28*smoothstep(.05,.0,abs(a-.5));b=(vec2(n3(p*5.),n3(p*5.+7.))-.5)*.9;}
  else if(m==18){float a=ns(p.xz*.5),d=ns(p.xz*2.3);c=mix(vec3(.16,.22,.24),vec3(.05,.17,.22),a)*(.85+.3*d);}
  else if(m==12){float a=ns(vec2(u*3.2,p.y*.35)),d=ns(vec2(u*8.,p.y*.9));c=mix(vec3(.20,.42,.50),vec3(.80,.92,.96),smoothstep(.3,.72,a*.6+d*.4));}

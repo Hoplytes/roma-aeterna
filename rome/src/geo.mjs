@@ -1,7 +1,7 @@
 // Petit constructeur de géométrie : pile de matrices, primitives, regroupement par secteur de 64 m.
 export const q = Math.SQRT1_2, rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 export const hx = c => typeof c === 'number' ? [(c >> 16 & 255) / 255, (c >> 8 & 255) / 255, (c & 255) / 255] : c, cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); }, mx = (a, b, t) => a + (b - a) * t;
-export const M = { SIMPLE: 0, PIERRE: 2, TUILE: 3, ENDUIT: 4, BOIS: 5, FEUILLE: 6, CHAUME: 7, TISSU: 8, FEU: 9, MER: 11, COLONNE: 10, CHUTE: 12, DALLE: 15, FRISE: 17, MOSAIQUE: 19, METAL: 13, ROC: 14, RIVIERE: 18, BETON: 20, VITRE: 21, VERRE: 22, TOLE: 23, ASPHALTE: 24, TROTTOIR: 25, GRILLE: 26, PANNEAU: 27, CARREAU: 28, PARVIS: 29, TERREAU: 30, ROUILLE: 31, NEON: 32, ECRAN: 48, LUEUR: 56 };
+export const M = { SIMPLE: 0, TRAIT: 1, STATUE: 16, PIERRE: 2, TUILE: 3, ENDUIT: 4, BOIS: 5, FEUILLE: 6, CHAUME: 7, TISSU: 8, FEU: 9, MER: 11, COLONNE: 10, CHUTE: 12, DALLE: 15, FRISE: 17, MOSAIQUE: 19, METAL: 13, ROC: 14, RIVIERE: 18, BETON: 20, VITRE: 21, VERRE: 22, TOLE: 23, ASPHALTE: 24, TROTTOIR: 25, GRILLE: 26, PANNEAU: 27, CARREAU: 28, PARVIS: 29, TERREAU: 30, ROUILLE: 31, NEON: 32, ECRAN: 48, LUEUR: 56 };
 // un sommet : position 3, normale 3, couleur 3, matière 1 (flottants)
 export const N = 10;
 class Buf { constructor() { this.a = new Float32Array(N * 3 * 256); this.n = 0; } need(k) { if (this.n + k > this.a.length) { const b = new Float32Array(Math.max(this.a.length * 2, this.n + k)); b.set(this.a); this.a = b; } } }
