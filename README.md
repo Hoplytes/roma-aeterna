@@ -42,5 +42,8 @@ python3 -m http.server -d out 8000
 - `rome/` réutilise les intérieurs d'Halogène, et sa version actuelle n'a ni quêtes ni combats.
 - Les voix demandent les modèles Piper `upmc` et `siwis` ; les enregistrements sont déjà dans `out/voix/`.
 
+## Nouvelles voix (essai)
+`voix/chatterbox/` contient les essais avec Chatterbox Multilingual V3 (MIT) : `tele.py` télécharge le modèle et 35 voix de référence françaises (CML-TTS, CC BY 4.0), `lot.py` enregistre, `juge.py` relit les prises. Il faut Python 3.11, `chatterbox-tts==0.1.7` et une copie de github.com/resemble-ai/chatterbox dans `gh/`.
+
 ## Licences
 Voir `out/LICENSE.txt` dans chaque jeu : les voix et les polices ont leurs propres licences.
