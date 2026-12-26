@@ -1,0 +1,5 @@
+from tn import *
+with sync_playwright() as p:
+    b,g=ouvre(p,900,560);er=[];g.on('pageerror',lambda e:er.append(str(e)));g.evaluate("window.__stop=1");g.wait_for_timeout(200);g.evaluate("Object.assign(__n.J.S,{q:4,fin:0,g:'heroine'})");g.click('#go')
+    print(g.evaluate("""async()=>{const {son}=await import('./js/son.js'),J=__n.J,o=[],w=t=>new Promise(r=>setTimeout(r,t)),f=async n=>{for(let i=0;i<n;i++){__n.frame(performance.now(),.033);if(i%3==0)await w(16)}},e=n=>o.push([n,son.x?.state,son.auto.on,son.auto.r+1,son.auto.tr|0,+son.auto.g.gain.value.toFixed(3),!!J.luc]);for(let i=0;i<40;i++){J.dial?.suite();await f(1)}
+e('à pied');J.va(...J.libre(-70,0,12));J.monte('moto',null);await f(30);e('ralenti');__n.stick.x=.7;__n.stick.y=-.7;await f(60);e('roule');__n.stick.x=__n.stick.y=0;await f(60);e('arrêt');J.carte(true);await f(20);e('carte');J.carte(false);await f(20);e('repris');J.descend();await f(40);e('descendu');J.va(...J.libre(-40,60,12));J.monture=null;J.siffle();await f(20);e('appelée '+!!J.monture?.va);await f(240);e('arrivée');return o.map(l=>l.join(' ')).join('\\n')}"""));print('erreurs',er);b.close()
