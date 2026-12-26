@@ -45,7 +45,12 @@ Presque tous les personnages ont une réplique différente selon la fin.
 ## Thèmes
 Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, signer, murer, se taire. La paix achetée par le silence.
 
+## Décisions de Théo
+- 26 déc. 2026 : l’histoire se passe en 2027, dans un monde proche du nôtre.
+- 26 déc. 2026 : Nox n’est plus un hologramme. Pas encore changé dans le jeu.
+
 ## À trancher avec Théo
+- [ ] Sans hologramme, quelle forme prend Nox ?
 - [ ] La révélation sur Nox et la voix de Caius : trop, assez, trop tôt ?
 - [ ] Deux fins amères : en veut-on une troisième ?
 - [ ] La chaîne des trois sceaux : garder, ou casser la structure « trois objets à rapporter » ?
