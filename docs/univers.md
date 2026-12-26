@@ -1,9 +1,9 @@
 # Univers
 
-Statut : décrit ce qui est dans le jeu au 26 décembre 2026. Ce que Théo a fixé est dans « Règles » ; le reste a été proposé par Claude et peut changer.
+Statut : décrit ce qui est dans le jeu au 26 décembre 2026, sauf les décisions marquées « pas encore dans le jeu ». Ce que Théo a fixé est dans « Règles » ; le reste a été proposé par Claude et peut changer.
 
 ## En une phrase
-Rome, an 2779 de la fondation (2026). L'Empire n'est jamais tombé : trams, néons et tours de verre, colonnes et légions, et des gens qui disparaissent avec leur nom.
+Rome, an 2780 de la fondation (2027). L'Empire n'est jamais tombé : trams, néons et tours de verre, colonnes et légions, et des gens qui disparaissent avec leur nom.
 
 ## Règles
 - Pixel art isométrique, un seul angle de vue.
@@ -11,6 +11,14 @@ Rome, an 2779 de la fondation (2026). L'Empire n'est jamais tombé : trams, néo
 - Ton **sombre et sérieux**, pour l'histoire comme pour les dialogues.
 - Jour et nuit, météo variable.
 - Pas de contour noir sur les personnages, pas d'aspect « plastique ».
+
+## Époque : décision de Théo, 26 décembre 2026
+Pas encore dans le jeu, qui affiche toujours 2026 et l'an 2779 (MMDCCLXXIX) et montre Nox en hologramme.
+- Le jeu se passe en **2027**, à l'époque actuelle, pas dans un futur cyberpunk.
+- Les **loups robots** restent, dans l'esprit des chiens robots armés d'aujourd'hui.
+- Certains **quartiers** gardent une touche cyberpunk, avec un peu de néons, comme dans certaines villes actuelles.
+- **Nox n'est plus un hologramme.** Ce qu'elle devient se décide dans la discussion Histoire.
+- Intention : une projection réaliste d'un Empire qui aurait survécu, avec des touches qui impressionnent (palais, colonnes) et des coutumes restées vivantes (les bains).
 
 ## Le pouvoir
 - **L'Empereur** : invisible depuis trois ans.
@@ -50,7 +58,6 @@ Couvre-feu à vingt et une heures. Tickets de rationnement. Eau coupée le soir 
 Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 
 ## Questions ouvertes
-- **À trancher en premier, les factions et le titre en dépendent.** Le jeu se passe-t-il à l'époque actuelle (2026) ou dans un futur cyberpunk ? Théo préfère l'époque actuelle, car le cyberpunk est très répandu dans les jeux, mais rien n'est décidé (26 décembre 2026). Son hésitation : un souls-like a besoin de boss impressionnants, plus faciles à imaginer avec des humains augmentés. Dans les deux cas, il veut une projection réaliste d'un Empire qui aurait survécu, avec des touches qui impressionnent (palais, colonnes) et des coutumes restées vivantes (les bains).
 - Que se passe-t-il hors de Rome (Lutèce, Carthage, Alexandrie) ?
 - Quelle place pour la religion, à part Vesta et le temple du Capitole ?
 - Faut-il des factions à rejoindre, ou seulement des personnages ?

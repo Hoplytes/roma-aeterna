@@ -26,7 +26,8 @@ Rien. Le prochain chantier se choisit ici.
 | 26 déc. 2026 | Voix en latin uniquement, après validation de l'histoire |
 | 26 déc. 2026 | Passants vulnérables, sang, police romaine |
 | 26 déc. 2026 | La voiture va dans la direction appuyée |
-| 26 déc. 2026 | Nox est une IA holographique ; elle disparaît en voiture |
+| 26 déc. 2026 | Nox est une IA holographique ; elle disparaît en voiture (hologramme annulé le même jour, voir plus bas) |
 | 26 déc. 2026 | Pas de bruit de foule en fond |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
+| 26 déc. 2026 | Le jeu se passe en 2027, époque actuelle, pas de futur cyberpunk ; loups robots et quelques quartiers à néons gardés ; Nox n'est plus un hologramme (`univers.md`) |
