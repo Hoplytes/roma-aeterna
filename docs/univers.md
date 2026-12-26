@@ -57,8 +57,29 @@ Couvre-feu à vingt et une heures. Tickets de rationnement. Eau coupée le soir 
 ## Images de référence
 Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 
+## Fondations à discuter
+Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Liste proposée par Claude ; rien n'y est encore tranché.
+
+**Le socle**
+1. La survie : comment Rome a-t-elle tenu jusqu'en 2027 ?
+2. Le monde : quelle taille fait l'Empire, qui sont ses rivaux, que deviennent Lutèce, Carthage, Alexandrie ?
+3. Le pouvoir : que sont devenus l'Empereur, le Sénat, les légions ?
+4. La société : citoyens, grandes familles, clients ; l'esclavage existe-t-il encore, sous quelle forme ?
+5. La religion : dieux anciens, culte de l'Empereur ; le christianisme a-t-il existé ? Sans lui, personne ne dit « 2027 », on dit 2780. Attention : le roman de Silverberg part d'un monde sans christianisme.
+
+**La vie de tous les jours**
+6. Les coutumes : bains, jeux, banquets, triomphes, toge, funérailles.
+7. La langue et les signes : latin, enseignes, chiffres, calendrier.
+8. La technique : téléphones, réseau, voitures, armes, loups robots.
+9. L'argent : monnaie, entreprises, blé distribué, marchés.
+10. L'ordre : prétoriens, surveillance, tribunaux, damnatio memoriae.
+
+**Ce que le joueur voit et affronte**
+11. La ville : architecture, monuments, quartiers riches, pauvres, à néons.
+12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
+13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ?
+
+Le titre du jeu vient après.
+
 ## Questions ouvertes
-- Que se passe-t-il hors de Rome (Lutèce, Carthage, Alexandrie) ?
-- Quelle place pour la religion, à part Vesta et le temple du Capitole ?
-- Faut-il des factions à rejoindre, ou seulement des personnages ?
 - Quel titre pour le jeu ? Théo veut le décider dans la discussion Univers (26 décembre 2026). « Roma Aeterna » est déjà le titre d'un roman de Robert Silverberg à l'idée proche, d'un jeu annoncé sur Steam (« Historia: Roma Aeterna ») et d'un jeu de société. Proposition de Claude : le garder comme nom de travail, choisir un nom plus distinctif avant toute page Steam, puis faire vérifier les marques. Piste : la damnatio memoriae.
