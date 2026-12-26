@@ -41,7 +41,7 @@ Statut : règles en place au 26 décembre 2026. Les chiffres viennent du code ; 
 | **Séjan** | 150 | Anneaux de projectiles, appelle des aigles |
 
 ## Police
-Cinq niveaux de recherche. Un témoin suffit à donner l'alerte ; sans témoin, personne n'a rien vu. Hors de vue, on finit par être oublié. Se faire tuer pendant une recherche coûte 15 % des deniers portés.
+Cinq niveaux de recherche. Un témoin suffit à donner l'alerte ; sans témoin, personne n'a rien vu. Hors de vue, on finit par être oublié. Mourir coûte 15 % des deniers portés, 25 % si l'on est recherché.
 
 ## Argent
 Gagné par les quêtes, coffres, ennemis, courses, arène, dés. Déposé à la banque, il ne se perd pas.
