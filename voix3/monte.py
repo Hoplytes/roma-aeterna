@@ -13,7 +13,7 @@ def fini(x,c):
     x=haut(x,c[3]);e=c[4]
     if e:n=len(x)+N;F=2**int(np.ceil(np.log2(n)));w=np.fft.irfft(np.fft.rfft(x,F)*np.fft.rfft(IR,F),F)[:n]*.5;x=np.pad(x,(0,N))*(1-e*.35)+w*e;k=np.where(abs(x)>.004)[0];x=x[:k[-1]+200]
     a=abs(x)>.02;x=x/(np.sqrt((x[a]**2).mean())+1e-6)*.13;x=np.tanh(x*1.1)/1.1;f=240;x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);return x
-def mp3(x):return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-c:a','libmp3lame','-b:a','48k','-f','mp3','-'],input=x.astype(np.float32).tobytes(),capture_output=True,check=True).stdout
+def mp3(x):return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-c:a','libmp3lame','-b:a',os.environ.get('DEBIT','48k'),'-f','mp3','-'],input=x.astype(np.float32).tobytes(),capture_output=True,check=True).stdout
 W,F2=travail();ix={};pk={};T=0;manque=0;fait={}
 def met(v,t,k,c):
     global T,manque
