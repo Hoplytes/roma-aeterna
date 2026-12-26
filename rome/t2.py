@@ -14,7 +14,7 @@ with sync_playwright() as p:
     pnj('Tonio');A()
     print('champis',g.evaluate("""()=>{const J=__n.J,l=J.obj.filter(o=>o.act&&/Prendre :/.test(o.act()||''));return l.map(o=>{__n.E.ici=null;J.va(...J.libre(o.x+.6,o.z+.6,2));for(let i=0;i<8;i++)__n.frame(performance.now(),.033);const t=document.getElementById('act').textContent;J.agir();J.bloque=0;J.vueCam=null;return [t,o.x|0,o.z|0,J.atteint(o.x,o.z)]})}"""));g.screenshot(path='/tmp/n3.png');pnj('Tonio');A();pnj('Tonio');A()
     pnj('Vercin');A()
-    print('disques',g.evaluate("""()=>{const J=__n.J,l=J.obj.filter(o=>o.act&&/Photographier/.test(o.act()||''));return l.map(o=>{__n.E.ici=null;J.va(...J.libre(o.x+.6,o.z+.6,2));for(let i=0;i<8;i++)__n.frame(performance.now(),.033);const t=document.getElementById('act').textContent;J.agir();J.bloque=0;J.vueCam=null;return [t,o.x|0,o.z|0,J.atteint(o.x,o.z)]})}"""));pnj('Vercin');A()
+    print('disques',g.evaluate("""()=>{const J=__n.J,l=J.obj.filter(o=>o.act&&/Photographier/.test(o.act()||''));return l.map(o=>{__n.E.ici=null;J.va(...J.libre(o.x+.6,o.z+.6,2));for(let i=0;i<8;i++)__n.frame(performance.now(),.033);const t=document.getElementById('act').textContent;J.agir();return [t,o.x|0,o.z|0,J.atteint(o.x,o.z)]})}"""));g.wait_for_timeout(2500);pnj('Vercin');A()
     pnj('Pasquin');A([0,0,1,1])
     pnj('la vestale Aurelia');A();g.evaluate("()=>{const J=__n.J;J.va(...J.libre(J.pts.vesta[0]+3,J.pts.vesta[1]+3))}")
     for _ in range(3):print('vigiles',g.evaluate(TUE,60),g.evaluate("__n.J.S.co.vesta.n"))

@@ -11,7 +11,7 @@ with sync_playwright() as p:
     for i in range(3):g.keyboard.press('Escape');print(g.evaluate(vis))
     g.keyboard.press('KeyZ');g.keyboard.down('d');g.wait_for_timeout(600);g.keyboard.up('d');print('bouge',g.evaluate("[__n.J.p.x,__n.J.p.v]"))
     # menu pendant un dialogue
-    g.evaluate("()=>{__n.J.dit('Pixel','pixel','Bonjour toi.')}");g.keyboard.press('Escape');print('dialogue',g.evaluate(vis),g.evaluate("[document.querySelector('#m-map').disabled,!!__n.J.dial]"));g.keyboard.press('Escape');g.keyboard.press('e');g.wait_for_timeout(400);g.keyboard.press('e');g.wait_for_timeout(400);print(g.evaluate("[!!__n.J.dial,__n.J.bloque]"))
+    g.evaluate("()=>{__n.J.dit('Nox','nox','Bonjour toi.')}");g.keyboard.press('Escape');print('dialogue',g.evaluate(vis),g.evaluate("[document.querySelector('#m-map').disabled,!!__n.J.dial]"));g.keyboard.press('Escape');g.keyboard.press('e');g.wait_for_timeout(400);g.keyboard.press('e');g.wait_for_timeout(400);print(g.evaluate("[!!__n.J.dial,__n.J.bloque]"))
     g.reload();g.wait_for_function("!document.getElementById('go').disabled",timeout=90000);print('garde',g.evaluate("['volg','volm','volv','vole'].map(i=>document.getElementById(i).value)"));b.close()
     for n,(w,h) in((7,(390,844)),(9,(844,390))):
         b,g=ouvre(p,w,h,has_touch=True,is_mobile=True,device_scale_factor=2);g.evaluate('Object.assign(__n.J.S,{q:2,at:1,arc:1,egide:1})');g.tap('#go');g.wait_for_timeout(4500);P(n);g.tap('#b-menu');g.tap('#m-opt');g.wait_for_timeout(200);P(n+1) if n==7 else 0;g.tap('#m-tou');g.wait_for_timeout(200);P(11 if n==7 else 10);print('larg',g.evaluate("[document.querySelector('#menu').scrollWidth,innerWidth]"));b.close()
