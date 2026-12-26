@@ -4,11 +4,11 @@ Jeux d'aventure en pixel art isométrique, jouables dans le navigateur, sans bib
 
 | Dossier | Contenu | État |
 | --- | --- | --- |
-| `rome/` | « Roma 2026 » : un empire qui n'est jamais tombé | Terminé |
+| `rome/` | **« Roma Aeterna »**, le jeu en cours : histoire sombre, armes à feu, voiture, tram | En cours |
 | `paris/` | « Le Dernier Levain » : Paris, combats à la baguette | Terminé |
 | `halogene/` | Ville cyberpunk, « Trente ans de pluie. Une seule livraison. » | Terminé |
 | `nostos/` | Île de la Grèce antique | Terminé |
-| `fusion/` | « Les Portes du temps » : le menu qui relie les quatre mondes | Terminé |
+| `fusion/` | « Les Portes du temps » : le menu qui relie les quatre mondes | En pause |
 | `voix3/` | Fabrication des voix avec Chatterbox (français, latin, grec) | |
 | `paname-pixels/` | Paris en 2D isométrique, façon GTA à l'ancienne | Terminé, gardé tel quel |
 | `paname-3d/` | Première balade dans Paris, en 3D, et ses données | Archive |
@@ -25,6 +25,12 @@ Dans `nostos/`, `halogene/`, `rome/` et `paris/` :
 
 Les images de `out/monde/` ne sont **pas** dans le dépôt : elles sont lourdes et se recalculent.
 Sans elles, le jeu ne démarre pas.
+
+## Roma Aeterna
+- Tous les textes sont dans `rome/out/js/quetes.js`.
+- Les voix sont coupées (`VOIX = 0` dans `rome/out/js/son.js`) en attendant que l'histoire soit validée. Elles seront en latin seulement.
+- L'ancienne version (« Roma 2026 », avec ses voix) est dans l'historique, au commit `f94683c`.
+- `fusion/assemble.sh` recopie le dossier `rome` : pour refaire les Portes du temps telles quelles, partir de ce même commit.
 
 ## Refaire un monde
 Les scripts attendent les dossiers dans `/home/claude`. `./restaure.sh` les y copie sans rien écraser.

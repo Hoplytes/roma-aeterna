@@ -1,0 +1,11 @@
+from t1 import *
+D0=open('t2.py').read().split('D0="""')[1].split('"""')[0]
+F="async()=>{for(let t=0;t<120;t++){if(!__n.frame(performance.now(),.001))break;await new Promise(r=>setTimeout(r,25))}for(let i=0;i<10;i++)__n.frame(performance.now(),.033)}"
+with sync_playwright() as p:
+    b,g=ouvre(p,960,540);g.evaluate("window.__stop=1;window.__sec=1");g.wait_for_timeout(200);g.evaluate("Object.assign(__n.J.S,{q:2,at:1,dr:900,armes:{pistolet:1},chg:{pistolet:12},mun:{pistolet:4}})");g.click('#go');A=lambda c=[]:print(g.evaluate(AGIR),g.evaluate(D0,c)[:0],flush=True)
+    def pnj(n):g.evaluate(f"()=>{{const J=__n.J,n=J.pnj.find(n=>n.n==='{n}');__n.E.ici=n.ici||null;if(n.ici)J.retour={{x:0,z:0}};J.ens=[];const c=n.ici?[n.x,n.z+1.6+(n.loin||0)]:J.libre(n.x+1,n.z+1,4);J.va(...c);if(n.ici)J.p.y=0}}");g.evaluate(F)
+    # combat réel, sans triche : héros au pistolet contre une patrouille
+    0
+    for arme in('pistolet','fusil','glaive'):
+        print(arme,g.evaluate("""async(w)=>{const N=__n,J=N.J,S=J.S,p=J.p,R=[];for(let k=0;k<4;k++){N.E.ici=null;J.bloque=0;p.mort=0;p.act=null;J.meutes.length=0;S.q=2;S.pv=S.max=12;S.amb=3;S.armes={pistolet:1,fusil:1};S.chg={pistolet:12,fusil:30};S.mun={pistolet:48,fusil:90};S.cuir=0;S.sorti=w==='glaive'?0:1;if(w!=='glaive')S.gun=w;J.va(...J.libre(-66,30),0);J.ens=[];J.bal=[];for(let i=0;i<3;i++)J.cree(['garde','vigile','garde'][i],...J.libre(p.x-6+i*6,p.z-12),{vu:1,garde:1});let t=0;for(;t<1200;t++){N.souris.t=0;const l=J.ens.filter(e=>e.pv>0).sort((a,b)=>Math.hypot(a.x-p.x,a.z-p.z)-Math.hypot(b.x-p.x,b.z-p.z));if(!l.length||S.pv<=0||p.mort)break;const e=l[0],d=Math.hypot(e.x-p.x,e.z-p.z),s=w==='glaive'?(d>2.3?1:0):(d<7?-1:.2),u=(e.x-p.x+e.z-p.z)*.7071/d,b=(e.x-p.x-e.z+p.z)*.7071/d,c=w==='glaive'?0:.8*Math.sign(Math.sin(t/40));N.stick.x=u*s-b*c;N.stick.y=-(b*s+u*c);p.vise=e;if(w!=='glaive'){J.tenu=1}else{if(d<3&&t%14==0){J.attaque();J.relache()}J.gardeOn();if(t%60>40)J.gardeOff()}if(S.pv<4&&S.amb)J.boit();N.frame(performance.now(),.033);if(t%30==0)await new Promise(r=>setTimeout(r,0))}J.tenu=0;J.gardeOff();R.push([(t/30).toFixed(0)+'s','pv '+S.pv.toFixed(1),'posca '+S.amb,'mun '+(w==='glaive'?'':S.chg[w]+'/'+S.mun[w]),'restent '+J.ens.filter(e=>e.pv>0).length]);await new Promise(r=>setTimeout(r,S.pv<=0?4000:0))}N.stick.x=N.stick.y=0;return R}""",arme),flush=True)
+    b.close()

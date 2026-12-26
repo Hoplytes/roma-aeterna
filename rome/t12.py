@@ -6,7 +6,7 @@ with sync_playwright() as p:
     t0=g.evaluate("__n.J.T");g.keyboard.press('ArrowDown');g.keyboard.press('Enter');g.wait_for_timeout(200);print('carte',g.evaluate("!document.querySelector('#map').hidden"));g.keyboard.press('Escape');print(g.evaluate(vis))
     g.keyboard.press('ArrowDown');g.keyboard.press('Enter');g.wait_for_timeout(200);print('carnet',g.evaluate("!document.querySelector('#carnet').hidden"));g.keyboard.press('Enter');print(g.evaluate(vis))
     g.keyboard.press('ArrowDown');g.keyboard.press('Enter');print(g.evaluate(vis));
-    g.fill('#volg','40');g.fill('#vole','0');g.fill('#volv','70');g.click('#o-q button:nth-child(2)');g.click('#o-z button:nth-child(1)');g.click('#o-z button:nth-child(2)');g.wait_for_timeout(700);P(4);print('reglages',g.evaluate("[__n.E.qual,__n.J.hFixe,__n.E.Z,{...localStorage}]"))
+    g.fill('#volg','40');g.fill('#vole','0');g.click('#o-q button:nth-child(2)');g.click('#o-z button:nth-child(1)');g.click('#o-z button:nth-child(2)');g.wait_for_timeout(700);P(4);print('reglages',g.evaluate("[__n.E.qual,__n.J.hFixe,__n.E.Z,{...localStorage}]"))
     g.click('#m-tou');g.wait_for_timeout(200);P(5);g.keyboard.press('ArrowDown');[g.keyboard.press('ArrowDown') for _ in range(9)];g.wait_for_timeout(200);P(6)
     for i in range(3):g.keyboard.press('Escape');print(g.evaluate(vis))
     g.keyboard.press('KeyZ');g.keyboard.down('d');g.wait_for_timeout(600);g.keyboard.up('d');print('bouge',g.evaluate("[__n.J.p.x,__n.J.p.v]"))
