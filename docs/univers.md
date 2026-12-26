@@ -61,7 +61,7 @@ Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Liste proposée par Claude ; rien n'y est encore tranché.
 
 **Le socle**
-1. La survie : comment Rome a-t-elle tenu jusqu'en 2027 ?
+1. La survie : comment Rome a-t-elle tenu jusqu'en 2027 ? Trois versions proposées : A, un Empire continu ; B, un Empire réinventé après des crises et une révolution industrielle (conseillée) ; C, un Empire tombé puis restauré. Point de bascule proposé, compatible avec B : Aurélien échappe à son assassinat en 275 et règne vingt ans de plus.
 2. Le monde : quelle taille fait l'Empire, qui sont ses rivaux, que deviennent Lutèce, Carthage, Alexandrie ?
 3. Le pouvoir : que sont devenus l'Empereur, le Sénat, les légions ?
 4. La société : citoyens, grandes familles, clients ; l'esclavage existe-t-il encore, sous quelle forme ?
@@ -78,6 +78,8 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
 11. La ville : architecture, monuments, quartiers riches, pauvres, à néons.
 12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
 13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ?
+14. Les médias : que montrent les écrans, la presse, la propagande, les jeux retransmis ?
+15. L'ambiance : lumière, sons, météo, ce qu'on doit ressentir en marchant dans Rome.
 
 Le titre du jeu vient après.
 
