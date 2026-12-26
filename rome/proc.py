@@ -50,7 +50,7 @@ def lut(px,n):
 def ap(L,q):k=(q>>3).astype(np.int32);return L[(k[:,:,0]<<10)|(k[:,:,1]<<5)|k[:,:,2]]
 def enc(a):o=io.BytesIO();Image.fromarray(a).save(o,'WEBP',lossless=True,quality=70,method=4);return o.getvalue()
 def sample(a):d,s,n,g,_,_,_,_=prep(*a);return d[::7,::7].reshape(-1,1,3),s[::7,::7].reshape(-1,1,3),n[::7,::7].reshape(-1,1,3),g[::9,::9].reshape(-1,1,3)
-NOMS=['phosphore','nouilles','atelier','planque','coeur','sommet']
+NOMS=['phosphore','nouilles','atelier','planque','coeur','sommet','banque','pantheon','hypogee','taverne','insula','metro','cachots','cinema','gare']
 def moy(x):return cv2.GaussianBlur(cv2.resize(x,(64,64),interpolation=cv2.INTER_AREA).astype(np.float32),(0,0),1.1)
 def lumi(D,Q,N,neo):
     a,b,c=moy(D),moy(Q),moy(np.where(neo[:,:,None],(N*.55).astype(np.uint8),N));ni=np.clip((c+5)/(a*.62+26)*1.05,0,1.6)/1.6;so=np.clip((b+6)/(a+14)*1.15,.26,1.7)/1.7;l=a.mean(2);sl=(b[:,:,0]-b[:,:,2])/(b.mean(2)+1);z=np.dstack([np.clip((l-60)/60,0,1),np.clip((sl-.1)*2.6,0,1),np.zeros((64,64))]);return (np.hstack([ni,so,z])*255).astype(np.uint8)
@@ -65,6 +65,12 @@ def fin():
 if __name__=='__main__':
     if sys.argv[1:2]==['fin']:fin();sys.exit()
     al=[(i,j) for j in range(NY) for i in range(NX)];ro=[(40+4*k,0) for k in range(6)]+[(57,0)]
+    if sys.argv[1:2]==['pieces']: # nouvelles pièces seulement : une palette par groupe de trois
+        with ProcessPoolExecutor(2) as ex:
+            for g in range(3):
+                grp=[(64+4*(g*3+k),0) for k in range(3)];s=list(ex.map(sample,grp));L=[lut(np.vstack([x[k] for x in s]),n) for k,n in((0,253),(1,253),(2,254),(3,220))]
+                for i,j,n,t in ex.map(run,[(a,L) for a in grp]):print(NOMS[(i-40)//4],n)
+        import shutil;shutil.copy(B+'monde.json',O+'monde.json');sys.exit()
     if sys.argv[1:2]==['test']:
         o=[]
         for a in[tuple(map(int,x.split(','))) for x in sys.argv[2:]]:d,s,n,*_=prep(*a);o.append(np.hstack([x[200:840,100:740] for x in(d,s,n)]))

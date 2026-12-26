@@ -1,9 +1,9 @@
 // Roma 2026 : composition de la ville.
 import { Geo, M, rng, q, hx, mx } from './geo.mjs'; import { NA, NB, A0, B0, PAS, L, Y0, Y1, YQ, RAMPES, ROUTES, canal, bassin, sol, lieu, ab, xz } from './ville.mjs';
-import * as K from './kit.mjs'; import * as B from './bati.mjs'; import * as R_ from './roma.mjs'; import { interieurs } from './interieurs.mjs'; import { ANIM as AA } from './figant.mjs';
+import * as K from './kit.mjs'; import * as B from './bati.mjs'; import * as R_ from './roma.mjs'; import { interieurs } from './interieurs.mjs'; import { PIECES } from './pieces.mjs'; import { ANIM as AA } from './figant.mjs';
 const { lampe, omb, N_ } = K, { TR, TR2, OR, PO, MB } = R_, PI = Math.PI, D = Math.hypot, X_ = -PI / 2, S_ = Math.sin, C_ = Math.cos;
 export const S = 20, OX = 4608, OY = 3700, NX = 9, NY = 6;
-export const SALLES = { phosphore: [18, 26], nouilles: [14, 12], atelier: [13, 11], planque: [12, 11], coeur: [56, 56], sommet: [28, 28] }, NOMS = Object.keys(SALLES);
+export const SALLES = { phosphore: [18, 26], nouilles: [14, 12], atelier: [13, 11], planque: [12, 11], coeur: [56, 56], sommet: [28, 28], ...PIECES }, NOMS = Object.keys(SALLES);
 export const salle = n => { const i = NOMS.indexOf(n), a = ((40 + 4 * i + (n === 'coeur' ? 1 : .5)) * 1024 - OX) / S, b = (OY - 540) / S * 2; return [(a + b) * q, (a - b) * q]; };
 const pick = (r, l) => l[r() * l.length | 0];
 export async function monde() {

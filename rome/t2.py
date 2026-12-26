@@ -1,6 +1,6 @@
 # quêtes annexes, course, boutique, relais, sauvegarde
 from t1 import *
-D0="""async(c)=>{const J=__n.J;let n=0;const t0=performance.now();let q=[...c];while(performance.now()-t0<40000){__n.frame(performance.now(),.05);await new Promise(r=>setTimeout(r,6));if(J.dial){n=0;const b=document.getElementById('do').children;if(b.length){b[q.length?q.shift():0].click()}else J.dial.suite()}else if(!J.bloque&&++n>22)break}return JSON.stringify([J.S.co,J.S.max,J.S.dr,J.S.pv,J.bloque])}"""
+D0="""async(c)=>{const J=__n.J;let n=0;const t0=performance.now();let q=[...c];while(performance.now()-t0<40000){__n.frame(performance.now(),.05);await new Promise(r=>setTimeout(r,6));if(J.dial){n=0;const b=document.getElementById('do').children;if(b.length){b[Math.min(b.length-1,q.length?q.shift():0)].click()}else J.dial.suite()}else if(!J.bloque&&++n>22)break}return JSON.stringify([J.S.co,J.S.max,J.S.dr,J.S.pv,J.bloque])}"""
 F="async()=>{for(let t=0;t<120;t++){if(!__n.frame(performance.now(),.001))break;await new Promise(r=>setTimeout(r,25))}for(let i=0;i<10;i++)__n.frame(performance.now(),.033)}"
 with sync_playwright() as p:
     b,g=ouvre(p,960,540);g.evaluate("window.__stop=1");g.wait_for_timeout(200);g.evaluate("Object.assign(__n.J.S,{q:2,at:1})");g.click('#go');A=lambda c=[]:print(g.evaluate(AGIR),g.evaluate(D0,c),flush=True)

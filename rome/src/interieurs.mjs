@@ -1,6 +1,7 @@
 // Intérieurs de Rome : thermes, pizzeria, forge, archives du Tabularium, Cloaca Maxima, salle du trône. Murs visibles : fond (-z) et droite (+x).
 import { M, rng } from './geo.mjs'; import * as K from './kit.mjs'; import * as B from './bati.mjs'; import * as R_ from './roma.mjs'; import { ANIM as AA } from './figant.mjs';
 const { N_, lampe, omb, texte } = K, { TR, TR2, OR, MB, BRO } = R_, PI = Math.PI, S = Math.sin, C_ = Math.cos, X_ = -PI / 2, pick = (r, l) => l[r() * l.length | 0], ROU = 0x9c1f24, ORL = 0xffb850;
+import { pieces } from './pieces.mjs';
 export function interieurs({ G, r, data }, SALLES, salle) {
   const out = {}; for (const n in SALLES) { const [W, D] = SALLES[n], [x, z] = salle(n); out[n] = { x, z, W, D, nx: W * 2, nz: D * 2, f: new Uint8Array(W * D * 4) }; }
   const inter = (n, f) => { const { x, z, W, D } = out[n]; G.push().t(x, 0, z); const c0 = G.col.length; f(W, D); for (let i = c0; i < G.col.length; i++) G.col[i].salle = n; G.pop(); };
@@ -44,5 +45,6 @@ export function interieurs({ G, r, data }, SALLES, salle) {
     for (const [x, z, w, d] of [[0, D / 2 - .3, W, .6], [-W / 2 + .3, 0, .6, D]]) G.box(x, 0, z, w, .9, d, TR, M.PIERRE).box(x, .9, z, w + .1, .14, d + .1, MB).solide(x, z, w, d, 1); for (const x of [-10.5, -6.6, 6.6, 10.5]) { G.box(x, 1.6, -D / 2 + .1, 2.4, 5.4, .14, 0x8ac8e8, M.VITRE).box(x, 1.6, -D / 2 + .16, .1, 5.4, .1, OR, M.METAL); lampe(G, x, 4, -D / 2 + 2, 10, 0xa8d8ff, .8); } G.push().ry(X_).t(0, 0, -W / 2); for (let i = 0; i < 5; i++) { const x = -10.6 + i * 5.3; R_.banniere(G, x, 1.6, .12, 2, 6); if (i < 4) { G.box(x + 2.65, 1.6, .1, 2, 5.4, .14, 0x8ac8e8, M.VITRE); lampe(G, x + 2.65, 4, 2, 10, 0xa8d8ff, .8); } } G.pop();
     for (const x of [-9, 9]) for (const z of [-9.6, -3.2, 3.2, 9.6]) { if (x > 0 || Math.abs(z) > 5) { colonne(x, z, 8, .6); G.box(x, 8, z, 1.8, .7, 1.8, TR, M.PIERRE); } lampe(G, x * .85, 3, z, 9, ORL, .5); }
     G.push().t(0, 0, -11); for (let i = 0; i < 4; i++) G.box(0, 0, i * -.3, 9 - i * 1.2, .22 + i * .22, 5 - i * .9, i % 2 ? 0xd8c8a8 : MB, M.PIERRE); G.solide(0, -.4, 8, 3.6); G.box(0, .88, -1, 2.2, .7, 1.4, OR, M.STATUE).box(0, 1.5, -1.6, 2.2, 3.2, .3, OR, M.STATUE).box(0, 1.6, -1.42, 1.5, 2.2, .1, 0x7a1f5a, M.TISSU).box(0, 1.56, -.95, 1.5, .14, 1.2, 0x7a1f5a, M.TISSU); for (const s of [-1, 1]) G.box(s * 1, 1.5, -.9, .25, .6, 1.3, OR, M.STATUE).boule(s * 1, 2.2, -.3, .2, .2, .2, OR, M.METAL, 1); R_.aigle(G, 0, 4.7, -1.6, 1.3); lampe(G, 0, 3, 1.6, 12, ORL, .55); G.pop(); for (const s of [-1, 1]) { R_.statueOr(G.push(), s * 5.6, -11.2, s > 0 ? 'hoplite' : 'oracle', 1.7, { p: 'garde', a: 0 }); G.pop(); } for (const [x, z] of [[-6, 6], [6, 6], [0, 0], [-6, -4], [6, -4]]) lampe(G, x, 4, z, 11, 0xffe0b0, .6); });
+  pieces({ G, inter, murs, dr, colonne, tabouret, buste });
   return out;
 }
