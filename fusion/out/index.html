@@ -35,13 +35,15 @@ header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 26px;padding:14p
 <section id="fin" hidden><div><h2>La porte se referme</h2><p>Une île a retrouvé son chemin. Une ville a retrouvé son pain. Un empire a perdu son empereur. Une autre ville a revu le soleil.</p><p>Quelqu’un, quelque part entre les quatre, a remis la clé sous le paillasson. Tu peux revenir quand tu veux.</p><button id="ff">Merci d’être passé</button></div></section>
 <script>
 {const $=i=>document.getElementById(i),T={nostos:['Nostos','Tu traverses la mer','#5ab8e8'],paris:['Paris','Ça sent la rue mouillée','#e85a64'],rome:['Rome','Tous les chemins y mènent','#e8b048'],halogene:['Halogène','La pluie commence','#d85ae8']},PRE={nostos:'nostos-',paris:'paris2-',rome:'rome-',halogene:'halogene-'};
-const lit=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},ecrit=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};let f=null;
+const lit=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},ecrit=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};let f=null,la=0;
 function etat(){const d=lit('portes')||{};d.fin=d.fin||{};let n=0;for(const b of document.querySelectorAll('#portes button')){const m=b.dataset.m,p=lit(PRE[m]+'partie');if(p&&p.fin)d.fin[m]=1;const ok=d.fin[m];n+=ok?1:0;b.classList.toggle('ok',!!ok);b.querySelector('i').textContent=ok?'Histoire terminée':p&&p.joue?'Partie en cours':'Nouvelle partie'}ecrit('portes',d);if(n===4&&!d.tout){d.tout=1;ecrit('portes',d);$('fin').hidden=false;$('ff').focus()}}
 function va(m){const v=$('voile');v.style.setProperty('--c',T[m]?T[m][2]:'#8cd8ff');$('vt').textContent=T[m]?T[m][1]:'';v.classList.remove('off');
  // les réglages suivent d'un monde à l'autre
  const o=(lit('portes')||{}).opt;if(T[m]&&o)for(const k in o)try{localStorage.setItem(PRE[m]+k,o[k])}catch{}
  setTimeout(()=>{if(f){f.remove();f=null}if(!T[m]){$('hub').hidden=false;document.title='Les Portes du temps';etat();v.classList.add('off');const b=document.querySelector('#portes button');b.focus({preventScroll:true});return}
- $('hub').hidden=true;document.title=T[m][0]+' · Les Portes du temps';f=document.createElement('iframe');f.id='jeu';f.allow='autoplay; fullscreen';f.title=T[m][0];f.onload=()=>{setTimeout(()=>{v.classList.add('off');f&&f.focus()},400)};f.src=m+'/index.html';$('voile').before(f)},520)}
+ $('hub').hidden=true;document.title=T[m][0]+' · Les Portes du temps';f=document.createElement('iframe');f.id='jeu';f.allow='autoplay; fullscreen';f.title=T[m][0];la=0;const g=f;
+ // si le cadre ne s'ouvre pas ici, on y va directement
+ f.onload=()=>{setTimeout(()=>{v.classList.add('off');g.isConnected&&g.focus()},400);setTimeout(()=>{if(g===f&&!la)location.href=m+'/index.html?d=1'},2500)};f.src=m+'/index.html';$('voile').before(f)},520)}
 document.querySelectorAll('#portes button').forEach(b=>b.onclick=()=>va(b.dataset.m));$('ff').onclick=()=>{$('fin').hidden=true};
-addEventListener('message',e=>{if(f&&e.source===f.contentWindow&&e.data&&typeof e.data.porte==='string')va(e.data.porte)});etat()}
+addEventListener('message',e=>{if(f&&e.source===f.contentWindow&&e.data&&e.data.ici)la=1;if(f&&e.source===f.contentWindow&&e.data&&typeof e.data.porte==='string')va(e.data.porte)});etat();const h=location.hash.slice(1);if(T[h]){try{history.replaceState(null,'',location.pathname)}catch{}location.href=h+'/index.html?d=1'}}
 </script></body></html>

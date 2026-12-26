@@ -1,12 +1,12 @@
 // Les Portes du temps : ce qui relie les quatre mondes. Chargé par chacun, à côté de son propre jeu.
 const MONDES = { nostos: ['Nostos', 'l’île d’Alkyoné'], paris: ['Paris', 'un matin sans pain'], rome: ['Rome', 'l’Empire en 2026'], halogene: ['Halogène', 'la ville sous la pluie'] };
-const ici = document.currentScript?.dataset.monde ?? new URL(import.meta.url).searchParams.get('m'), dehors = window.parent !== window;
+const ici = document.currentScript?.dataset.monde ?? new URL(import.meta.url).searchParams.get('m'), dehors = window.parent !== window, direct = /[?&]d=1/.test(location.search);
 const lit = () => { try { return JSON.parse(localStorage.getItem('portes')) ?? {}; } catch { return {}; } }, ecrit = d => { try { localStorage.setItem('portes', JSON.stringify(d)); } catch { } };
 // options communes : le volume, l'image et le zoom suivent d'un monde à l'autre
 const PRE = { nostos: 'nostos-', paris: 'paris2-', rome: 'rome-', halogene: 'halogene-' }, COMMUN = ['volg', 'volm', 'volv', 'vole', 'zoom', 'qual', 'fps'];
 const partage = () => { try { const o = lit().opt ?? {}; for (const k of COMMUN) { const v = localStorage.getItem(PRE[ici] + k); if (v !== null) o[k] = v; } const d = lit(); d.opt = o; ecrit(d); } catch { } };
-const part = m => { const N = window.__n; if (N?.J.play && !N.J.course) N.J.sauve(); partage(); N.J.son?.tais?.(); window.parent.postMessage({ porte: m ?? '' }, '*'); };
-if (dehors && MONDES[ici]) {
+const part = m => { const N = window.__n; if (N?.J.play && !N.J.course) N.J.sauve(); partage(); N.J.son?.tais?.(); if (direct) location.href = '../index.html' + (m ? '#' + m : ''); else window.parent.postMessage({ porte: m ?? '' }, '*'); };
+if ((dehors || direct) && MONDES[ici]) {
   const attend = setInterval(() => {
     const N = window.__n; if (!N?.J.quetes || !N.E.monde) return; clearInterval(attend); const { J, E } = N;
     // le menu pause gagne une ligne
