@@ -47,10 +47,9 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 
 ## Décisions de Théo
 - 26 déc. 2026 : l’histoire se passe en 2027, dans un monde proche du nôtre.
-- 26 déc. 2026 : Nox n’est plus un hologramme. Pas encore changé dans le jeu.
+- 26 déc. 2026 : Nox n’est plus un hologramme, mais une voix dans une oreillette volée aux archives, que Rufus donne au départ. On ne la voit jamais. Pas encore changé dans le jeu.
 
 ## À trancher avec Théo
-- [ ] Sans hologramme, quelle forme prend Nox ?
 - [ ] La révélation sur Nox et la voix de Caius : trop, assez, trop tôt ?
 - [ ] Deux fins amères : en veut-on une troisième ?
 - [ ] La chaîne des trois sceaux : garder, ou casser la structure « trois objets à rapporter » ?
