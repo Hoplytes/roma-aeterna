@@ -1,0 +1,197 @@
+0|Aspìcite quis per portam magnam èxeat! Quadragìnta pugnae, et tùnica ìntegra est. Euge, Lìvia!
+3|Aspìcite quis per portam magnam èxeat! Quadragìnta pugnae, et tùnica ìntegra est. Euge, Luci!
+1|Rudem lìgneam habes. Lìber es! Nempe... fere. Deest subscrìptio Imperatòris in ima membràna.
+2|Tres annos libèllos ad palàtium mitto. Tres annos respòndent: petìtio tua transmìssa est.
+4|Quaero hòminem probum. In senàtu: nullum. In Colossèo: unum. Salve!
+5|Nox sum, nòctua tabulària. Òrdino, invènio, et tàcita iùdico. Plerùmque.
+6|Dòminae meae opus est àliquo qui et lègere et pugnàre sciat. Ràrius est quam putas.
+7|Nòctua lòquitur? Nimis vàpulavi, an hoc sòlitum est?
+8|Vade, vade! Tabulàrium in colle Capitolìno est. Viam Sacram cape, arcum transi, gradus ascènde, deinde ad sinìstram.
+9|Scutum tolle! Lupi aènei viatòres mordent. In ùltimo momènto defènde: ipsi cadunt.
+10|Nunc in harèna fàbulas àgimus. Ego sum àrbor. Dicunt me valde movère.
+11|Bigam tuam sìbilo voca. Àleis eam vici. Elèctrica est, et paene consìstit.
+12|Arcas frange! Romàni denàrios ubìque condunt, praeter argentàriam.
+13|Scutum magnum aut circumi aut frange. Unus ictus gravis, et praetoriànus stellas nùmerat.
+14|Nox te invènit. Claude iànuam. Non, vere. Claude!
+15|Decrèta Imperatòris servo. Òmnia subscrìpta, òmnia perfècta. Nimis perfècta: tres annos subscrìptio semper èadem est.
+16|Nemo Imperatòrem tres annos vidit. Imàginem vidèmus, in maeniàno, diè Dominica. Salùtat. Semper eàdem manu.
+17|Qui pro eo lòquitur, Seiànus est, praefèctus praetòrio. Argumèntum non hàbeo. Nòctuam hàbeo. Et nunc... te hàbeo.
+18|Aula règia tribus sigìllis aperìtur: Pòpulus, Lègio, Senàtus. Nullus praefèctus tria recusàre potest.
+19|Sigìllum Pòpuli Lupa rapuit. Subùram tenet, et in campo pilae ludit, in occidènte.
+20|Sigìllum Legiònis in castris Dècimae est, post palàtium. Sigìllum Senàtus, summo in aquaedùctu. Pete Egèriam.
+22|Tria sigìlla, tres regiònes, et nulla machina scansòria. Ego alas hàbeo. Bono ànimo esto!
+23|Sigìllum Pòpuli! Apodytèrium olet. Òptime. Verum est!
+24|Àccipe. Vetus aciès legiònis, portàbilis. Tangis, et testùdo fis. Testùdo iràta.
+25|Campus pilae in fine Subùrae est. Ibi Lupa ratiònes suas putat. Òptime putat.
+26|Adhuc tibi desunt sigìllum Pòpuli, apud Lupam, et sigìllum Legiònis, in castris Dècimae, et sigìllum Senàtus, in aquaedùctu.
+27|Adhuc tibi desunt sigìllum Pòpuli, apud Lupam, et sigìllum Senàtus, in aquaedùctu.
+28|Adhuc tibi desunt sigìllum Pòpuli, apud Lupam, et sigìllum Legiònis, in castris Dècimae.
+29|Adhuc tibi deest sigìllum Legiònis, in castris Dècimae.
+30|Adhuc tibi deest sigìllum Senàtus, in aquaedùctu.
+31|Opus est nobis àliquo qui palàtii subterrànea nòverit. Màximus! Senàtor est, ergo in thermis est.
+32|Primum decrètum lycopèrsico scriptum òrdino. Gènus: Història. Spècies: Màculae.
+33|Tres annos falsa legèbam. Mirum quam male verum scribàtur. Sic agnòscitur.
+34|Cloàca sub ipso sòlio transit. Maiòres nostri scièbant quid primum esset.
+35|Ad me, lupi!
+36|Pugnas ut qui èsurit. In Subùra, laus est.
+37|Hoc sigìllum non rapui. Servàvi. Hic Pòpulum nòmine nòvimus.
+38|Sedem in senàtu mihi obtulèrunt. Rogàvi num cum secùri venìre liceret. Delìberant.
+39|Castra militària. Hòspites diè triùmphi venìunt. Pròximus triùmphus plenus est.
+40|Flàvia me monuit. Sigìllum tuum est, si càpere potes. Elephàntus super id sedet.
+41|Elephàntus Hannìbalis est. Verus! Praeda belli, refèctus. Seiànus eum renovàri iussit. Ex eo tèmpore se contra Romam pugnàre putat.
+42|Cum impètum facit, recède! Si murum percùtit, stupet. Idem ei cum Àlpibus evènit.
+43|Ibi est, post te. Fac currat, recède, et sine murum murum esse.
+44|Dormit. Vèterem mentem ei reddìdimus, quae pùeros amat, et nuces.
+45|Sigìllum Legiònis. Et pilum elèctricum. Iacis, redit. Noli rogàre quòmodo: pedes sum.
+46|Hac nocte in somno barrìvit. Tota castra dixèrunt: salve!
+47|Cui nunc Dècima paret? Òmnibus. Fatìgat. Mirìficum est!
+48|Noli bìbere e fonte Senàtus. Aquàrum curatrix sum. Scio quid eo inìciant.
+49|Sigìllum Senàtus? Senatòres id in fìstula perdìderant. Invèni, lavi, et supra posui, in aquaedùctu.
+50|Deinde Seiànus àquilas aèneas emìsit. Nidum supra fecèrunt. Custodìre didicèrunt, non cogitàre.
+51|Clivum cape, ibi. Scutum tolle ante ictum: tela sua in rostrum redìbunt.
+52|Clivum cape, ibi. Pilum tuum eas in volàtu tanget.
+53|Clivus post te est. Recta via, et àquilas audies àntequam vìdeas.
+54|Sigìllum! Et aquaedùctus meus sine stèrcore aèneo. Mèlius quam stàtuam merèris.
+55|Ecce paulum ignis Vestae. Sub tota urbe ardet, in fìstulis meis. Amìcos sanat, cèteros urit.
+56|Aquaedùctus nihil est nisi aqua quae consìlium tenet.
+57|Aquam càlidam gratis dedi. Senatòres de anàrchia loquùntur. In bàlneo.
+58|Tace! In thermis òmnia audiùntur, praeter veritàtem. Veni in vapòrem.
+59|Tria sigìlla! Cum pòstremo iuncta sunt, fèriae invèntae sunt.
+60|Portam magnam oblivìscere: ducènti praetoriàni. Sed est porta servòrum. Sub pèdibus tuis.
+61|Cloàca Màxima! Per duo mìlia septingèntos annos, nulla ruìna. Àditus in portu est. Ecce clavis mea: eo ibam, fumi causa.
+62|In mèdio, sub sòlio, Colòssus est. Nero eum ad imàginem suam fecit. Ergo magnus est, splendet, et nèminem audit.
+63|Tres horas cotìdie sèdeo. Hic. In Senàtum imàginum causa vènio.
+64|In portu, sub foro, cratis, cum tìtulo vìridi. Non potes erràre. Potes dolère.
+65|Bona oràtio sìmilis est bàlneo. Si nimis manes, rugòsus exis.
+66|Suffràgium ferre? Omnes? Etiam qui non lavant? ... Bene. Aqua, dènique, càlida est.
+67|Qualis... àrtifex... pèreo... tecum.
+68|Hoc a Neròne rèpetit. Machina scansòria post eum est. Pròxima stàtio: sòlium.
+69|Imperàtor nèminem àccipit. Òccupàtus est: non existit.
+70|Quodam mane èxiit, ut lycopèrsica èmeret. Numquam rediit. Invèni imàginem, subscriptiònem, et causam òptimam tacèndi.
+71|Tres anni pacis, lucri, statuàrum. Roma imperatòre non eget. Roma eget silèntio.
+72|Pone sigìlla, Lìvia. Libertàtem tuam statim subscrìbo. Òptime ìmitor.
+73|Pone sigìlla, Luci. Libertàtem tuam statim subscrìbo. Òptime ìmitor.
+74|Recùso! Subscrìptio èadem est, ad millèsimam. Primum rìdeo.
+75|Custòdia! Ad me, Impèrium!
+76|Ite. Nuntiàte eis sòlium vacuum esse.
+77|Vidèbitis. Romam càpere fàcile est. Romam rèddere... difficìllimum.
+78|Pulvis in pulvìno est. Trium annòrum. Òculos hàbeo òptimos.
+79|Et in bràcchio, màcula. Lycopèrsicum, òcimum, àllium. Multum àllii.
+80|Vocem in memòria tèneo. Ùltimum verum decrètum, ab ipso Imperatòre dictàtum. Hac hebdòmade èandem audìvi. Dicèbat: sine cremòre!
+81|Dixèrunt mihi: una placènta, in aulam règiam, cito! Iocum putàvi. Adhuc càlida est.
+82|Bene. Ita. Ego sum. Marcus Antònius Tùllius, quartus dècimus. Tonius, emptòribus meis.
+83|Quodam diè in Subùram descèndi, ut lycopèrsica èmerem. Nemo me agnòvit. Màtrona mihi clamàvit, quod viam obstàrem. Pulchèrrimus dies vitae meae fuit.
+84|Supra, bella subscribèbam. Infra, hòmines beàtos reddo, octo denàriis. Numeràvi. Elègi.
+85|Subscriptiònem vis, Lìvia? Da. Ius in dìgitis hàbeo. Fidem fàciet.
+86|Subscriptiònem vis, Luci? Da. Ius in dìgitis hàbeo. Fidem fàciet.
+87|Impèrium? Quot estis, infra? Dècies centèna mìlia? Ergo suffràgium ferte! Ego placèntas fàcio.
+88|Iam eam habèbas. Subscrìptio àliis tantum dicit quod tu scis.
+89|Et de Impèrio, suffràgium ferte! Dècies centèna mìlia estis. Ego placèntas fàcio.
+90|Roma numquam cècidit. Hoc ipsum malum est: numquam sùrgere dìdicit. Cras incìpimus?
+91|In maeniàno, illo diè Domìnica, nemo salutàvit. Imàgo exstìncta erat.
+92|Magnum silèntium fuit. Deinde àliquis, in ùltima parte, rogàvit: et nunc, quid fàcimus? Et omnes consìlium habuèrunt.
+93|Ànseres Capitolìni! Romam a Gallis servavèrunt. Et hòdie mane, a me ipsa se servavèrunt.
+94|Quàttuor ànseres sacri, lìberi, et iracùndi. Lente accède, te sequèntur. Noli cùrrere: confessiònem putant.
+95|Adhuc quàttuor. Una mare amat, una tràmina, una molèstias.
+96|Adhuc tres. Una mare amat, una tràmina, una molèstias.
+97|Adhuc duo. Una mare amat, una tràmina, una molèstias.
+98|Adhuc unus. Una mare amat, una tràmina, una molèstias.
+99|Omnes adsunt! Etiam Iuno, quae legàtos mordet. Àccipe: praèmium eòrum est, ex anno trecentèsimo nonagèsimo. Numquam aperìre potuèrunt.
+100|Quièti vidèntur. Sic semper ìncipit.
+101|Tota nocte comitiòrum strepuèrunt. Puto eos contradìcere.
+102|Duo mìlia quadragìnta octo victòriae, et cautiònis pactum finìtum est. Redi pòstea.
+103|Bis circum urbem ìnferam, via clausa, duo adversàrii. Pràsini, ego sum. Vèneti, hostes. Tu, pars scaenae es.
+104|Adhuc celeritàtem vis? Equi mei cenavèrunt.
+105|Per quàttuor equos arcus! Dicam frenum meum strictum fuìsse. Tu dic quod vis. Ecce pars tua.
+106|Intra, intra! Ab harèna venis, patet. Adhuc ad murum sedes.
+107|Carbonàriam fàcere vèlim, veram! Tria mihi desunt. Gena porcìna, in foro. Càseus ovìllus, in navàlibus. Et ova, supra, apud ànseres Capitolìnos.
+108|Et sine cremòre! Numquam! Hòminem novi qui cremòrem addèbat. De eo non iam lòquimur.
+109|Àspice! Vitèllus, piper, adeps qui cantat. Hac patèlla impèrium règere possis.
+110|Nempe... puto. Numquam temptàvi. Ede!
+111|Gratis, in perpètuum. Decrètum imperàtorium. Ùltimum.
+112|Rogant ut candidàtus fiam. Respòndi massam meam crèscere.
+113|Quid tibi dabo? Haec domus crèditum non dat. Fidem dat.
+114|Quid de rebus meis? Nihil habes, e tribus. Adhuc sine cremòre? Bene.
+115|Quid de rebus meis? Unam habes, e tribus. Adhuc sine cremòre? Bene.
+116|Quid de rebus meis? Duas habes, e tribus. Adhuc sine cremòre? Bene.
+117|Imperàtor? Non novi. Rem pùblicam non curo. Placèntas curo.
+118|Salve! Vercìngius sum, Lutètia. Fèrias apud vos ago. Id est, apud nos. Post victòriam vestram, nescìmus iam.
+119|Còmites pèrdidi, et uxor mea tres imàgines vult: Colossèum, arcum Senàtus, palàtium. Tu mèlius facis. Ego, ut aper.
+120|Nullam habes, e tribus. Restant Colossèum, arcus Senàtus, et palàtium.
+121|Unam habes, e tribus. Restant arcus Senàtus et palàtium.
+122|Duas habes, e tribus. Restat palàtium.
+123|Mirìficae! Monumènta sola, nullus Romànus. Uxor mea gaudèbit. Àccipe. Sed òmnia Carthàgine facta sunt.
+124|Garum gustàvi. Simulàvi me amàre. Noli àlicui dìcere.
+125|Suffràgium fertis, nunc? Nos in convìvio res dirìmimus. Lòngius est, sed cibus adest.
+126|Intèrdiu stàtua sum. Noctu versus contra praefèctum mihi affìgunt. Nihil vidi: nasum non hàbeo.
+127|Omnes Imperatòrem laudant. Ergo nemo eum vidit.
+128|Carmina sine nòmine non iam affìgunt. Nunc subscrìbunt. Orthogràphia nihil lucràta est.
+129|Accède! Pasquìnus sum, sola stàtua Romae quae dicit quod putat.
+130|Tria aenìgmata. Si erras, te peregrinatòrem voco usque ad Idus Màrtias.
+131|Falsum! Vale, peregrinàtor. Musèum ad sinìstram est.
+132|Tria e tribus! Manum tibi darem, sed in Musèo Britànnico est. Àccipe hoc, pro manu.
+133|Haec flamma a condìta urbe ardet. Vigìnti septem saècula. Prètium gasi computàvi. Non iam dòrmio.
+134|Praefèctus eam exstìnguere vult. Parsimònia. Praetoriànos cum exstinctòriis mittit, et cum formulàriis.
+135|Sex domum remìtte. Cum formulàriis.
+136|Praetoriàni remìssi: nullus. Adhuc sex. Flamma te spectat. Sta recta!
+137|Praetoriàni remìssi: unus. Adhuc quinque. Flamma te spectat. Sta recta!
+138|Praetoriàni remìssi: duo. Adhuc quàttuor. Flamma te spectat. Sta recta!
+139|Praetoriàni remìssi: tres. Adhuc tres. Flamma te spectat. Sta recta!
+140|Praetoriàni remìssi: quàttuor. Adhuc duo. Flamma te spectat. Sta recta!
+141|Praetoriàni remìssi: quinque. Adhuc unus. Flamma te spectat. Sta recta!
+148|Saltàvit, vidìsti? Bonis tantum saltat. Donum cape. Dea siccum lignum mavult.
+149|Mane paulum. Calefìeri non vetàtur.
+150|Hòmines candèlas hic accèndunt, nunc. Vigìnti septem saècula, et tandem amìcos habet.
+151|Nihil iam vèndere possum. Pater meus dicèbat id fortùnam ferre. Pater meus foro cessit.
+152|Vulca et fìlia. Fìlia, ego sum. Pater, incus est: pèrtinax.
+153|Gladium ut trullam tenes. Videàmus quid fàcere possìmus.
+154|Suffràgium tuli! Crucem fèci. Dulcis est, crux.
+155|Imperàtor placèntas faciebat? Unam ei remìsi, quàttuor caseòrum. Frìgida erat.
+156|Procèdite! Iussum est, et via cèlera.
+157|Gàlea calet. Crista quoque. Nemo umquam de crista lòquitur.
+158|Ave. Id est, salve. De hospitalitàte docèmur.
+159|Cratis aènea, a Tarquìnio Supèrbo clausa. Clavis opus est, et causa òptima.
+160|Roma, anno bis millèsimo vicèsimo sexto. Impèrium numquam cècidit. Caelum serènum est, et omnes festìnant.
+161|Nomen tibi est Lìvia. Hòdie mane rudem accepìsti, glàdium lìgneum gladiatòrum qui quièscunt. Vigìnti sex annos nata es.
+162|Nomen tibi est Lùcius. Hòdie mane rudem accepìsti, glàdium lìgneum gladiatòrum qui quièscunt. Vigìnti sex annos natus es.
+163|Romam in dorso porto, duo mìlia annos, et me calcant sine gràtiis. Quis sum?
+164|Quo àltius me tollunt, eo minus me àudiunt. Quis sum?
+165|Ubìque me quaerunt, infra me subscrìbunt, et uno verbo tèneor. Quis sum?
+166|Omnes viae Romam ducunt. Sed ubi currum relìnquam?
+167|Avus meus in Dècima fuit. Pater quoque. Ego, in mercatùra.
+168|Hora undècima est, nùmeris Romànis. Quadrans horae ad legèndum.
+169|Imperatòrem vidi! Id est, imàginem eius. Màior est in imàgine.
+170|Dura lex, sed lex. Praesèrtim si honorària mea non solvis.
+171|Clepsàmmio nùmero. Antìquius est, et harèna lente fluit.
+172|Pecùnia non olet. Imperàtor Vespasiànus id dixit, de latrìnis pùblicis.
+173|Denàrius ascèndit, ànimus descèndit. Hoc aequilìbrium vocàmus.
+174|Ad litus eo. In fine portus. Cave gàvias: amìcos potèntes habent.
+175|Ignòsce mihi. Quod saèculum hic est?
+176|Vigìnti denàrios dedi pro imàgine cum falso gladiatòre. Horològium habèbat.
+177|Pràsini an Vèneti? Bene cògita. Famìlia mea cum consobrìno non iam lòquitur.
+178|Lupa tres portas fecit. Secùri. Sed valuèrunt.
+179|Septem colles, trigìnta cistae, una birota. Ròmulus planìtiem elìgere potuit.
+180|Macer es! Edis, saltem? Ede!
+181|Meo tèmpore, bàrbaros ad cenam vocabàmus. Deinde manèbant, et patèllas lavàbant.
+182|Tònius, ille cum placèntis, manus pulchras habet. Manus quae non semper subegèrunt, mihi crede.
+183|Rosa, rosa, rosam. Tres accèpi. E vigìnti. Nùmeris Romànis, plus vidètur.
+184|De casu Impèrii scribo. Magìster dixit: quo casu?
+185|Tramen subterràneum semper consìstit. Semper templum invèniunt.
+186|Ad sinìstram, ruìnae. Ad dèxteram, ruìnae novae.
+187|Lupi aènei? Curatòres dicunt erròrem esse. Non dicunt cuius.
+188|Formulàrium sèptimum bis, ad fenèstram nonam. Fenèstra nona hora sexta clàuditur. Nunc duodècima est.
+189|Lyra elèctrica cano. Nero amavìsset. Hoc ipsum me sollìcitat.
+190|Si duas statiònes àperis, tramen te ab una ad àlteram portat. Mihi solvunt ut hoc dicam.
+191|Tres annos hanc turrim aedificàvimus. Quadragìnta, ut lìceret.
+192|Arcus una sola nòstra idea est. Sed quae idea!
+193|Senàtus delìberat. A Caèsare delìberat. Appropinquàmus.
+194|Nihil contra pòpulum hàbeo. Hinc eum òptime vìdeo.
+195|Sta recte! In càpite mundi es. Cèteri sèdeant ut volunt.
+196|Ego quoque gladiàtor sum! Scutum meum opèrculum est. Ius olet.
+197|Lupum parvum aèneum vidi! Splendèbat. Quìndecim numeràvi. Sed ùltra nescio.
+198|De re pùblica in aqua càlida non lòquimur. Eam fàcimus.
+199|Bàlneum sacrum est. Nudi mentìmur!
+200|Sucum mali pùnici, quaeso. Cum rumòre.
+F0|Suffràgium tuli! Crucem fèci. Dulcis est, crux.
+F1|Imperàtor placèntas faciebat? Unam ei remìsi, quàttuor caseòrum. Frìgida erat.
+F2|In foro disputàtur. Nemo consèntit. Mirìficum est!

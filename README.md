@@ -4,16 +4,19 @@ Jeux d'aventure en pixel art isométrique, jouables dans le navigateur, sans bib
 
 | Dossier | Contenu | État |
 | --- | --- | --- |
-| `rome/` | Rome en 2026, dans un empire qui n'est jamais tombé | Maquette d'un quartier (images dans `rome/maquettes/`) |
+| `rome/` | « Roma 2026 » : un empire qui n'est jamais tombé | Terminé |
+| `paris/` | « Le Dernier Levain » : Paris, combats à la baguette | Terminé |
 | `halogene/` | Ville cyberpunk, « Trente ans de pluie. Une seule livraison. » | Terminé |
 | `nostos/` | Île de la Grèce antique | Terminé |
-| `paname-pixels/` | Paris en 2D isométrique, façon GTA à l'ancienne | Terminé, sera remplacé par une carte plus petite |
-| `paname-3d/` | Première balade dans Paris, en 3D, et ses données | Terminé |
-| `outils-paris/` | Scripts de fabrication des deux Paris | Archive |
-| `voix/` | Répliques et scripts d'enregistrement des voix | |
+| `fusion/` | « Les Portes du temps » : le menu qui relie les quatre mondes | Terminé |
+| `voix3/` | Fabrication des voix avec Chatterbox (français, latin, grec) | |
+| `paname-pixels/` | Paris en 2D isométrique, façon GTA à l'ancienne | Terminé, gardé tel quel |
+| `paname-3d/` | Première balade dans Paris, en 3D, et ses données | Archive |
+| `outils-paris/` | Scripts de fabrication des deux premiers Paris | Archive |
+| `voix/` | Premières voix (Piper) et essais Chatterbox | Archive |
 
 ## Comment ça marche
-Dans `nostos/`, `halogene/` et `rome/` :
+Dans `nostos/`, `halogene/`, `rome/` et `paris/` :
 
 - `src/` décrit la ville, les personnages et les matières en JavaScript ;
 - `cuire.py` photographie la ville par morceaux, `sprites.py` les personnages ;
@@ -39,11 +42,13 @@ python3 -m http.server -d out 8000
 ```
 
 - Halogène a besoin de la police Noto Sans CJK JP pour ses enseignes japonaises.
-- `rome/` réutilise les intérieurs d'Halogène, et sa version actuelle n'a ni quêtes ni combats.
+- `paris/` reprend le moteur de Rome : `outils/pj.py` et `outils/pq.py` fabriquent ses fichiers `out/js/` à partir de ceux de `rome/`.
+- Dans `fusion/`, Halogène et Nostos ont des personnages redessinés (dossiers `halogene2/` et `nostos2/`) ; les deux jeux d'origine ne changent pas.
+- `fusion/assemble.sh` copie les quatre mondes dans `fusion/out/`.
 - Les voix demandent les modèles Piper `upmc` et `siwis` ; les enregistrements sont déjà dans `out/voix/`.
 
-## Nouvelles voix (essai)
-`voix/chatterbox/` contient les essais avec Chatterbox Multilingual V3 (MIT) : `tele.py` télécharge le modèle et 35 voix de référence françaises (CML-TTS, CC BY 4.0), `lot.py` enregistre, `juge.py` relit les prises. Il faut Python 3.11, `chatterbox-tts==0.1.7` et une copie de github.com/resemble-ai/chatterbox dans `gh/`.
+## Voix
+`voix3/extrait.mjs` relève toutes les répliques d'un jeu, `prend.py <jeu> <langue>` les enregistre avec Chatterbox Multilingual (MIT) et réécoute chaque prise avec Whisper, `monte.py` ajoute les effets et range les mp3 dans `out/voix/`. Les voix de référence viennent du corpus CML-TTS (CC BY 4.0). Il faut Python 3.11, `chatterbox-tts==0.1.7` et une copie de github.com/resemble-ai/chatterbox.
 
 ## Licences
 Voir `out/LICENSE.txt` dans chaque jeu : les voix et les polices ont leurs propres licences.

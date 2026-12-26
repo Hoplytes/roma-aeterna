@@ -1,0 +1,69 @@
+# passage en pixel art : aplats propres, arêtes éclairées, contours colorés, palettes communes
+import numpy as np,cv2,os,sys,io,struct
+from PIL import Image
+from concurrent.futures import ProcessPoolExecutor
+cv2.setNumThreads(1);B='/home/claude/nostos2/bake/';O='/home/claude/nostos2/out/data/';NX,NY,S,P,OY,PX=8,4,1024,48,2400,12;C3=.8660254
+W_=np.array([.3,.59,.11],np.float32);BAY=np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]],np.float32)/16-.47;BA=np.tile(BAY,(S//4,S//4))[:,:,None]*.009
+def src(q,i,j):return np.fromfile(B+f'{q}_{i}_{j}',np.uint8).reshape(S,S,4)[::-1]
+def pad(q,i,j):
+    if i>=40:return cv2.copyMakeBorder(src(q,i,j),P,P,P,P,cv2.BORDER_REPLICATE)
+    o=np.zeros((S+2*P,S+2*P,4),np.uint8);x=np.zeros((S*3 if 0 else 1,1));ok=np.zeros(o.shape[:2],bool)
+    for dj in(-1,0,1):
+        for di in(-1,0,1):
+            a,b=i+di,j+dj
+            if not(0<=a<NX and 0<=b<NY):continue
+            t=src(q,a,b);ys=slice(max(0,P+dj*S),min(S+2*P,P+dj*S+S));xs=slice(max(0,P+di*S),min(S+2*P,P+di*S+S));o[ys,xs]=t[ys.start-P-dj*S:ys.stop-P-dj*S,xs.start-P-di*S:xs.stop-P-di*S];ok[ys,xs]=True
+    if not ok.all():
+        r=np.where(ok.any(1))[0];c=np.where(ok.any(0))[0];o=cv2.copyMakeBorder(o[r[0]:r[-1]+1,c[0]:c[-1]+1],r[0],S+2*P-1-r[-1],c[0],S+2*P-1-c[-1],cv2.BORDER_REPLICATE)
+    return o
+def lisse(u,veg):
+    b=cv2.bilateralFilter(u,5,22,2.0);f=u.astype(np.float32);g=b.astype(np.float32);k=np.where(veg,.75,.42)[:,:,None].astype(np.float32);return (g+(f-g)*k)/255
+v3=lambda r,g,b:np.array([r,g,b],np.float32)
+def prep(i,j):
+    ded=i>=40;d=pad('id',i,j);mat=d[:,:,3];y=(d[:,:,0]*256.+d[:,:,1]).astype(np.float32)/200-20;vide=mat==0
+    v=((OY-(np.arange(-P,S+P)+j*S+.5))/PX).astype(np.float32)[:,None];f=(v*C3-y)*2
+    wat=(mat==11)|(mat==18);chu=mat==12;veg=mat==6
+    up,dn,le,ri=np.roll(f,1,0),np.roll(f,-1,0),np.roll(f,1,1),np.roll(f,-1,1)
+    haut=np.clip((up-f-1.1)/1.6,0,1);gau=np.clip((le-f-1.1)/1.6,0,1);der=np.clip((f-np.minimum(np.minimum(up,dn),np.minimum(le,ri))-1.1)/2.0,0,1)
+    for a in(haut,gau,der):a[wat|chu]*=.0 if a is not der else .35
+    haut=np.where(veg,haut*.35,haut);gau=np.where(veg,gau*.2,gau);der=np.where(veg,der*.8,der);sil=np.clip((f-np.roll(veg,1,0)*0-np.minimum(up,le)-.35)/.8,0,1)*veg*.5
+    r=np.zeros_like(y);y2=np.where(vide,cv2.blur(y,(3,3)),y)
+    for k,w in((9,.4),(25,.32),(71,.28)):r+=w*np.clip((cv2.blur(y2,(k,k))-y2)/(k*.145),0,1)
+    ao=1-.46*r;ao[wat]=1;ao=np.where(veg,ao*.5+.5,ao);net=(1-cv2.dilate((der>.08).astype(np.uint8),np.ones((3,3),np.uint8)).astype(np.float32))[:,:,None]
+    rel=(1+.26*haut+.13*gau)[:,:,None];m=np.zeros_like(der)[:,:,None]
+    def fait(u,cont,oc,ac,ton):
+        x=lisse(u[:,:,:3],veg);x=x*ao[:,:,None]**np.array(ac,np.float32)*rel;x=x*(1-m*(1-np.array(oc,np.float32)));l=(x@W_)[:,:,None];x=l+(x-l)*ton[0];s=np.clip(l,0,1);x=x*(ton[1]+(ton[2]-ton[1])*s);x=np.clip(x,0,1.15);x=x+(x-.5)*cont*(1-np.abs(2*np.clip(x,0,1)-1));b=cv2.GaussianBlur(x,(0,0),.9);return np.clip(x+(x-b)*.35*net,0,1)
+    c=np.s_[P:-P,P:-P];n=pad('nuit',i,j)
+    if ded:N=fait(n,.08,(.55,.45,.55),(1,1,.9),(1.08,v3(.98,.98,1.08),v3(1.03,1.0,.95)));D=Q=N;ref=n
+    else:
+        ref=pad('jour',i,j);D=fait(ref,.16,(.50,.52,.66),(1.05,.95,.8),(1.03,v3(.90,.98,1.12),v3(1.035,1.01,.96)));Q=fait(pad('soir',i,j),.12,(.55,.50,.72),(1,1,.75),(1.06,v3(.98,1.0,1.14),v3(1.05,1.0,.92)));N=fait(n,.06,(.5,.55,.7),(1,1,.85),(1.08,v3(.95,1.0,1.08),v3(1.05,1.01,.94)))
+    gd=src('sol',i,j)[:,:,:3];dc=ref[c][:,:,:3];g=(np.abs(gd.astype(int)-dc).max(2)>12).astype(np.uint8);g=cv2.dilate(cv2.morphologyEx(g,cv2.MORPH_OPEN,np.ones((2,2),np.uint8)),np.ones((3,3),np.uint8));G=lisse(gd,np.zeros((S,S),bool))
+    q8=lambda x:(np.clip(x+BA,0,1)*255).astype(np.uint8);return q8(D[c]),q8(Q[c]),q8(N[c]),q8(G),g,y[c],np.where(wat[c],255,np.where(chu[c],128,0)).astype(np.uint8),(veg[c]*64).astype(np.uint8)
+def lut(px,n):
+    im=Image.fromarray(px).quantize(n,method=Image.Quantize.MEDIANCUT,kmeans=2);Pl=np.array(im.getpalette()[:n*3]).reshape(-1,3).astype(np.float32);l=np.arange(32)*8+4.;c=np.stack(np.meshgrid(l,l,l,indexing='ij'),-1).reshape(-1,3);w=np.array([.55,.77,.45])
+    return Pl[np.concatenate([np.argmin(((c[i:i+2048,None]-Pl[None])*w)**2@np.ones(3),1) for i in range(0,32768,2048)])].astype(np.uint8)
+def ap(L,q):k=(q>>3).astype(np.int32);return L[(k[:,:,0]<<10)|(k[:,:,1]<<5)|k[:,:,2]]
+def enc(a):o=io.BytesIO();Image.fromarray(a).save(o,'WEBP',lossless=True,quality=70,method=4);return o.getvalue()
+def sample(a):d,s,n,g,_,_,_,_=prep(*a);return d[::7,::7].reshape(-1,1,3),s[::7,::7].reshape(-1,1,3),n[::7,::7].reshape(-1,1,3),g[::9,::9].reshape(-1,1,3)
+NOMS=['naos','taverne','forge','adyton','labyrinthe','maison']
+def run(a):
+    (i,j),L=a;d,s,n,g,m,y,w,veg=prep(i,j);h=np.clip(np.round((y+20)*200),0,65535).astype(np.uint16);D,Q,N=ap(L[0],d),ap(L[1],s),ap(L[2],n);G=np.dstack([ap(L[3],g)*m[:,:,None],m*255]);w=np.maximum(w,veg*(w==0))
+    nom=f'c{i}_{j}.webp' if i<40 else f'int_{NOMS[(i-40)//2]}.webp';b=enc(D)+enc(N)+enc(G)+enc(np.dstack([h>>8,h&255,w]).astype(np.uint8));open(O+nom,'wb').write(b);e=b''
+    if i<40:e=enc(Q);open(O+f's{i}_{j}.webp','wb').write(e)
+    return i,j,len(b)+len(e),cv2.resize(D,(256,256),interpolation=cv2.INTER_AREA)
+if __name__=='__main__':
+    al=[(i,j) for j in range(NY) for i in range(NX)];ro=[(40+2*k,0) for k in range(6)]
+    if sys.argv[1:]==['test']:
+        o=[]
+        for a in((2,1),(3,2)):d,s,n,*_=prep(*a);o.append(np.hstack([x[200:840,100:740] for x in(d,s,n)]))
+        Image.fromarray(np.vstack(o)).save('/tmp/t4.png');sys.exit()
+    with ProcessPoolExecutor(2) as ex:
+        T=0;M=np.zeros((1024,2048,3),np.uint8)
+        for grp in(al,ro):
+            s=list(ex.map(sample,grp[::2] if grp is al else grp));L=[lut(np.vstack([x[k] for x in s]),n) for k,n in((0,253),(1,253),(2,253),(3,160))]
+            for i,j,n,t in ex.map(run,[(a,L) for a in grp]):
+                T+=n
+                if i<40:M[j*256:j*256+256,i*256:i*256+256]=t
+        Image.fromarray(M).save(O+'map.webp',quality=86);print('total Mo',T/1e6)
+    g=np.fromfile(B+'grille',np.uint8).reshape(1392,1368,3);Image.fromarray(g).save(O+'grille.webp',lossless=True)
+    import shutil;shutil.copy(B+'monde.json',O+'monde.json')
