@@ -75,6 +75,7 @@ if __name__=='__main__':
                 if k not in mieux or sc>mieux[k][0]:mieux[k]=(sc,x)
                 if sc>=seuil or tour==2:sf.write(f'wav/{k}.wav',mieux[k][1],m.sr);sec+=len(mieux[k][1])/m.sr;faits+=1
                 else:suite.append((k,c,lg,q))
+            import ctypes,gc;gc.collect();ctypes.CDLL('libc.so.6').malloc_trim(0)
             print('tour',tour+1,'|',faits,'/',len(todo),'|',round(sec),'s de voix en',round(time.time()-T0),'s | à refaire',len(suite),'|',round(mieux[lot[-1][0]][0],2),lot[-1][3][:60],flush=True)
         file=suite
         if not file:break
