@@ -1,0 +1,63 @@
+# Gameplay
+
+Statut : règles en place au 26 décembre 2026. Les chiffres viennent du code ; la vie du héros commence à 10.
+
+## Principes
+- Combat façon Souls : endurance, esquive, parade, coups lisibles.
+- Armes à feu à distance, glaive au corps à corps.
+- Ville libre façon GTA à l'ancienne : voiture, passants, police.
+- Le personnage et la voiture vont **dans la direction appuyée**.
+- On ne verrouille que de vrais ennemis, jamais un passant.
+- L'aide des commandes ne s'affiche qu'une fois.
+
+## Se déplacer
+À pied, en voiture (touche G pour l'appeler), ou par la carte (M) : voyage rapide vers tous les lieux, sauf en combat, en course ou quand on est recherché.
+
+## Combattre
+| Arme | Dégâts | Chargeur | Obtenue |
+| --- | --- | --- | --- |
+| Glaive | selon la lame, 3 niveaux | sans | au départ |
+| Pistolet | 2,4 | 12 | Rufus |
+| Fusil d'assaut | 1,35 par balle | 30 | Valeria |
+| Fusil à pompe | 1,5 × 8 plombs | 6 | Vulca, 160 deniers |
+
+- Bouclier : bloque ; levé juste avant l'impact, il pare et renvoie les tirs.
+- Testudo (V) : dôme et onde de choc. Charge incendiaire (T).
+- Posca (H) : soin, rechargé aux stations de métro.
+
+## Ennemis
+| Ennemi | Vie | Particularité |
+| --- | --- | --- |
+| Loup de patrouille | 8 | Charge |
+| Homme de main | 10 | Coup lourd |
+| Tireur | 7 | Rafales de 2 |
+| Prétorien au fusil | 10 | Rafales de 4 |
+| Prétorien au bouclier | 11 | Arrête les balles |
+| Légionnaire | 12 | Bouclier et coup lourd |
+| Aigle de surveillance | 6 | Vole |
+| **La Louve** | 72 | Appelle des loups |
+| **Barrus** | 95 | Charge, s'assomme contre les murs |
+| **Le Colosse** | 125 | Onde de choc |
+| **Séjan** | 150 | Anneaux de projectiles, appelle des aigles |
+
+## Police
+Cinq niveaux de recherche. Un témoin suffit à donner l'alerte ; sans témoin, personne n'a rien vu. Hors de vue, on finit par être oublié. Se faire tuer pendant une recherche coûte 15 % des deniers portés.
+
+## Argent
+Gagné par les quêtes, coffres, ennemis, courses, arène, dés. Déposé à la banque, il ne se perd pas.
+Dépenses : armes et améliorations chez Vulca (20 à 220 deniers), repas et gourde chez Tonio, cierges au temple.
+
+## Activités des intérieurs
+| Lieu | Règle |
+| --- | --- |
+| Banque | Dépôt, retrait, ou coffre forcé (110 à 160 deniers, alarme) |
+| Temple | 15 deniers, 5 minutes. Mars : +25 % de dégâts. Mercure : vitesse et souffle. Minerve : −25 % de dégâts reçus. Vesta : soin lent |
+| Sous-sols du Colisée | 5 vagues : 15, 30, 50, 80 puis 130 deniers |
+| Taverne | Vin (8 deniers), rumeurs, dés |
+| Planque | Dormir, reprendre des munitions, lire les noms trouvés |
+
+## À régler avec Théo
+- [ ] Difficulté des cinq vagues de l'arène, jamais essayée par un humain.
+- [ ] Le voyage rapide partout rend le métro moins utile : lui donner un autre intérêt ?
+- [ ] À quoi sert l'argent une fois tout acheté ?
+- [ ] Bruit du moteur et des pneus, refait le 26 décembre : à écouter.

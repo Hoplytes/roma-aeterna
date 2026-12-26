@@ -2,6 +2,7 @@ node_modules/
 __pycache__/
 bake*/
 out/monde/
+!rome/out/monde/
 paname-pixels/out/data/
 voix/modeles/
 voix/wav/

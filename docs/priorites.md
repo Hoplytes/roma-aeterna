@@ -1,0 +1,32 @@
+# Priorités et décisions
+
+## En cours
+Rien. Le prochain chantier se choisit ici.
+
+## À faire, dans l'ordre proposé
+1. **Relire et valider l'histoire** (`histoire.md`, questions à trancher). Elle bloque les voix.
+2. **Essayer et régler** l'arène, la banque, la police (`gameplay.md`).
+3. **Enregistrer les voix latines**, une fois l'histoire validée. Interrupteur : `VOIX` dans `rome/out/js/son.js`.
+
+## Idées
+*(à remplir : une ligne par idée, avec la date)*
+
+## En pause
+- Fusion avec Paris, Nostos et Halogène.
+- Version 3D réaliste à la première personne.
+
+## Décisions de Théo
+| Date | Décision |
+| --- | --- |
+| 25 déc. 2026 | Vue isométrique en pixel art, un seul angle |
+| 25 déc. 2026 | Combat façon Souls |
+| 25 déc. 2026 | Rome moderne, avec jour et nuit |
+| 26 déc. 2026 | Rome seulement ; les autres époques attendent |
+| 26 déc. 2026 | Ton plus sombre ; voiture à la place du char ; armes à feu et glaive |
+| 26 déc. 2026 | Voix en latin uniquement, après validation de l'histoire |
+| 26 déc. 2026 | Passants vulnérables, sang, police romaine |
+| 26 déc. 2026 | La voiture va dans la direction appuyée |
+| 26 déc. 2026 | Nox est une IA holographique ; elle disparaît en voiture |
+| 26 déc. 2026 | Pas de bruit de foule en fond |
+| 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
+| 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |

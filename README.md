@@ -1,5 +1,7 @@
 # Roma Aeterna, et les autres mondes en pixels
 
+**Pour travailler sur le jeu** : consignes dans [CLAUDE.md](CLAUDE.md), puis [univers](docs/univers.md), [histoire](docs/histoire.md), [gameplay](docs/gameplay.md) et [priorités](docs/priorites.md).
+
 Jeux d'aventure en pixel art isométrique, jouables dans le navigateur, sans bibliothèque ni moteur externe.
 
 | Dossier | Contenu | État |
@@ -23,11 +25,10 @@ Dans `nostos/`, `halogene/`, `rome/` et `paris/` :
 - `proc.py` transforme ces photos en pixel art et remplit `out/monde/` ;
 - `out/` est le jeu lui-même : `index.html`, `js/`, `font/`, `voix/`.
 
-Les images de `out/monde/` ne sont **pas** dans le dépôt : elles sont lourdes et se recalculent.
-Sans elles, le jeu ne démarre pas.
+Les images de `rome/out/monde/` sont dans le dépôt : Roma Aeterna démarre tout de suite. Celles des autres mondes n'y sont pas, elles se recalculent, et ces jeux ne démarrent pas sans elles.
 
 ## Roma Aeterna
-- Tous les textes sont dans `rome/out/js/quetes.js`.
+- Les textes sont dans `rome/out/js/quetes.js` et `rome/out/js/pieces.js`.
 - Les voix sont coupées (`VOIX = 0` dans `rome/out/js/son.js`) en attendant que l'histoire soit validée. Elles seront en latin seulement.
 - L'ancienne version (« Roma 2026 », avec ses voix) est dans l'historique, au commit `f94683c`.
 - `fusion/assemble.sh` recopie le dossier `rome` : pour refaire les Portes du temps telles quelles, partir de ce même commit.

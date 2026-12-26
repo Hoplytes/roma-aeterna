@@ -2,7 +2,7 @@ import http.server,threading,sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
 class Q(http.server.SimpleHTTPRequestHandler):
-    def __init__(s,*a):super().__init__(*a,directory='/home/claude/rome/out')
+    def __init__(s,*a):super().__init__(*a,directory=__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'out'))
     def log_message(s,*a):pass
 def ouvre(p,w=1280,h=720,**k):
     srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),Q);threading.Thread(target=srv.serve_forever,daemon=True).start()

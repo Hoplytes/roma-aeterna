@@ -1,0 +1,53 @@
+# Histoire
+
+**Statut : pas encore validée par Théo.** C'est la version jouable au 26 décembre 2026, écrite par Claude. Les voix latines ne seront enregistrées qu'après validation. Textes complets : `rome/out/js/quetes.js` et `rome/out/js/pieces.js`.
+
+> Ce document raconte toute l'histoire, fins comprises.
+
+## Le point de départ
+Livia ou Lucius (au choix) servait dans la Dixième légion. La nuit des Cendres, l'ordre est venu de tirer sur la foule à Suburre. Le personnage a baissé son arme ; on l'a jeté dans l'arène. Trois ans et quarante et un combats plus tard, Rufus le déclare mort pour le libérer.
+
+Son frère **Caius**, greffier, avait gardé une copie de l'ordre. Son nom a été effacé partout.
+
+## Quête principale : « Le nom rayé »
+1. **Rufus**, au Colisée, donne un pistolet et une piste. **Nox**, l'IA des archives en forme de chouette, se présente.
+2. **Flavia**, au Tabularium, efface des gens par métier et recopie leurs noms en secret. La preuve est dans la salle du trône, fermée par trois sceaux.
+3. **Les trois sceaux**, dans l'ordre voulu :
+   - *Peuple* : la **Louve**, à Suburre. Elle a donné douze noms pour sauver trois rues.
+   - *Légion* : **Valeria** a transmis l'ordre de tirer. Il faut arrêter le **Barrus**, un marcheur de siège.
+   - *Sénat* : **Egeria** a muré une citerne sans savoir qu'il y avait des gens derrière. Il faut abattre les aigles de l'aqueduc.
+4. **Maximus**, aux thermes, donne la clé de la Cloaca Maxima.
+5. **Le Colosse** garde l'ascenseur du palais.
+6. **Séjan**, dans la salle du trône. L'Empereur est mort depuis trois ans, tué par vingt-trois sénateurs pour avoir voulu arrêter le massacre. Séjan a caché sa mort pour éviter la guerre civile.
+7. **La vérité** : la première signature est celle de Maximus. Et Nox est le registre des noms, à qui Flavia a donné la voix de Caius.
+
+## Le choix final
+| Diffuser les noms | Donner les sceaux à Maximus |
+| --- | --- |
+| Nox se sacrifie pour lire les 41 217 noms sur tous les écrans, pendant trente-quatre heures | Le couvre-feu est levé, l'eau revient, les prisons ouvrent. Les morts restent effacés |
+| Maximus fuit, la ville écrit sur les murs | Maximus est acclamé. La liste du jour est courte. Elle n'est pas vide |
+
+Presque tous les personnages ont une réplique différente selon la fin.
+
+## Quêtes annexes
+| Quête | Personnage | En bref |
+| --- | --- | --- |
+| Les enfants du Capitole | Cornelia | Ramener quatre orphelins en fuite |
+| La course clandestine | Scorpus | Les paris paient des passeurs |
+| L'arrière-salle | Tonio | Trois choses pour soigner ceux qui n'ont plus de nom |
+| Le correspondant | Vercin | Trois photos pour un journal de Lutèce |
+| Les papiers de Pasquin | la statue | Trois énigmes |
+| La flamme de Vesta | Aurelia | Repousser six prétoriens |
+| Les plaques | aucun | Quinze noms à retrouver, le dernier est Caius |
+| Le Carcer | Titus, Cassia, Otho | Libérer trois prisonniers |
+| La consigne 41 | aucun | Une clé au cinéma, un casier à la gare |
+
+## Thèmes
+Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, signer, murer, se taire. La paix achetée par le silence.
+
+## À trancher avec Théo
+- [ ] La révélation sur Nox et la voix de Caius : trop, assez, trop tôt ?
+- [ ] Deux fins amères : en veut-on une troisième ?
+- [ ] La chaîne des trois sceaux : garder, ou casser la structure « trois objets à rapporter » ?
+- [ ] La vie après la fin : que fait-on dans la ville ?
+- [ ] Incohérence à régler : Titus Corvus, Cassia Brutia et Otho sont à la fois sur les plaques des effacés et prisonniers vivants au Carcer. Est-ce voulu ?
