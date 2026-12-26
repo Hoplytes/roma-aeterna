@@ -50,6 +50,7 @@ Couvre-feu à vingt et une heures. Tickets de rationnement. Eau coupée le soir 
 Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 
 ## Questions ouvertes
+- **À trancher en premier, les factions et le titre en dépendent.** Le jeu se passe-t-il à l'époque actuelle (2026) ou dans un futur cyberpunk ? Théo préfère l'époque actuelle, car le cyberpunk est très répandu dans les jeux, mais rien n'est décidé (26 décembre 2026). Son hésitation : un souls-like a besoin de boss impressionnants, plus faciles à imaginer avec des humains augmentés. Dans les deux cas, il veut une projection réaliste d'un Empire qui aurait survécu, avec des touches qui impressionnent (palais, colonnes) et des coutumes restées vivantes (les bains).
 - Que se passe-t-il hors de Rome (Lutèce, Carthage, Alexandrie) ?
 - Quelle place pour la religion, à part Vesta et le temple du Capitole ?
 - Faut-il des factions à rejoindre, ou seulement des personnages ?
