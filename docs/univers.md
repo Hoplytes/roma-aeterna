@@ -53,3 +53,4 @@ Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 - Que se passe-t-il hors de Rome (Lutèce, Carthage, Alexandrie) ?
 - Quelle place pour la religion, à part Vesta et le temple du Capitole ?
 - Faut-il des factions à rejoindre, ou seulement des personnages ?
+- Quel titre pour le jeu ? Théo veut le décider dans la discussion Univers (26 décembre 2026). « Roma Aeterna » est déjà le titre d'un roman de Robert Silverberg à l'idée proche, d'un jeu annoncé sur Steam (« Historia: Roma Aeterna ») et d'un jeu de société. Proposition de Claude : le garder comme nom de travail, choisir un nom plus distinctif avant toute page Steam, puis faire vérifier les marques. Piste : la damnatio memoriae.
