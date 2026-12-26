@@ -58,10 +58,10 @@ Couvre-feu à vingt et une heures. Tickets de rationnement. Eau coupée le soir 
 Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 
 ## Fondations à discuter
-Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Liste proposée par Claude ; rien n'y est encore tranché.
+Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Théo repart de zéro et tranche les sujets un par un : seuls ceux marqués « décidé » le sont, le reste du document est à revoir. Liste proposée par Claude.
 
 **Le socle**
-1. La survie : comment Rome a-t-elle tenu jusqu'en 2027 ? Trois versions proposées : A, un Empire continu ; B, un Empire réinventé après des crises et une révolution industrielle (conseillée) ; C, un Empire tombé puis restauré. Point de bascule proposé, compatible avec B : Aurélien échappe à son assassinat en 275 et règne vingt ans de plus.
+1. La survie. **Décidé par Théo, 26 décembre 2026 : l'Empire s'est transformé.** Il a connu des guerres civiles, des provinces perdues, puis des usines et des trains. Rome est une vraie capitale moderne où chaque époque a laissé sa trace, et où les temples et les bains servent encore. Le point de bascule reste une proposition : Aurélien échappe à son assassinat en 275 et règne vingt ans de plus.
 2. Le monde : quelle taille fait l'Empire, qui sont ses rivaux, que deviennent Lutèce, Carthage, Alexandrie ?
 3. Le pouvoir : que sont devenus l'Empereur, le Sénat, les légions ?
 4. La société : citoyens, grandes familles, clients ; l'esclavage existe-t-il encore, sous quelle forme ?
