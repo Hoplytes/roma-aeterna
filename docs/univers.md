@@ -61,11 +61,11 @@ Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Théo repart de zéro et tranche les sujets un par un : seuls ceux marqués « décidé » le sont, le reste du document est à revoir. Liste proposée par Claude.
 
 **Le socle**
-1. La survie. **Décidé par Théo, 26 décembre 2026 : l'Empire s'est transformé.** Il a connu des guerres civiles, des provinces perdues, puis des usines et des trains. Rome est une vraie capitale moderne où chaque époque a laissé sa trace, et où les temples et les bains servent encore. Le point de bascule reste une proposition : Aurélien échappe à son assassinat en 275 et règne vingt ans de plus.
+1. La survie. **Décidé par Théo, 26 décembre 2026 : l'Empire s'est transformé.** Il a connu des guerres civiles, des provinces perdues, puis des usines et des trains. Rome est une vraie capitale moderne où chaque époque a laissé sa trace, et où les temples et les bains servent encore. **Point de bascule, décidé le même jour : Aurélien échappe à son assassinat en 275** et règne vingt ans de plus.
 2. Le monde : quelle taille fait l'Empire, qui sont ses rivaux, que deviennent Lutèce, Carthage, Alexandrie ?
-3. Le pouvoir : que sont devenus l'Empereur, le Sénat, les légions ?
+3. Le pouvoir. **Décidé par Théo, 26 décembre 2026 : l'Empire est très autoritaire, parfois cruel.** Reste à voir : que sont devenus l'Empereur, le Sénat, les légions ?
 4. La société : citoyens, grandes familles, clients ; l'esclavage existe-t-il encore, sous quelle forme ?
-5. La religion : dieux anciens, culte de l'Empereur ; le christianisme a-t-il existé ? Sans lui, personne ne dit « 2027 », on dit 2780. Attention : le roman de Silverberg part d'un monde sans christianisme.
+5. La religion. **Décidé par Théo, 26 décembre 2026 :** les anciens dieux (Jupiter, Mercure...) sont majoritaires, et Sol Invictus existe à côté d'eux. Le christianisme est interdit ; les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes seront liées à des chrétiens. Proposition de Claude : un certificat de sacrifice aux dieux, contrôlé dans la rue, comme l'empereur Dèce en avait imposé un en 250. Reste à voir : la place du judaïsme et des autres cultes. Attention : le roman de Silverberg part d'un monde sans christianisme.
 
 **La vie de tous les jours**
 6. Les coutumes : bains, jeux, banquets, triomphes, toge, funérailles.
