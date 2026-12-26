@@ -3,7 +3,7 @@
 Statut : décrit ce qui est dans le jeu au 26 décembre 2026, sauf les décisions marquées « pas encore dans le jeu ». Ce que Théo a fixé est dans « Règles » ; le reste a été proposé par Claude et peut changer.
 
 ## En une phrase
-Rome, an 2780 de la fondation (2027). L'Empire n'est jamais tombé : trams, néons et tours de verre, colonnes et légions, et des gens qui disparaissent avec leur nom.
+Rome, an 2780 de la fondation (2027). Rome n'est jamais tombée : trams, néons et tours de verre, colonnes et légions, et des gens qui disparaissent avec leur nom.
 
 ## Règles
 - Pixel art isométrique, un seul angle de vue.
@@ -18,7 +18,8 @@ Pas encore dans le jeu, qui affiche toujours 2026 et l'an 2779 (MMDCCLXXIX) et m
 - Les **loups robots** restent, dans l'esprit des chiens robots armés d'aujourd'hui.
 - Certains **quartiers** gardent une touche cyberpunk, avec un peu de néons, comme dans certaines villes actuelles.
 - **Nox n'est plus un hologramme.** Ce qu'elle devient se décide dans la discussion Histoire.
-- Intention : une projection réaliste d'un Empire qui aurait survécu, avec des touches qui impressionnent (palais, colonnes) et des coutumes restées vivantes (les bains).
+- **Crédibilité, règle pour toute la suite :** un monde industrialisé et mondialisé, avec des pays aux relations diplomatiques établies et des institutions supranationales. **Aucun pays ne s'appelle plus « empire »**, même si certains se comportent comme tels : on dit Rome, la Perse, la Chine, la Hanse.
+- Intention : une projection réaliste d'une Rome qui aurait survécu, avec des touches qui impressionnent (palais, colonnes) et des coutumes restées vivantes (les bains).
 
 ## Le pouvoir
 - **L'Empereur** : invisible depuis trois ans.
@@ -61,22 +62,24 @@ Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
 Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de reprendre l'histoire, qui sera sans doute refaite. Tout peut changer en profondeur, et l'histoire actuelle ne limite pas la discussion. Théo repart de zéro et tranche les sujets un par un : seuls ceux marqués « décidé » le sont, le reste du document est à revoir. Liste proposée par Claude.
 
 **Le socle**
-1. La survie. **Décidé par Théo, 26 décembre 2026 : l'Empire s'est transformé.** Il a connu des guerres civiles, des provinces perdues, puis des usines et des trains. Rome est une vraie capitale moderne où chaque époque a laissé sa trace, et où les temples et les bains servent encore. **Point de bascule, décidé le même jour : Aurélien échappe à son assassinat en 275** et règne vingt ans de plus.
+1. La survie. **Décidé par Théo, 26 décembre 2026 : Rome s'est transformée.** Elle a connu des guerres civiles, des provinces perdues, puis des usines et des trains. La ville est une vraie capitale moderne où chaque époque a laissé sa trace, et où les temples et les bains servent encore. **Point de bascule, décidé le même jour : Aurélien échappe à son assassinat en 275** et règne vingt ans de plus.
 2. Le monde. Carte : `docs/cartes/monde-2027.png` (frontières exactes à valider).
-   - **Décidé par Théo, 26 décembre 2026 :** Rome est une grande puissance parmi d'autres, autour de la Méditerranée. D'autres empires ont survécu, et une guerre froide planétaire oppose plusieurs blocs : la Perse sassanide (rival direct), la Chine (géant industriel), la Hanse (peuples germaniques et scandinaves), Aksoum (empire chrétien d'Afrique, refuge des chrétiens), l'Inde (non alignée), un pays du Mexique aux Andes (jamais colonisé).
-   - **Décidé le même jour :** l'Empire perse est plus étendu ; la Hanse a pris au moins le Canada, voire une partie des États-Unis ; l'islam n'existe pas dans ce monde.
+   - **Décidé par Théo, 26 décembre 2026 :** Rome est une grande puissance parmi d'autres, autour de la Méditerranée. D'autres puissances anciennes ont survécu, et une guerre froide planétaire oppose plusieurs blocs : la Perse (rival direct), la Chine (géant industriel), la Hanse (peuples germaniques et scandinaves), Aksoum (puissance chrétienne d'Afrique, refuge des chrétiens), l'Inde (non alignée), un pays du Mexique aux Andes (jamais colonisé).
+   - **Décidé le même jour :** la Perse est étendue ; la Hanse a pris au moins le Canada, voire une partie des États-Unis ; l'islam n'existe pas dans ce monde.
    - Propositions de Claude, à valider : la Perse s'étend de l'Arabie à l'Indus et aux steppes d'Asie centrale ; la Hanse tient le Canada, l'Alaska, les Grands Lacs et le nord-est des États-Unis ; le reste des États-Unis revient à Cahokia, fédération autochtone née de la grande cité du Mississippi ; Syrie et Caucase disputés entre Rome et la Perse ; Bretagne et Dacie perdues par Rome.
-   - **La Hanse, décidé le même jour :** empire fortement imprégné de culture viking, plus démocratique, ouvert d'esprit et agréable à vivre que Rome. La propagande romaine parle de « Barbares ».
+   - **La Hanse, décidé le même jour :** pays fortement imprégné de culture viking, plus démocratique, ouvert d'esprit et agréable à vivre que Rome. La propagande romaine parle de « Barbares ».
    - **Pays établis, décidé le même jour :** pas de zones vagues de « peuples » ou de « royaumes ». Hors des blocs, il y a de vrais pays, plus fragmentés et moins puissants.
    - **Frontières, décidé le même jour :** pas de colonies ni de comptoirs. Les frontières sont établies, ou bien les pays s'envahissent ouvertement.
    - Nom du pays qui va du Mexique aux Andes, à valider : Anahuac (sur la carte) ; autre idée, Abya Yala.
-   - Drapeaux des neuf puissances, à valider : `docs/drapeaux/planche.png`.
+   - **Drapeaux des neuf puissances, validés par Théo le même jour :** `docs/drapeaux/planche.png`.
    - Calendrier : les Romains comptent depuis la fondation de Rome (753 avant notre ère), donc 2027 = 2780 (MMDCCLXXX).
    - Propositions de Claude, à valider : vingt-deux pays indépendants, visibles sur la carte ; le Japon (Yamato) est un pays indépendant, champion de la robotique, qui vend à tous les blocs, y compris les pièces des loups robots de Rome.
+   - Proposition de Claude, à valider : **la Concorde**, l'équivalent de l'ONU, siège en Inde, pays non aligné. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Rome a signé ses traités sur les droits des personnes et les viole ; ses inspecteurs peuvent venir à Rome.
+   - Proposition de Claude, à valider : deux alliances militaires, le Pacte de Rome avec ses pays alliés, et l'alliance de la Hanse et d'Aksoum.
    - Reste à voir : Lutèce, Carthage, Alexandrie.
-3. Le pouvoir. **Décidé par Théo, 26 décembre 2026 : l'Empire est très autoritaire, parfois cruel.** Reste à voir : que sont devenus l'Empereur, le Sénat, les légions ?
+3. Le pouvoir. **Décidé par Théo, 26 décembre 2026 : Rome est très autoritaire, parfois cruelle. Trois pouvoirs se détestent et se trahissent : le chef de l'État, le Sénat des grandes familles et l'armée.** Le peuple voit un pouvoir uni, le joueur découvre les fissures. Proposition de Claude : le nom officiel est « République romaine », comme Auguste prétendait l'avoir rétablie, et son chef est le Princeps, « premier citoyen », objet d'un culte officiel. Le nom du chef reste à choisir (Princeps, César ou Empereur).
 4. La société : citoyens, grandes familles, clients ; l'esclavage existe-t-il encore, sous quelle forme ?
-5. La religion. **Décidé par Théo, 26 décembre 2026 :** les anciens dieux (Jupiter, Mercure...) sont majoritaires, et Sol Invictus existe à côté d'eux. Le christianisme est interdit ; les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes seront liées à des chrétiens. L'Empire perse a son propre panthéon, en concurrence avec les dieux romains. Proposition de Claude : Ahura Mazda, Anahita et Mithra côté perse ; Mithra a aussi des fidèles secrets dans l'armée romaine, soupçonnés de trahison. Proposition de Claude : un certificat de sacrifice aux dieux, contrôlé dans la rue, comme l'empereur Dèce en avait imposé un en 250. Reste à voir : la place du judaïsme et des autres cultes. Attention : le roman de Silverberg part d'un monde sans christianisme.
+5. La religion. **Décidé par Théo, 26 décembre 2026 :** les anciens dieux (Jupiter, Mercure...) sont majoritaires, et Sol Invictus existe à côté d'eux. Le christianisme est interdit ; les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes seront liées à des chrétiens. La Perse a son propre panthéon, en concurrence avec les dieux romains. Proposition de Claude : Ahura Mazda, Anahita et Mithra côté perse ; Mithra a aussi des fidèles secrets dans l'armée romaine, soupçonnés de trahison. Proposition de Claude : un certificat de sacrifice aux dieux, contrôlé dans la rue, comme l'empereur Dèce en avait imposé un en 250. Reste à voir : la place du judaïsme et des autres cultes. Attention : le roman de Silverberg part d'un monde sans christianisme.
 
 **La vie de tous les jours**
 6. Les coutumes : bains, jeux, banquets, triomphes, toge, funérailles.
