@@ -80,7 +80,7 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Avis des historiens : Walter Scheidel (*Escape from Rome*, 2019) pense que l'Europe s'est industrialisée parce que Rome a disparu, laissant des pays concurrents. Charles Renouvier (*Uchronie*, 1876) imaginait déjà une Rome réformée qui évite la chute.
    - Reste à voir : Lutèce, Carthage, Alexandrie.
 3. Le pouvoir. **Décidé par Théo, 26 décembre 2026 : Rome est très autoritaire, parfois cruelle. Trois pouvoirs se détestent et se trahissent : le chef de l'État, le Sénat des grandes familles et l'armée.** Le peuple voit un pouvoir uni, le joueur découvre les fissures. **Décidé le 27 décembre 2026 :** le chef est le **Princeps**, « premier citoyen ». Le vrai nom du pays est la République romaine, mais on dit simplement « Rome ». Proposition de Claude : le Princeps fait l'objet d'un culte officiel.
-4. La société. **Décidé par Théo, 27 décembre 2026 : l'esclavage est officiellement aboli, mais il a changé de nom.** Prisonniers, endettés et chrétiens arrêtés « servent l'État » dans les usines, les chantiers et l'arène. Rome jure que l'esclavage n'existe plus. Proposition de Claude, à confirmer : quatre étages (grandes familles, citoyens, résidents sans droit de vote, « servants » sans droits), et on peut tomber de l'un à l'autre du jour au lendemain.
+4. La société. **Décidé par Théo, 27 décembre 2026 : l'esclavage est officiellement aboli, mais il a changé de nom.** Prisonniers, endettés et chrétiens arrêtés « servent l'État » dans les usines et les chantiers. Rome jure que l'esclavage n'existe plus. Proposition de Claude, à confirmer : quatre étages (grandes familles, citoyens, résidents sans droit de vote, « servants » sans droits), et on peut tomber de l'un à l'autre du jour au lendemain.
 5. La religion. **Décidé par Théo, 26 décembre 2026 :** les anciens dieux (Jupiter, Mercure...) sont majoritaires, et Sol Invictus existe à côté d'eux. Le christianisme est interdit ; les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes seront liées à des chrétiens. La Perse a son propre panthéon, en concurrence avec les dieux romains. Proposition de Claude : Ahura Mazda, Anahita et Mithra côté perse ; Mithra a aussi des fidèles secrets dans l'armée romaine, soupçonnés de trahison. **Décidé le 27 décembre 2026 :**
    - Une offrande annuelle au temple est obligatoire. Elle donne un certificat, enregistré sur la carte d'identité ; sans lui, pas de travail, de logement ni de train. Précédent réel : l'empereur Dèce, en 250.
    - Les offrandes sont récupérées par l'État pour remplir ses caisses.
@@ -90,7 +90,12 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Attention : le roman de Silverberg part d'un monde sans christianisme.
 
 **La vie de tous les jours**
-6. Les coutumes : bains, jeux, banquets, triomphes, toge, funérailles.
+6. Les coutumes. **Décidé par Théo, 27 décembre 2026 :**
+   - Les bains : on y va comme au café ou à la salle de sport. Affaires et complots s'y règlent, car on y laisse son téléphone.
+   - La toge : seulement pour les grandes occasions (Sénat, tribunal, mariage). Le reste du temps, on s'habille comme aujourd'hui.
+   - Le triomphe : une parade militaire chaque année, comme le 14 juillet. Pas de prisonniers montrés à la foule, cela ne passerait pas diplomatiquement.
+   - Le Colisée : un sport très violent, comme le MMA en pire, avec parfois des morts accidentelles. Pas de mise à mort organisée.
+   - Écartés : le patronage et les masques des ancêtres.
 7. La langue et les signes : latin, enseignes, chiffres, calendrier.
 8. La technique : téléphones, réseau, voitures, armes, loups robots.
 9. L'argent : monnaie, entreprises, blé distribué, marchés.
