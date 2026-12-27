@@ -1,55 +1,144 @@
-# Univers
+# Univers du jeu
 
-Statut : décrit ce qui est dans le jeu au 26 décembre 2026. Ce que Théo a fixé est dans « Règles » ; le reste a été proposé par Claude et peut changer.
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo. Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
-Rome, an 2779 de la fondation (2026). L'Empire n'est jamais tombé : trams, néons et tours de verre, colonnes et légions, et des gens qui disparaissent avec leur nom.
+Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
+
+## Le titre
+**Roma 2780** pour l'instant (Théo, 27 décembre 2026). **Nox Romana**, « la nuit romaine », l'inverse de la *Pax Romana*, reste en réserve.
+
+On croit d'abord à un futur lointain, puis on comprend que l'histoire se passe à notre époque : les Romains comptent les années depuis la fondation de Rome, en 753 avant notre ère. 2027 + 753 = 2780, soit MMDCCLXXX.
 
 ## Règles
-- Pixel art isométrique, un seul angle de vue.
-- Une Rome vraiment **moderne** : voitures, trams, métro, enseignes, armes à feu.
-- Ton **sombre et sérieux**, pour l'histoire comme pour les dialogues.
-- Jour et nuit, météo variable.
-- Pas de contour noir sur les personnages, pas d'aspect « plastique ».
+- Pixel art isométrique, un seul angle de vue. Jour et nuit, météo variable. Pas de contour noir sur les personnages, pas d'aspect « plastique ».
+- **Crédible avant tout :** un monde industrialisé et mondialisé, avec une diplomatie et des institutions internationales. Pas de futur cyberpunk.
+- Aucun pays ne s'appelle « empire », même s'il se comporte comme tel. Pas de colonies ni de comptoirs : les frontières sont établies, ou les pays s'envahissent ouvertement.
+- Ton sombre et sérieux, avec de la place pour la joie.
+
+## L'histoire de ce monde
+- **La bascule :** en 275, l'empereur Aurélien échappe à son assassinat et règne vingt ans de plus.
+- **Rome s'est transformée** au fil des siècles : guerres civiles, provinces perdues, puis usines et trains. Chaque époque a laissé sa trace.
+- **L'industrie est née dans les villes rivales de la Hanse.** Rome l'a copiée pour la rattraper.
+- L'islam n'existe pas dans ce monde.
+
+## Le monde en 2027
+Carte : `docs/cartes/monde-2027.png`. Drapeaux : `docs/drapeaux/planche.png`.
+
+Une guerre froide oppose plusieurs puissances. Les alliances sont mises de côté pour l'instant.
+
+| Pays | En bref |
+| --- | --- |
+| Rome | Tout le tour de la Méditerranée, Orient compris. Vrai nom : République romaine |
+| La Perse | Rivale directe, très étendue, État moderne avec ses propres dieux |
+| La Chine | Géant industriel |
+| La Hanse | Nord de l'Europe, Canada, nord-est des États-Unis. Culture viking, plus démocratique, ouverte et agréable à vivre. La propagande romaine dit « les Barbares » |
+| Aksoum | Puissance chrétienne d'Afrique, refuge des chrétiens |
+| L'Inde | Non alignée |
+| Yamato (Japon) | Champion de la robotique, vend à Rome les pièces des loups robots |
+| Le Mexique, Tiwanaku (Andes), Cahokia | Puissances plus lointaines |
+
+Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse.
+
+**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
 
 ## Le pouvoir
-- **L'Empereur** : invisible depuis trois ans.
-- **Séjan**, préfet du prétoire : gouverne en son nom.
-- **Le Sénat** : se tait. Le sénateur Maximus en est le visage poli.
-- **La Dixième légion** : a tiré sur la foule à Suburre, la nuit des Cendres.
-- **Les prétoriens** : police et bras armé de Séjan.
-- **Damnatio memoriae** : effacer quelqu'un, puis son compte, son logement, sa tombe, enfin son nom. 41 217 personnes en trois ans.
+Rome est une dictature qui se dit république. Trois pouvoirs se détestent et se trahissent ; le peuple voit un pouvoir uni.
+- **Le Princeps**, « premier citoyen » : la force. Il commande la police, les prétoriens, les services secrets, la propagande et la diplomatie. Il doit payer tout cela et n'est jamais sûr de l'armée.
+- **Le Sénat** des grandes familles : l'argent. Banques, usines, médias, terres. Il nomme le Princeps sur le papier et signe en pratique. Il veut un Princeps faible.
+- **L'armée :** l'arbitre. Celui qu'elle suit gagne.
 
-## La vie sous le régime
-Couvre-feu à vingt et une heures. Tickets de rationnement. Eau coupée le soir à Suburre. Neuf chansons autorisées. Pages manquantes dans les livres d'histoire. On ne dit plus « avant ».
+## L'ordre
+- **Les vigiles :** police de tous les jours, débordée, parfois corrompue.
+- **Les prétoriens :** force d'élite du régime, visible et crainte.
+- **Les frumentaires :** services secrets, invisibles.
+- **Répression classique** pour la plupart : arrestations, procès truqués, prison, travail forcé.
+- **Damnatio memoriae** pour les plus gênants : comptes, identité, logement et photos disparaissent du jour au lendemain. C'est rare, et l'État ne l'admet jamais.
+- **Tolérance :** le pouvoir ferme les yeux sur beaucoup de choses interdites. Les habitants ne vivent pas dans une crainte permanente.
+
+## La société
+L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont condamnées à des **travaux forcés**, comme en Chine ou en Russie aujourd'hui. C'est une peine, pas une caste ni une catégorie de la population.
+
+**Les citoyens** ont tous les mêmes droits sur le papier, provinces comprises. Comme dans la vraie vie, l'argent, le statut social et les relations font la vie d'une personne. On croise des très riches, une classe moyenne plutôt contente de son sort et des quartiers populaires.
+
+**Les étrangers** s'appellent les **pérégrins**, le vrai terme romain. Ils n'ont pas de droits civiques et vivent avec un titre de séjour. La politique est dure : l'expulsion est possible. Comme dans beaucoup de pays développés, ils prennent les emplois dont personne ne veut. Pas de taxe spéciale ni de garant, trop compliqué à comprendre.
+
+## La religion
+- Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival : Ahura Mazda, Anahita et Mithra. Mithra a des fidèles secrets dans l'armée romaine, soupçonnés de trahison.
+- **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
+- **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
+- La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
+- **Le christianisme est interdit.** Les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes leur seront liées.
+- **Les juifs** sont tolérés, fichés, taxés et dispensés d'offrande. Ils savent que cela peut basculer.
+
+## La vie de tous les jours
+- **Les bains :** on y va comme au café ou à la salle de sport. On y laisse son téléphone, donc on y complote.
+- **La toge :** pour le Sénat, le tribunal, les mariages. Sinon, on s'habille comme aujourd'hui.
+- **Le triomphe :** une parade militaire annuelle, comme le 14 juillet.
+- **Le Colisée :** un sport très violent, comme le MMA en pire, avec parfois des morts accidentelles. Ses combattants sont aussi populaires que nos joueurs de foot.
+- **L'argent :** un capitalisme tenu par le pouvoir. On s'enrichit tant qu'on reste loyal. On paie en deniers, par carte ou téléphone ; le liquide sert au marché noir.
+- **Les écrans :** surtout du divertissement. La propagande se glisse au milieu, les sujets gênants ne sont jamais abordés.
+- **L'information cachée :** internet romain fermé et surveillé, chaînes de la Hanse captées en cachette, moqueries collées la nuit sur la statue de Pasquin.
+- **La langue :** dans le décor, tout est en latin et en chiffres romains. Dans l'interface, tout est en français (ou en anglais) avec des chiffres arabes.
+
+## La technique et les armes
+- Même niveau que notre monde, IA comprise, sans IA omniprésente.
+- **Les armes à feu n'ont jamais été inventées** (Théo, 27 décembre 2026). C'est la grande différence avec notre monde. Elle permet un vrai combat façon Souls. Cette décision remplace toutes les précédentes sur les armes à feu.
+- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. Les armures sont très avancées.
+- **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
+- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
+- **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
+- **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
+
+**Pourquoi pas d'armes à feu ?** Décidé par Théo, 27 décembre 2026 :
+1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
+2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
+
+**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole tient peu de place.
+
+- **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
+- Rome tire son courant de ses aqueducs et de ses barrages.
+- Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
+- Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
 ## La ville
-| Quartier | Ce qu'on y trouve |
+Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
+
+**Belle et inquiétante.** Le jour, lumière dorée sur le marbre, terrasses et fontaines ; puis on remarque les caméras et une affiche arrachée. La nuit, la pluie et les néons prennent le dessus.
+
+**Les sons :** pas de foule en fond, mais des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
+
+Quartiers gardés pour l'instant, la carte pourra changer :
+
+| Quartier | Caractère |
 | --- | --- |
-| La Voie sacrée | Grande avenue, tram, canaux |
-| L'Arc du Sénat | Point de contrôle vers la ville haute |
-| Le Colisée | Jeux, Rufus à l'entrée |
-| Le forum aux fontaines | Rassemblements interdits, statue de Pasquin |
-| Le marché de Trajan | Rationnement ; temple de Vesta à côté |
-| Le Capitole, le Tabularium | Temple, archives, orphelinat |
-| L'Aqua Nova | Aqueduc, promenade en hauteur, aigles de surveillance |
-| Roma Termini | Gare, départs suspendus |
-| Les tours de verre | Quartier du Sénat, banque |
-| Le Palatin | Palais. « Personne n'en sort » |
-| Les thermes | Réservés aux ordres supérieurs |
-| Le camp de la Dixième | Terrain de manœuvre |
-| Suburre | Quartier pauvre, 214 morts la nuit des Cendres |
-| Le Lido, le port, les docks | Mer, course clandestine, hangars |
+| Le Palatin et le Forum | Le pouvoir, marbre propre, drapeaux, prétoriens |
+| Les tours | Banques et grandes familles, verre et acier |
+| Suburre | Populaire, serrée, néons et marchés de nuit |
+| Le Trastevere | Étrangers, ambassades, espions, contrebande |
+| Ostie | Port, docks, usines, camps de travail |
+| Les catacombes | Sous la ville, où les chrétiens se cachent |
 
-## Les intérieurs
-**Histoire** : le Tabularium, les thermes, Chez Tonio, l'armurerie de Vulca, la Cloaca Maxima, la salle du trône.
+## Les factions
+On ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les autres, et on peut faire celles de toutes : le Princeps et ses prétoriens, le Sénat, l'armée, les chrétiens, la pègre de Suburre, les agents étrangers (Hanse, Perse).
 
-**À visiter** : l'Aerarium (banque), le temple du Capitole, les sous-sols du Colisée, la Caupona (taverne), ta planque, le quai de la ligne I, le Carcer (prison), le cinéma du Forum Pacis, Roma Termini.
+## À voir ailleurs
+- **Gameplay :** les ennemis et les boss.
+- **Histoire :** un fil narratif autour de la **première arme à feu**, idée retenue par Théo le 27 décembre 2026. Quelqu'un à Rome vient de la fabriquer, et toutes les factions la veulent. Cela peut expliquer pourquoi elles font toutes appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
+- **Plus tard :** les alliances, la carte de la ville, Lutèce, Carthage et Alexandrie.
 
-## Images de référence
-Captures et maquettes dans `rome/maquettes/` et `rome/rendus/`.
+## Ce qui change dans le jeu
+Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, à reprendre lors d'un chantier :
+- la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
+- l'Empereur invisible et Séjan, remplacés par le Princeps ;
+- le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
+- les 41 217 personnes effacées : la damnatio memoriae devient rare ;
+- les textes du décor, à passer en latin et en chiffres romains ;
+- le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
+- le bruit de moteur de la voiture, à rendre électrique ;
+- Nox en hologramme, à retirer.
 
-## Questions ouvertes
-- Que se passe-t-il hors de Rome (Lutèce, Carthage, Alexandrie) ?
-- Quelle place pour la religion, à part Vesta et le temple du Capitole ?
-- Faut-il des factions à rejoindre, ou seulement des personnages ?
+L'ancienne description des lieux et des intérieurs reste dans l'historique Git de ce fichier (version du 26 décembre 2026).
+
+## Repères pour le titre
+« Roma Aeterna » était déjà pris par un roman de Robert Silverberg et par des jeux. Une recherche web du 27 décembre 2026 n'a trouvé aucun jeu nommé « Roma 2780 ». Les marques restent à faire vérifier avant une page Steam. Attention : ne pas ressembler au roman de Silverberg, qui part lui aussi d'une Rome jamais tombée, sans christianisme.
