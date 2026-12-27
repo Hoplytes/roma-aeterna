@@ -66,15 +66,21 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - **L’effacé**, ambiance d’enquête policière : percer le mystère de cette personne et de ce qu’elle a fait.
   - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement. Le joueur soupçonne d’abord, dans un ordre ou dans l’autre, l’armée romaine et une famille du Sénat, avant de découvrir que cela vient de l’extérieur. Ingrid, son contact à la Hanse, s’en doutait et a préféré ne pas poser de questions.
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Un contrat tourne mal et le joueur repart avec, sans que personne le sache. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
-- 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie.
+- 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie. Elle n’ira sans doute pas plus loin que les campagnes autour de Rome.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
 
 ## Nouvelle histoire : les fils des factions
 ### Les chrétiens (validé par Théo, 27 déc. 2026)
-1. **La rencontre.** Un client engage le joueur pour retrouver une femme qui lui aurait volé de l’argent. Il la retrouve en Campanie, dans l’arrière-boutique d’une papeterie : Miriam y fabrique de faux certificats d’offrande. Le client travaillait pour l’État, et ses agents ont suivi le joueur, devenu lui aussi un témoin gênant. Ils s’en sortent ensemble. Choix sur la manière : se battre, lancer une fausse piste, ou brûler l’atelier pour faire croire à la mort de Miriam. Elle laisse une adresse, valable tout le jeu.
+1. **La rencontre.** Un client engage le joueur pour retrouver une femme qui lui aurait volé de l’argent. Il la retrouve à Préneste, petite ville près de Rome (lieu proposé par Claude, la Campanie étant trop loin), dans l’arrière-boutique d’une papeterie : Miriam y fabrique de faux certificats d’offrande. Le client travaillait pour l’État, et ses agents ont suivi le joueur, devenu lui aussi un témoin gênant. Ils s’en sortent ensemble. Choix sur la manière : se battre, lancer une fausse piste, ou brûler l’atelier pour faire croire à la mort de Miriam. Elle laisse une adresse, valable tout le jeu.
 2. **Les passages.** Deux ou trois familles à faire sortir, vers Aksoum.
 3. **L’infiltré.** Quelqu’un du réseau parle aux services secrets. Il faut trouver qui, parmi des gens que le joueur a sauvés. Cette personne a ses raisons : on tient sa fille.
 4. **Le camp.** Final en infiltration dans un camp de rééducation, pour sortir le frère de Miriam. Il récite ce qu’on lui a appris et ne veut plus partir.
+
+### Le Sénat : le barrage (choisi par Théo, 27 déc. 2026)
+Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport chez un ingénieur trop bavard. Un grand barrage se fissure, la famille propriétaire le sait et le cache, et des villages vivent en dessous. Lieu proposé par Claude : au-dessus de Tibur, sur l’Anio, la rivière qui descend vers Rome. Pas dans les Alpes.
+
+### Quêtes secondaires
+- **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
@@ -89,7 +95,8 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
   - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
-  - Restent le Sénat, l’armée, les prétoriens et la Hanse.
+  - Restent l’armée, les prétoriens et la Hanse.
+- [ ] Le début du militaire se passe en Syrie, hors de la carte : scène à part, ou début au retour à Rome ?
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
