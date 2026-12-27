@@ -1,6 +1,6 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo. Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
@@ -68,7 +68,7 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
 - **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
 - La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
-- **Le christianisme est interdit.** Les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes leur seront liées.
+- **Le christianisme est interdit.** Les chrétiens sont une minorité pourchassée. Le niveau de référence est la Chine avec les musulmans ouïghours, pas les nazis : surveillance, lieux de culte fermés, arrestations, camps de rééducation, travaux forcés. Pas d'extermination. (Précisé par Théo le 27 décembre 2026.) Des quêtes leur seront liées.
 - **Les juifs** sont tolérés, fichés, taxés et dispensés d'offrande. Ils savent que cela peut basculer.
 
 ## La vie de tous les jours
@@ -84,7 +84,8 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 ## La technique et les armes
 - Même niveau que notre monde, IA comprise, sans IA omniprésente.
 - **Les armes à feu n'ont jamais été inventées** (Théo, 27 décembre 2026). C'est la grande différence avec notre monde. Elle permet un vrai combat façon Souls. Cette décision remplace toutes les précédentes sur les armes à feu.
-- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. Les armures sont très avancées.
+- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. 
+- **L'orichalque** (idée de Théo, 27 décembre 2026) : un alliage découvert dans ce monde, qui permet des armures très résistantes, légères et confortables. Elles sont donc répandues. C'est la petite touche d'Antiquité et de fantaisie, dans un ensemble qui reste cohérent.
 - **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
 - **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
 - **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
@@ -94,19 +95,26 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
 2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
 
-**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole tient peu de place.
+**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole n'a jamais été exploité.
 
 - **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
 - Rome tire son courant de ses aqueducs et de ses barrages.
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
 - Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
+**Pas de pétrole** (décidé par Théo, 27 décembre 2026) : il est connu depuis l'Antiquité sous forme de bitume, mais n'a jamais été exploité.
+- Presque pas de plastique, seulement un peu à base de plantes : objets en métal, verre, céramique, bois et cuir.
+- Des pavés et du béton au lieu du goudron.
+- Des vêtements en laine, lin, coton et soie.
+- Des pneus en caoutchouc naturel d'Amazonie, qui enrichit Marajó.
+- Le charbon a servi aux débuts de l'industrie et à l'acier.
+
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
 
 **Belle et inquiétante.** Le jour, lumière dorée sur le marbre, terrasses et fontaines ; puis on remarque les caméras et une affiche arrachée. La nuit, la pluie et les néons prennent le dessus.
 
-**Les sons :** pas de foule en fond, mais des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
+**Les sons :** un bruit de foule en fond, bien meilleur que celui retiré au début (Théo, 27 décembre 2026), avec des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
 
 Quartiers gardés pour l'instant, la carte pourra changer :
 
@@ -122,6 +130,12 @@ Quartiers gardés pour l'instant, la carte pourra changer :
 ## Les factions
 On ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les autres, et on peut faire celles de toutes : le Princeps et ses prétoriens, le Sénat, l'armée, les chrétiens, la pègre de Suburre, les agents étrangers (Hanse, Perse).
 
+## Inspirations de Théo
+- ***The Man in the High Castle*** : la façon de révéler petit à petit comment le monde a changé depuis la bascule. Son empire nazi ressemble par moments à notre Rome, mais Rome est moins fasciste et moins dure.
+- ***Cyberpunk 2077*** : l'écriture des personnages et les relations avec les factions. L'inspiration ne porte pas sur le décor.
+
+Propositions de Claude, à confirmer : ne jamais expliquer la bascule d'un bloc, mais par des indices (statues, monnaies, manuels, publicités) ; faire du joueur quelqu'un qu'on engage, avec un intermédiaire qui lui trouve du travail auprès de tous les camps.
+
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
 - **Histoire :** un fil narratif autour de la **première arme à feu**, idée retenue par Théo le 27 décembre 2026. Quelqu'un à Rome vient de la fabriquer, et toutes les factions la veulent. Cela peut expliquer pourquoi elles font toutes appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
@@ -136,7 +150,9 @@ Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, �
 - les textes du décor, à passer en latin et en chiffres romains ;
 - le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
 - le bruit de moteur de la voiture, à rendre électrique ;
-- Nox en hologramme, à retirer.
+- Nox en hologramme, à retirer ;
+- le bruit de foule, à refaire en mieux ;
+- les armures, à montrer en orichalque.
 
 L'ancienne description des lieux et des intérieurs reste dans l'historique Git de ce fichier (version du 26 décembre 2026).
 
