@@ -85,7 +85,10 @@ Des soldats prient en secret un dieu de la Perse, l’ennemie. Varro, centurion 
 ### Les prétoriens : le médecin (choisi par Théo, 27 déc. 2026)
 Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sache, même les autres prétoriens. Le joueur comprend pour qui il vient : il fait partie des rares à savoir que le Princeps est mourant. Ce fil ouvre la succession. Il ne commence pas en cellule (Théo).
 
-Proposition de Claude, à valider : Cassian, officier prétorien, aborde le joueur aux thermes de Fausta, sans uniforme. Après la visite, il reçoit l’ordre de faire disparaître la chirurgienne, qui en sait trop.
+- Validé : Cassian, officier prétorien, aborde le joueur aux thermes de Fausta, sans uniforme. Le joueur conduit ensuite la chirurgienne au palais, de nuit, par les passages sous le Palatin.
+- Validé : la chirurgienne ne vient pas de la Hanse, déjà trop mise en avant. Proposition de Claude : l’Inde, pays non aligné.
+- Validé : le joueur ne voit jamais directement le Princeps. Tout reste subtil, il comprend par lui-même.
+- À valider : les indices dans l’antichambre, et la suite (au matin, le palais veut faire taire la chirurgienne, et Cassian hésite à obéir).
 
 ### Quêtes secondaires
 - **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
