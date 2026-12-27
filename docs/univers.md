@@ -1,14 +1,14 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf le titre et la partie « Propositions à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à revoir » ou « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
 
-## Le titre : à confirmer
-Théo hésite et ne veut pas l'arrêter tout de suite (27 décembre 2026).
-- **Nox Romana**, « la nuit romaine », l'inverse de la *Pax Romana*. Théo cherche d'autres noms de cette forme.
-- **Roma 2780.** On croit d'abord à un futur lointain, puis on comprend que l'histoire se passe à notre époque : les Romains comptent les années depuis la fondation de Rome, en 753 avant notre ère. 2027 + 753 = 2780, soit MMDCCLXXX.
+## Le titre
+**Roma 2780** pour l'instant (Théo, 27 décembre 2026). **Nox Romana**, « la nuit romaine », l'inverse de la *Pax Romana*, reste en réserve.
+
+On croit d'abord à un futur lointain, puis on comprend que l'histoire se passe à notre époque : les Romains comptent les années depuis la fondation de Rome, en 753 avant notre ère. 2027 + 753 = 2780, soit MMDCCLXXX.
 
 ## Règles
 - Pixel art isométrique, un seul angle de vue. Jour et nuit, météo variable. Pas de contour noir sur les personnages, pas d'aspect « plastique ».
@@ -35,11 +35,12 @@ Une guerre froide oppose plusieurs puissances. Les alliances sont mises de côt�
 | La Hanse | Nord de l'Europe, Canada, nord-est des États-Unis. Culture viking, plus démocratique, ouverte et agréable à vivre. La propagande romaine dit « les Barbares » |
 | Aksoum | Puissance chrétienne d'Afrique, refuge des chrétiens |
 | L'Inde | Non alignée |
-| Le Mexique, les Andes, Cahokia, Yamato (Japon) | Puissances plus lointaines |
+| Yamato (Japon) | Champion de la robotique, vend à Rome les pièces des loups robots |
+| Le Mexique, Tiwanaku (Andes), Cahokia | Puissances plus lointaines |
 
-Le reste du monde est fait de vrais pays établis, plus petits et moins puissants.
+Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse.
 
-**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU.
+**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
 
 ## Le pouvoir
 Rome est une dictature qui se dit république. Trois pouvoirs se détestent et se trahissent ; le peuple voit un pouvoir uni.
@@ -56,10 +57,12 @@ Rome est une dictature qui se dit république. Trois pouvoirs se détestent et s
 - **Tolérance :** le pouvoir ferme les yeux sur beaucoup de choses interdites. Les habitants ne vivent pas dans une crainte permanente.
 
 ## La société
-L'esclavage est aboli sur le papier. En réalité, prisonniers, endettés et chrétiens arrêtés « servent l'État » dans les usines et sur les chantiers. On les appelle les servants.
+L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont condamnées à des **travaux forcés**, comme en Chine ou en Russie aujourd'hui. C'est une peine, pas une caste ni une catégorie de la population.
+
+**À revoir avec Théo :** les différents niveaux de la société. Les quatre étages proposés par Claude sont écartés.
 
 ## La religion
-- Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival.
+- Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival : Ahura Mazda, Anahita et Mithra. Mithra a des fidèles secrets dans l'armée romaine, soupçonnés de trahison.
 - **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
 - **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
 - La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
@@ -88,6 +91,8 @@ Tout est mélangé : une tour de verre derrière un temple, un tram sous un aque
 
 **Belle et inquiétante.** Le jour, lumière dorée sur le marbre, terrasses et fontaines ; puis on remarque les caméras et une affiche arrachée. La nuit, la pluie et les néons prennent le dessus.
 
+**Les sons :** pas de foule en fond, mais des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
+
 Quartiers gardés pour l'instant, la carte pourra changer :
 
 | Quartier | Caractère |
@@ -96,21 +101,11 @@ Quartiers gardés pour l'instant, la carte pourra changer :
 | Les tours | Banques et grandes familles, verre et acier |
 | Suburre | Populaire, serrée, néons et marchés de nuit |
 | Le Trastevere | Étrangers, ambassades, espions, contrebande |
-| Ostie | Port, docks, usines des servants |
+| Ostie | Port, docks, usines, camps de travail |
 | Les catacombes | Sous la ville, où les chrétiens se cachent |
 
 ## Les factions
 On ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les autres, et on peut faire celles de toutes : le Princeps et ses prétoriens, le Sénat, l'armée, les chrétiens, la pègre de Suburre, les agents étrangers (Hanse, Perse).
-
-## Propositions à confirmer
-Idées de Claude que Théo n'a pas encore validées mot pour mot :
-- Le pays des Andes s'appelle Tiwanaku ; les pays indépendants portent les noms de la carte.
-- Yamato est champion de la robotique et vend à Rome les pièces des loups robots.
-- L'OCN siège en Inde ; Rome, la Perse, la Chine et la Hanse y ont un droit de veto ; ses inspecteurs peuvent venir à Rome.
-- La Syrie et le Caucase sont disputés entre Rome et la Perse.
-- La société a quatre étages : grandes familles, citoyens, résidents sans droit de vote, servants.
-- Côté perse, les dieux sont Ahura Mazda, Anahita et Mithra ; Mithra a des fidèles secrets dans l'armée romaine.
-- Sons précis plutôt que foule en fond : cloche de temple, tram, télé derrière une fenêtre, drone.
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
