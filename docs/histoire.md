@@ -64,13 +64,13 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026, quatre grands fils :
   - **La succession**, point central, mais pas forcément le seul. Le Princeps est vieux et n’est plus apparu depuis longtemps. La population se doute qu’il est sur la fin ; seuls les proches du pouvoir savent que c’est imminent. Sa mort bouscule tout, comme celle d’Hitler dans *The Man in the High Castle*.
   - **L’effacé**, ambiance d’enquête policière : percer le mystère de cette personne et de ce qu’elle a fait.
-  - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement. Le joueur soupçonne d’abord, dans un ordre ou dans l’autre, l’armée romaine et une famille du Sénat, avant de découvrir que cela vient de l’extérieur. Ingrid, son contact à la Hanse, s’en doutait et a préféré ne pas poser de questions.
+  - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement. Le joueur soupçonne d’abord, dans un ordre ou dans l’autre, l’armée romaine et une famille du Sénat, avant de découvrir que cela vient de l’extérieur. Ingrid, son contact à la Hanse, s’en doutait et a préféré ne pas poser de questions. **La méthode :** faire dérailler le premier train de la nouvelle ligne entre la Chine, la Perse et Rome, à son arrivée devant les caméras. Pas d’explosif.
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Le joueur doit porter un paquet à une adresse. Le destinataire est mort, le client ne répond plus, personne ne réclame. Il garde le paquet, puis des gens commencent à poser des questions. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie. Elle n’ira sans doute pas plus loin que les campagnes autour de Rome.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
 - 27 déc. 2026 : ni feux d’artifice, ni explosifs de mine dans ce monde. On creuse avec des pelleteuses et des foreuses électriques.
 - 27 déc. 2026 : la ville est dense et garde la majorité de l’intrigue. Peu de personnages à la campagne. À la fin, vérifier la part de l’intrigue qui se passe hors de la ville.
-- 27 déc. 2026 : l’arme à feu vient de la redécouverte d’un vieux texte chinois. L’essai dans un jardin est refusé, peu crédible.
+- 27 déc. 2026 : l’arme à feu vient de la redécouverte d’un vieux texte chinois. L’essai dans un jardin est refusé, peu crédible. Validé : une traductrice de l’université de Rome lit la recette d’un alchimiste, prise pour une fable depuis mille ans. Elle la montre à un ami chimiste, qui se brûle les mains en l’essayant au laboratoire. Fasciné, il va plus loin qu’elle ne voulait et fabrique un tube, en un seul exemplaire. La poudre n’a donc jamais été connue de personne avant eux.
 
 ## Nouvelle histoire : les fils des factions
 ### Les chrétiens (validé par Théo, 27 déc. 2026)
@@ -104,13 +104,12 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
-- [ ] L’attentat sans explosif : quelle méthode ? Piste de Claude : des loups robots détournés pendant la cérémonie.
-- [ ] L’arme à feu : comment passe-t-on du texte chinois à l’objet ? Piste de Claude : une traductrice et un chimiste de l’université, à Rome ; le chimiste est le destinataire mort, la traductrice est la cliente disparue.
+- [ ] Pourquoi l’objet est-il envoyé, et à qui ? Piste de Claude : la traductrice l’envoie à un inspecteur de l’OCN, pour le faire interdire partout.
 - [ ] L’atelier de Miriam : à Rome plutôt qu’à Préneste ?
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
 - [ ] L’effacé : Théo hésite entre l’enfant du Princeps (une fille cachée, opposée à lui, dont il a signé l’effacement) et un historien qui avait trouvé un document sur Aurélien. Laissé de côté le 27 déc. 2026.
-- [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo), et empêcher une route terrestre entre la Chine et la Méditerranée (proposition de Claude) ?
-- [ ] Les deux fausses pistes (proposition de Claude) : chacune révèle une vraie faute, sans lien avec la bombe. L’armée vend des explosifs au marché noir ; la famille du Sénat a parié en bourse sur la fin du cessez-le-feu.
+- [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo) et protéger son commerce par la mer contre la nouvelle ligne de train (proposition de Claude).
+- [ ] Les deux fausses pistes (proposition de Claude) : chacune révèle une vraie faute, sans lien avec la bombe. Des officiers ont vendu les plans de sécurité de la ligne ; la famille du Sénat a parié en bourse sur la fin du cessez-le-feu.
 - [ ] La fin de l’enquête (proposition de Claude) : dire la vérité à l’OCN, la donner à Rome, ou se taire contre un service.
 - [ ] La succession. Théo aime les trois pistes et décidera plus tard (27 déc. 2026). Trois prétendants proposés : le préfet des prétoriens, une sénatrice des grandes familles, un général populaire.
   - Par l’arme : celui à qui le joueur la remet prend le pouvoir ; détruite, les trois se partagent Rome.
