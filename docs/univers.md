@@ -106,7 +106,7 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Les combattants du Colisée ont la popularité de nos joueurs de foot.
    - Face aux tireurs, décidé le même jour : l'armure du joueur encaisse les balles, donc quelques tirs ne le tuent pas. Les tireurs sont rares et s'éliminent en premier, comme les archers des Souls. Le joueur peut avoir une arme à feu piratée, avec très peu de balles. Écarté : l'autorisation à distance de chaque tir.
    - Proposition de Claude, à confirmer : internet romain fermé et surveillé, chaînes de la Hanse captées en contrebande.
-9. L'argent : monnaie, entreprises, blé distribué, marchés.
+9. L'argent. **Décidé par Théo, 27 décembre 2026 : un capitalisme tenu par le pouvoir.** Il y a des entreprises, des marques et de la publicité, mais les plus grosses appartiennent aux grandes familles et à l'État. On s'enrichit tant qu'on reste loyal. La monnaie est le denier : carte et téléphone, donc l'État voit tout ; le liquide sert au marché noir, et c'est lui que le joueur transporte. Écartés : le blé distribué, et donc les tickets de rationnement et la pénurie que montre encore le jeu (marché de Trajan).
 10. L'ordre : prétoriens, surveillance, tribunaux, damnatio memoriae.
 
 **Ce que le joueur voit et affronte**
