@@ -52,9 +52,14 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026 : l’histoire est refaite sur le nouvel univers (`univers.md`). Tout ce qui est décrit plus haut est l’ancienne version, encore dans le jeu.
 - 27 déc. 2026 : un créateur de personnage ouvre le jeu, avec 3 ou 4 passés au choix. Chaque passé a un début complètement différent, puis les débuts se rejoignent ; il garde quelques effets sur la suite, comme dans *Cyberpunk 2077*.
 - 27 déc. 2026 : la première arme à feu n’est pas forcément le centre de l’intrigue. Théo n’a pas encore tranché.
+- 27 déc. 2026 : passés retenus : le combattant du Colisée, de milieu de tableau, que certains reconnaissent en parlant de sa carrière « ratée » ; l’enfant de grande famille ; le militaire. Le pérégrin est refusé.
+- 27 déc. 2026 : point commun validé. Chacun perd sa place dans Rome et se retrouve à travailler pour le même intermédiaire.
+- 27 déc. 2026 : aucun sacrifice dans ce monde, ni humain ni autre. On fait seulement des offrandes aux dieux.
 
-## Nouvelle histoire : propositions de Claude, à valider
-Quatre passés : la vedette du Colisée, l’enfant de grande famille, le légionnaire, le pérégrin de la Hanse. En réserve : l’enfant de Suburre. Point commun : chacun perd sa place dans Rome et se retrouve à devoir travailler pour le même intermédiaire.
+## Nouvelle histoire : à trancher
+- [ ] La chute de l’enfant de grande famille.
+- [ ] La chute du militaire.
+- [ ] Un quatrième passé, à la place du pérégrin ?
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
