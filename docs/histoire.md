@@ -59,9 +59,12 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026, le quatrième passé : l’enfant de Suburre. Coursier pour la pègre, il se fait voler une livraison et doit une somme impossible à rembourser.
 - 27 déc. 2026, la chute de l’enfant de grande famille : enfant unique, parents aimants. Son père meurt et lui confie la famille et la banque. Son oncle, frère du père, déjà écarté une fois de l’héritage, lui fait signer des papiers « pour l’aider ». La fraude éclate, tout porte son nom, il perd tout et l’oncle prend la tête de la famille.
 - 27 déc. 2026, l’intermédiaire : Fausta, patronne de vieux thermes à Suburre. On y laisse son téléphone, donc tous les camps viennent y parler. Elle entend tout et donne les contrats. Ses thermes sont le point d’attache du joueur. Le combattant y soigne ses blessures, l’enfant de grande famille y suit la trace d’un ami de son père, le militaire y cherche un ancien camarade, l’enfant de Suburre lui doit de l’argent.
+- 27 déc. 2026, plusieurs intermédiaires : Fausta est la première. On en rencontre ensuite d’autres, de diverses factions, présentés les uns par les autres ou croisés par hasard au détail d’une rue.
+- 27 déc. 2026, des fils narratifs indépendants : ils n’ont pas tous à mener au même dénouement ni à la même trame de fond. Exemple de Théo : aider les chrétiens à exfiltrer des personnes découvertes, sans lien avec la succession. Une trame de fond reste possible.
 
 ## Nouvelle histoire : à trancher
-- [ ] Le centre de l’intrigue.
+- [ ] La trame de fond : la succession du Princeps, malade en secret (proposition de Claude) ?
+- [ ] Le fil et l’intermédiaire de chaque faction.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
