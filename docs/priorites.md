@@ -25,12 +25,14 @@ Rien. Le prochain chantier se choisit ici.
 | 26 déc. 2026 | Le jeu se passe en 2027, an 2780 de la fondation : époque actuelle, pas de futur cyberpunk ; loups robots et quelques quartiers à néons gardés |
 | 27 déc. 2026 | Titre : Roma 2780 pour l'instant, Nox Romana en réserve (`univers.md`) |
 | 27 déc. 2026 | Les armes à feu n'ont jamais été inventées ; arcs, arbalètes et armes électriques à la place. Annule « armes à feu et glaive » du 26 décembre |
+| 27 déc. 2026 | Un bruit de foule en fond, mais mieux fait que le premier |
+| 27 déc. 2026 | L'orichalque, alliage léger et très résistant, justifie des armures répandues |
 | 27 déc. 2026 | Fondations de l'univers posées, l'ancien univers est remplacé (`univers.md`) |
 | 26 déc. 2026 | Ton plus sombre ; voiture à la place du char ; armes à feu et glaive |
 | 26 déc. 2026 | Voix en latin uniquement, après validation de l'histoire |
 | 26 déc. 2026 | Passants vulnérables, sang, police romaine |
 | 26 déc. 2026 | La voiture va dans la direction appuyée |
 | 26 déc. 2026 | Nox est une IA holographique ; elle disparaît en voiture |
-| 26 déc. 2026 | Pas de bruit de foule en fond |
+| 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |

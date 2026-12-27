@@ -68,7 +68,7 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
 - **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
 - La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
-- **Le christianisme est interdit.** Les chrétiens sont une minorité pourchassée, avec une persécution comparable à celle des juifs sous les nazis. Des quêtes leur seront liées.
+- **Le christianisme est interdit.** Les chrétiens sont une minorité pourchassée. Le niveau de référence est la Chine avec les musulmans ouïghours, pas les nazis : surveillance, lieux de culte fermés, arrestations, camps de rééducation, travaux forcés. Pas d'extermination. (Précisé par Théo le 27 décembre 2026.) Des quêtes leur seront liées.
 - **Les juifs** sont tolérés, fichés, taxés et dispensés d'offrande. Ils savent que cela peut basculer.
 
 ## La vie de tous les jours
@@ -84,7 +84,8 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 ## La technique et les armes
 - Même niveau que notre monde, IA comprise, sans IA omniprésente.
 - **Les armes à feu n'ont jamais été inventées** (Théo, 27 décembre 2026). C'est la grande différence avec notre monde. Elle permet un vrai combat façon Souls. Cette décision remplace toutes les précédentes sur les armes à feu.
-- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. Les armures sont très avancées.
+- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. 
+- **L'orichalque** (idée de Théo, 27 décembre 2026) : un alliage découvert dans ce monde, qui permet des armures très résistantes, légères et confortables. Elles sont donc répandues. C'est la petite touche d'Antiquité et de fantaisie, dans un ensemble qui reste cohérent.
 - **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
 - **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
 - **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
@@ -101,12 +102,14 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
 - Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
+Question ouverte de Théo, 27 décembre 2026 : supprimer complètement le pétrole ? Proposition de Claude : il est connu depuis l'Antiquité sous forme de bitume, mais personne ne l'a jamais exploité à grande échelle. Conséquence visible : presque pas de plastique, donc une ville de métal, verre, céramique, cuir, bois et tissu.
+
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
 
 **Belle et inquiétante.** Le jour, lumière dorée sur le marbre, terrasses et fontaines ; puis on remarque les caméras et une affiche arrachée. La nuit, la pluie et les néons prennent le dessus.
 
-**Les sons :** pas de foule en fond, mais des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
+**Les sons :** un bruit de foule en fond, bien meilleur que celui retiré au début (Théo, 27 décembre 2026), avec des sons précis : cloche de temple, tram, télé derrière une fenêtre, drone.
 
 Quartiers gardés pour l'instant, la carte pourra changer :
 
@@ -136,7 +139,9 @@ Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, �
 - les textes du décor, à passer en latin et en chiffres romains ;
 - le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
 - le bruit de moteur de la voiture, à rendre électrique ;
-- Nox en hologramme, à retirer.
+- Nox en hologramme, à retirer ;
+- le bruit de foule, à refaire en mieux ;
+- les armures, à montrer en orichalque.
 
 L'ancienne description des lieux et des intérieurs reste dans l'historique Git de ce fichier (version du 26 décembre 2026).
 
