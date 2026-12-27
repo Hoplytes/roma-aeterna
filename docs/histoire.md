@@ -49,6 +49,12 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 26 déc. 2026 : l’histoire se passe en 2027, dans un monde proche du nôtre.
 - 26 déc. 2026 : Nox n’est plus un hologramme, mais une voix dans une oreillette volée aux archives, que Rufus donne au départ. On ne la voit jamais. Pas encore changé dans le jeu.
 - 26 déc. 2026 : histoire en pause. Les fondations de l’univers passent d’abord (`univers.md`) et l’histoire sera probablement refaite ensuite.
+- 27 déc. 2026 : l’histoire est refaite sur le nouvel univers (`univers.md`). Tout ce qui est décrit plus haut est l’ancienne version, encore dans le jeu.
+- 27 déc. 2026 : un créateur de personnage ouvre le jeu, avec 3 ou 4 passés au choix. Chaque passé a un début complètement différent, puis les débuts se rejoignent ; il garde quelques effets sur la suite, comme dans *Cyberpunk 2077*.
+- 27 déc. 2026 : la première arme à feu n’est pas forcément le centre de l’intrigue. Théo n’a pas encore tranché.
+
+## Nouvelle histoire : propositions de Claude, à valider
+Quatre passés : la vedette du Colisée, l’enfant de grande famille, le légionnaire, le pérégrin de la Hanse. En réserve : l’enfant de Suburre. Point commun : chacun perd sa place dans Rome et se retrouve à devoir travailler pour le même intermédiaire.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
