@@ -79,8 +79,12 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 ### Le Sénat : le barrage (choisi par Théo, 27 déc. 2026)
 Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport chez un ingénieur trop bavard. Un grand barrage se fissure, la famille propriétaire le sait et le cache, et des villages vivent en dessous. Lieu proposé par Claude : au-dessus de Tibur, sur l’Anio, la rivière qui descend vers Rome. Pas dans les Alpes.
 
+### L’armée : les fidèles de Mithra (choisi par Théo, 27 déc. 2026)
+Des soldats prient en secret un dieu de la Perse, l’ennemie. Varro, centurion et recruteur, demande au joueur de s’infiltrer et de trouver les traîtres. Le joueur passe les épreuves dans des temples souterrains et découvre des hommes loyaux. Mais les chefs veulent des coupables.
+
 ### Quêtes secondaires
 - **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
+- **Le loup** (validé par Théo, 27 déc. 2026), enquête courte : un loup robot a tué des civils pendant un exercice. Officiellement, une panne. En réalité, il a parfaitement obéi.
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
@@ -95,7 +99,7 @@ Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
   - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
-  - Restent l’armée, les prétoriens et la Hanse.
+  - Restent les prétoriens et la Hanse.
 - [ ] Le début du militaire se passe en Syrie, hors de la carte : scène à part, ou début au retour à Rome ?
 
 ## Inspirations données par Théo
