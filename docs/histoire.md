@@ -65,7 +65,7 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - **La succession**, point central, mais pas forcément le seul. Le Princeps est vieux et n’est plus apparu depuis longtemps. La population se doute qu’il est sur la fin ; seuls les proches du pouvoir savent que c’est imminent. Sa mort bouscule tout, comme celle d’Hitler dans *The Man in the High Castle*.
   - **L’effacé**, ambiance d’enquête policière : percer le mystère de cette personne et de ce qu’elle a fait.
   - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement. Le joueur soupçonne d’abord, dans un ordre ou dans l’autre, l’armée romaine et une famille du Sénat, avant de découvrir que cela vient de l’extérieur. Ingrid, son contact à la Hanse, s’en doutait et a préféré ne pas poser de questions.
-  - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Un contrat tourne mal et le joueur repart avec, sans que personne le sache. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
+  - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Le joueur doit porter un paquet à une adresse. Le destinataire est mort, le client ne répond plus, personne ne réclame. Il garde le paquet, puis des gens commencent à poser des questions. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie. Elle n’ira sans doute pas plus loin que les campagnes autour de Rome.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
 
@@ -101,6 +101,7 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
+- [ ] L’arme à feu : qui l’a inventée, et comment comprend-on ce que c’est ?
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
 - [ ] L’effacé : Théo hésite entre l’enfant du Princeps (une fille cachée, opposée à lui, dont il a signé l’effacement) et un historien qui avait trouvé un document sur Aurélien. Laissé de côté le 27 déc. 2026.
 - [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo), et empêcher une route terrestre entre la Chine et la Méditerranée (proposition de Claude) ?
@@ -112,7 +113,6 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
   - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
-- [ ] L’arme à feu : le contrat qui tourne mal, comment ?
 - [ ] Le début du militaire se passe en Syrie, hors de la carte : scène à part, ou début au retour à Rome ?
 
 ## Inspirations données par Théo
