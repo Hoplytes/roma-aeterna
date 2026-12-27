@@ -104,7 +104,7 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Les citoyens ont le droit de porter une arme blanche en public, par tradition.
    - Les combats honorables se font à l'arme blanche, comme le katana chez les samouraïs.
    - Les combattants du Colisée ont la popularité de nos joueurs de foot.
-   - Question de Théo, ouverte : comment justifier que des ennemis tirent et que le joueur réponde au glaive ? Proposition de Claude : l'armure du joueur encaisse les balles, et chaque tir doit être autorisé à distance, ce qui prend quelques secondes et laisse le temps d'approcher.
+   - Face aux tireurs, décidé le même jour : l'armure du joueur encaisse les balles, donc quelques tirs ne le tuent pas. Les tireurs sont rares et s'éliminent en premier, comme les archers des Souls. Le joueur peut avoir une arme à feu piratée, avec très peu de balles. Écarté : l'autorisation à distance de chaque tir.
    - Proposition de Claude, à confirmer : internet romain fermé et surveillé, chaînes de la Hanse captées en contrebande.
 9. L'argent : monnaie, entreprises, blé distribué, marchés.
 10. L'ordre : prétoriens, surveillance, tribunaux, damnatio memoriae.
@@ -112,7 +112,9 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
 **Ce que le joueur voit et affronte**
 11. La ville : architecture, monuments, quartiers riches, pauvres, à néons.
 12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
-13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ?
+13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ? Première liste de Claude, demandée par Théo le 27 décembre 2026, à trier :
+   - Ennemis courants : voyou de Suburre, vigile (police de rue), prétorien au glaive, tireur prétorien, légionnaire au bouclier, loup robot, aigle drone, rétiaire (filet et trident), frumentaire (agent secret en civil).
+   - Boss : le Champion du Colisée ; le Centurion de Syrie, en exosquelette ; la Meute et son maître-chien ; la Frumentaire, dans la vapeur des thermes ; le Grand Pontife, dans la fumée du temple ; le Taureau, blindé antiémeute dans le métro ; le Préfet du prétoire, qui exige un duel d'honneur puis sort un pistolet quand il perd.
 14. Les médias : que montrent les écrans, la presse, la propagande, les jeux retransmis ?
 15. L'ambiance : lumière, sons, météo, ce qu'on doit ressentir en marchant dans Rome.
 
