@@ -38,13 +38,13 @@ Une guerre froide oppose plusieurs puissances. Les alliances sont mises de côt�
 | Yamato (Japon) | Champion de la robotique, vend à Rome les pièces des loups robots |
 | Le Mexique, Tiwanaku (Andes), Cahokia | Puissances plus lointaines |
 
-Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse.
+Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse. Au Moyen-Orient, un cessez-le-feu a stabilisé la situation, mais elle reste explosive (Théo, 27 décembre 2026).
 
 **L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
 
 ## Le pouvoir
 Rome est une dictature qui se dit république. Trois pouvoirs se détestent et se trahissent ; le peuple voit un pouvoir uni.
-- **Le Princeps**, « premier citoyen » : la force. Il commande la police, les prétoriens, les services secrets, la propagande et la diplomatie. Il doit payer tout cela et n'est jamais sûr de l'armée.
+- **Le Princeps**, « premier citoyen » : la force. Il commande la police, les prétoriens, les services secrets, la propagande et la diplomatie. Il doit payer tout cela et n'est jamais sûr de l'armée. Il est vieux et n'est plus apparu en public depuis longtemps. La population se doute qu'il est sur la fin ; seuls les proches du gouvernement savent que c'est imminent (Théo, 27 décembre 2026).
 - **Le Sénat** des grandes familles : l'argent. Banques, usines, médias, terres. Il nomme le Princeps sur le papier et signe en pratique. Il veut un Princeps faible.
 - **L'armée :** l'arbitre. Celui qu'elle suit gagne.
 
@@ -145,7 +145,7 @@ Propositions de Claude, à confirmer : ne jamais expliquer la bascule d'un bloc,
 ## Ce qui change dans le jeu
 Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, à reprendre lors d'un chantier :
 - la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
-- l'Empereur invisible et Séjan, remplacés par le Princeps ;
+- l'Empereur, remplacé par le Princeps, vieux et absent ; Séjan, à revoir côté histoire ;
 - le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
 - les 41 217 personnes effacées : la damnatio memoriae devient rare ;
 - les textes du décor, à passer en latin et en chiffres romains ;
