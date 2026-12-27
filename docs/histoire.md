@@ -64,14 +64,15 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026, quatre grands fils :
   - **La succession**, point central, mais pas forcément le seul. Le Princeps est vieux et n’est plus apparu depuis longtemps. La population se doute qu’il est sur la fin ; seuls les proches du pouvoir savent que c’est imminent. Sa mort bouscule tout, comme celle d’Hitler dans *The Man in the High Castle*.
   - **L’effacé**, ambiance d’enquête policière : percer le mystère de cette personne et de ce qu’elle a fait.
-  - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces.
+  - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement.
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Un contrat tourne mal et le joueur repart avec, sans que personne le sache. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
 - [ ] L’effacé : Théo hésite entre l’enfant du Princeps (une fille cachée, opposée à lui, dont il a signé l’effacement) et un historien qui avait trouvé un document sur Aurélien. Laissé de côté le 27 déc. 2026.
-- [ ] La guerre fabriquée : qui est derrière l’attentat ?
+- [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo), et empêcher une route terrestre entre la Chine et la Méditerranée (proposition de Claude) ?
+- [ ] Ce que savait Ingrid, le contact de la Hanse (proposition de Claude).
 - [ ] Le fil et l’intermédiaire de chaque faction.
 
 ## Inspirations données par Théo
