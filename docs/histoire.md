@@ -68,7 +68,9 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Le joueur doit porter un paquet à une adresse. Le destinataire est mort, le client ne répond plus, personne ne réclame. Il garde le paquet, puis des gens commencent à poser des questions. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie. Elle n’ira sans doute pas plus loin que les campagnes autour de Rome.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
-- 27 déc. 2026 : Théo penche pour que les feux d’artifice n’existent pas non plus dans ce monde.
+- 27 déc. 2026 : ni feux d’artifice, ni explosifs de mine dans ce monde. On creuse avec des pelleteuses et des foreuses électriques.
+- 27 déc. 2026 : la ville est dense et garde la majorité de l’intrigue. Peu de personnages à la campagne. À la fin, vérifier la part de l’intrigue qui se passe hors de la ville.
+- 27 déc. 2026 : l’arme à feu vient de la redécouverte d’un vieux texte chinois. L’essai dans un jardin est refusé, peu crédible.
 
 ## Nouvelle histoire : les fils des factions
 ### Les chrétiens (validé par Théo, 27 déc. 2026)
@@ -102,7 +104,9 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
-- [ ] L’arme à feu : qui l’a inventée, et comment comprend-on ce que c’est ?
+- [ ] L’attentat sans explosif : quelle méthode ? Piste de Claude : des loups robots détournés pendant la cérémonie.
+- [ ] L’arme à feu : comment passe-t-on du texte chinois à l’objet ? Piste de Claude : une traductrice et un chimiste de l’université, à Rome ; le chimiste est le destinataire mort, la traductrice est la cliente disparue.
+- [ ] L’atelier de Miriam : à Rome plutôt qu’à Préneste ?
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
 - [ ] L’effacé : Théo hésite entre l’enfant du Princeps (une fille cachée, opposée à lui, dont il a signé l’effacement) et un historien qui avait trouvé un document sur Aurélien. Laissé de côté le 27 déc. 2026.
 - [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo), et empêcher une route terrestre entre la Chine et la Méditerranée (proposition de Claude) ?
