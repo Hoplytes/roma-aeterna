@@ -113,7 +113,13 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Trois forces : les vigiles (police de tous les jours, débordée, parfois corrompue), les prétoriens (force d'élite du régime, visible et crainte), les frumentaires (services secrets, invisibles).
 
 **Ce que le joueur voit et affronte**
-11. La ville : architecture, monuments, quartiers riches, pauvres, à néons.
+11. La ville. **Décidé par Théo, 27 décembre 2026 : tout est mélangé.** Une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes : chaque époque a construit sur la précédente. Quartiers gardés pour l'instant, la carte de la ville pourra changer plus tard :
+   - Le Palatin et le Forum : le pouvoir, marbre propre, drapeaux, prétoriens partout.
+   - Le quartier des tours : banques et grandes familles, verre et acier.
+   - Suburre : populaire, serrée, néons et marchés de nuit.
+   - Le Trastevere : étrangers, ambassades, espions, contrebande.
+   - Ostie : le port, les docks, les usines où travaillent les servants.
+   - Les catacombes : sous la ville, où les chrétiens se cachent.
 12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
 13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ? À voir plus tard dans la discussion Gameplay, à la demande de Théo (27 décembre 2026).
 14. Les médias : que montrent les écrans, la presse, la propagande, les jeux retransmis ?
