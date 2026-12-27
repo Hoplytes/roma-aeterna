@@ -58,9 +58,9 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026, la chute du militaire : à la frontière de Syrie, il découvre que son général vend du matériel à la Perse. Il fait un rapport, le rapport disparaît, et c’est lui qu’on renvoie pour vol.
 - 27 déc. 2026, le quatrième passé : l’enfant de Suburre. Coursier pour la pègre, il se fait voler une livraison et doit une somme impossible à rembourser.
 - 27 déc. 2026, la chute de l’enfant de grande famille : enfant unique, parents aimants. Son père meurt et lui confie la famille et la banque. Son oncle, frère du père, déjà écarté une fois de l’héritage, lui fait signer des papiers « pour l’aider ». La fraude éclate, tout porte son nom, il perd tout et l’oncle prend la tête de la famille.
+- 27 déc. 2026, l’intermédiaire : Fausta, patronne de vieux thermes à Suburre. On y laisse son téléphone, donc tous les camps viennent y parler. Elle entend tout et donne les contrats. Ses thermes sont le point d’attache du joueur. Le combattant y soigne ses blessures, l’enfant de grande famille y suit la trace d’un ami de son père, le militaire y cherche un ancien camarade, l’enfant de Suburre lui doit de l’argent.
 
 ## Nouvelle histoire : à trancher
-- [ ] Qui est l’intermédiaire, et comment les quatre débuts mènent à lui ?
 - [ ] Le centre de l’intrigue.
 
 ## Inspirations données par Théo
