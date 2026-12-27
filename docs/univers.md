@@ -1,6 +1,6 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo. Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
@@ -96,7 +96,10 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 
 **Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole tient peu de place.
 
-Propositions de Claude, à confirmer : Rome tire son courant de ses aqueducs et barrages ; les puissances se disputent le cuivre et le lithium plutôt que le pétrole ; les avions existent mais restent rares et chers, on voyage surtout en train rapide ; les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
+- **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
+- Rome tire son courant de ses aqueducs et de ses barrages.
+- Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
+- Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
