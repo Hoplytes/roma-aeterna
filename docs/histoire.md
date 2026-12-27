@@ -86,11 +86,14 @@ Des soldats prient en secret un dieu de la Perse, l’ennemie. Varro, centurion 
 Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sache, même les autres prétoriens. Le joueur comprend pour qui il vient : il fait partie des rares à savoir que le Princeps est mourant. Ce fil ouvre la succession. Il ne commence pas en cellule (Théo).
 
 - Validé : Cassian, officier prétorien, aborde le joueur aux thermes de Fausta, sans uniforme. Le joueur conduit ensuite la chirurgienne au palais, de nuit, par les passages sous le Palatin.
-- Validé : la chirurgienne ne vient pas de la Hanse, déjà trop mise en avant. Proposition de Claude : l’Inde, pays non aligné.
+- Validé : la chirurgienne ne vient pas de la Hanse, déjà trop mise en avant. Elle vient de l’Inde, pays non aligné.
 - Validé : le joueur ne voit jamais directement le Princeps. Tout reste subtil, il comprend par lui-même.
 - Validé : le joueur n’attend pas pendant l’opération. Il livre la chirurgienne et repart.
 - Validé : Cassian est un salaud. Plusieurs jours après, il fait tuer la chirurgienne et traque le joueur pour l’éliminer aussi. C’est le joueur qui le tue. Cassian est l’un des intermédiaires qu’on peut tuer.
-- À valider : les indices qui font comprendre, pendant le trajet et après, qu’il s’agit du Princeps.
+- Validé, les indices :
+  - pendant le trajet : la fiche du patient, « 88 ans », avec une ligne noire à la place du nom ; la chirurgienne regarde une affiche du Princeps et demande de quand date la photo ; les feux passent au vert, les barrages s’ouvrent, les drones se détournent ;
+  - les jours suivants : à la télé, le Princeps souhaite de bonnes fêtes, et les arbres sont en fleurs derrière lui alors qu’on est en décembre ; une « touriste indienne » meurt dans un accident de voiture, et on reconnaît sa valise ;
+  - Cassian, avant de mourir : « Dans un mois, plus personne ne te cherchera. On aura tous d’autres soucis. »
 
 ### Quêtes secondaires
 - **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
@@ -109,7 +112,7 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
   - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
-  - Reste la Hanse.
+- [ ] L’arme à feu : le contrat qui tourne mal, comment ?
 - [ ] Le début du militaire se passe en Syrie, hors de la carte : scène à part, ou début au retour à Rome ?
 
 ## Inspirations données par Théo
