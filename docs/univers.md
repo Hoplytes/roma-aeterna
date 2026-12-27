@@ -120,7 +120,14 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Le Trastevere : étrangers, ambassades, espions, contrebande.
    - Ostie : le port, les docks, les usines où travaillent les servants.
    - Les catacombes : sous la ville, où les chrétiens se cachent.
-12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
+12. Les factions. **Décidé par Théo, 27 décembre 2026 :** on ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les autres, et le joueur peut faire celles de toutes.
+   - Le Princeps et ses prétoriens : la force. Il commande prétoriens, services secrets, police, propagande et diplomatie. Faiblesse : l'argent, et la loyauté incertaine de l'armée.
+   - Le Sénat des grandes familles : l'argent (banques, usines, médias, terres). Sur le papier, il vote les lois et nomme le Princeps ; en pratique, il signe. Faiblesse : divisé, et chaque sénateur peut être effacé. Il veut un Princeps faible.
+   - L'armée : épuisée par la Syrie, elle méprise les politiciens et sert d'arbitre.
+   - Les chrétiens : cachés, solidaires, divisés entre fuir et résister.
+   - La pègre de Suburre : faux papiers, armes piratées, contrebande.
+   - Les étrangers : agents de la Hanse et de la Perse.
+   - À voir côté histoire : pourquoi toutes les factions font appel au même personnage.
 13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ? À voir plus tard dans la discussion Gameplay, à la demande de Théo (27 décembre 2026).
 14. Les médias : que montrent les écrans, la presse, la propagande, les jeux retransmis ?
 15. L'ambiance : lumière, sons, météo, ce qu'on doit ressentir en marchant dans Rome.
