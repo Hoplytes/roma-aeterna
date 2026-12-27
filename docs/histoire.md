@@ -88,7 +88,8 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - Par un choix direct dans les dernières heures, indépendant de l’arme.
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
-  - Restent la pègre, le Sénat, l’armée, les prétoriens et la Hanse.
+  - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
+  - Restent le Sénat, l’armée, les prétoriens et la Hanse.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
