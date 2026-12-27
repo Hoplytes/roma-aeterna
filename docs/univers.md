@@ -132,7 +132,11 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - un internet romain fermé, surveillé par l'État ;
    - les chaînes de la Hanse, interdites mais captées en cachette ;
    - la statue de Pasquin, où l'on colle la nuit des moqueries anonymes contre le pouvoir.
-15. L'ambiance : lumière, sons, météo, ce qu'on doit ressentir en marchant dans Rome.
+15. L'ambiance. **Décidé par Théo, 27 décembre 2026 : belle et inquiétante.**
+   - Le jour, lumière dorée sur le marbre, terrasses, fontaines. Tout paraît normal, puis on remarque les caméras, les silences, une affiche arrachée. La nuit, la pluie et les néons prennent le dessus.
+   - C'est une dictature, mais pas invivable : il y a de la joie dans la vie de tous les jours, et les habitants ne vivent pas dans une crainte permanente.
+   - Le gouvernement tolère certaines choses pourtant interdites officiellement.
+   - Proposition de Claude pour les sons : pas de foule en fond, mais des sons précis (cloche de temple, tram, télé derrière une fenêtre, drone).
 
 Le titre du jeu vient après.
 
