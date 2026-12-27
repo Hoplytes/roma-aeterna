@@ -69,6 +69,13 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
 
+## Nouvelle histoire : les fils des factions
+### Les chrétiens (validé par Théo, 27 déc. 2026)
+1. **La rencontre.** Un client engage le joueur pour retrouver une femme qui lui aurait volé de l’argent. Il la retrouve en Campanie, dans l’arrière-boutique d’une papeterie : Miriam y fabrique de faux certificats d’offrande. Le client travaillait pour l’État, et ses agents ont suivi le joueur, devenu lui aussi un témoin gênant. Ils s’en sortent ensemble. Choix sur la manière : se battre, lancer une fausse piste, ou brûler l’atelier pour faire croire à la mort de Miriam. Elle laisse une adresse, valable tout le jeu.
+2. **Les passages.** Deux ou trois familles à faire sortir, vers Aksoum.
+3. **L’infiltré.** Quelqu’un du réseau parle aux services secrets. Il faut trouver qui, parmi des gens que le joueur a sauvés. Cette personne a ses raisons : on tient sa fille.
+4. **Le camp.** Final en infiltration dans un camp de rééducation, pour sortir le frère de Miriam. Il récite ce qu’on lui a appris et ne veut plus partir.
+
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
@@ -81,7 +88,7 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - Par un choix direct dans les dernières heures, indépendant de l’arme.
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
-  - Chrétiens : la rencontre dans une ruelle est refusée, peu crédible (27 déc. 2026). Suite du fil à choisir : l’infiltré, le camp ou les places.
+  - Restent la pègre, le Sénat, l’armée, les prétoriens et la Hanse.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
