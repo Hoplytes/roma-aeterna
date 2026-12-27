@@ -38,7 +38,9 @@ Une guerre froide oppose plusieurs puissances. Les alliances sont mises de côt�
 | Yamato (Japon) | Champion de la robotique, vend à Rome les pièces des loups robots |
 | Le Mexique, Tiwanaku (Andes), Cahokia | Puissances plus lointaines |
 
-Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse. Au Moyen-Orient, un cessez-le-feu a stabilisé la situation, mais elle reste explosive (Théo, 27 décembre 2026).
+Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse. Au Moyen-Orient, un cessez-le-feu a stabilisé la situation, mais elle reste fragile (Théo, 27 décembre 2026).
+
+**La ligne Chine, Perse, Rome :** une nouvelle ligne de train relie les trois puissances. Son premier train est la cible de l'attentat, un déraillement (Théo, 27 décembre 2026 ; voir `docs/histoire.md`).
 
 **L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
 
@@ -93,16 +95,16 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
 
 **Pourquoi pas d'armes à feu ?** Décidé par Théo, 27 décembre 2026 :
-1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
-2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
+1. Un alchimiste chinois a écrit la recette de la poudre, mais on l'a prise pour une fable pendant mille ans.
+2. Personne ne la connaît avant sa redécouverte à Rome, en 2027. C'est le point de départ du fil sur la première arme à feu (voir `docs/histoire.md`).
+3. Le besoin ne s'est pas fait sentir : armures, arcs et arbalètes n'ont cessé de progresser.
 
 **Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole n'a jamais été exploité.
 
 - **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
 - Rome tire son courant de ses aqueducs et de ses barrages.
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
-- **Pas de feux d'artifice non plus** (souhait de Théo, 27 décembre 2026) : la poudre n'a jamais eu d'usage.
-- **Pas d'explosifs dans les mines ni sur les chantiers** (Théo, 27 décembre 2026) : on creuse avec des pelleteuses et des foreuses électriques.
+- **Aucun explosif n'existe,** pas même les feux d'artifice (Théo, 27 décembre 2026). Dans les mines et sur les chantiers, on creuse avec des pelleteuses et des foreuses électriques.
 
 **Pas de pétrole** (décidé par Théo, 27 décembre 2026) : il est connu depuis l'Antiquité sous forme de bitume, mais n'a jamais été exploité.
 - Presque pas de plastique, seulement un peu à base de plantes : objets en métal, verre, céramique, bois et cuir.
