@@ -51,7 +51,7 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 26 déc. 2026 : histoire en pause. Les fondations de l’univers passent d’abord (`univers.md`) et l’histoire sera probablement refaite ensuite.
 - 27 déc. 2026 : l’histoire est refaite sur le nouvel univers (`univers.md`). Tout ce qui est décrit plus haut est l’ancienne version, encore dans le jeu.
 - 27 déc. 2026 : un créateur de personnage ouvre le jeu, avec 3 ou 4 passés au choix. Chaque passé a un début complètement différent, puis les débuts se rejoignent ; il garde quelques effets sur la suite, comme dans *Cyberpunk 2077*.
-- 27 déc. 2026 : la première arme à feu n’est pas forcément le centre de l’intrigue. Théo n’a pas encore tranché.
+- 27 déc. 2026 : la première arme à feu n’est pas forcément le centre de l’intrigue. Théo n’a pas encore tranché. (Précisé plus bas : c’est l’un des quatre grands fils.)
 - 27 déc. 2026 : passés retenus : le combattant du Colisée, de milieu de tableau, que certains reconnaissent en parlant de sa carrière « ratée » ; l’enfant de grande famille ; le militaire. Le pérégrin est refusé.
 - 27 déc. 2026 : point commun validé. Chacun perd sa place dans Rome et se retrouve à travailler pour le même intermédiaire.
 - 27 déc. 2026 : aucun sacrifice dans ce monde, ni humain ni autre. On fait seulement des offrandes aux dieux.
@@ -61,9 +61,15 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026, l’intermédiaire : Fausta, patronne de vieux thermes à Suburre. On y laisse son téléphone, donc tous les camps viennent y parler. Elle entend tout et donne les contrats. Ses thermes sont le point d’attache du joueur. Le combattant y soigne ses blessures, l’enfant de grande famille y suit la trace d’un ami de son père, le militaire y cherche un ancien camarade, l’enfant de Suburre lui doit de l’argent.
 - 27 déc. 2026, plusieurs intermédiaires : Fausta est la première. On en rencontre ensuite d’autres, de diverses factions, présentés les uns par les autres ou croisés par hasard au détail d’une rue.
 - 27 déc. 2026, des fils narratifs indépendants : ils n’ont pas tous à mener au même dénouement ni à la même trame de fond. Exemple de Théo : aider les chrétiens à exfiltrer des personnes découvertes, sans lien avec la succession. Une trame de fond reste possible.
+- 27 déc. 2026, quatre grands fils :
+  - **La succession**, point central, mais pas forcément le seul. Le Princeps est vieux et n’est plus apparu depuis longtemps. La population se doute qu’il est sur la fin ; seuls les proches du pouvoir savent que c’est imminent. Sa mort bouscule tout, comme celle d’Hitler dans *The Man in the High Castle*.
+  - **L’effacé**, ambiance d’enquête policière : percer le mystère de cette personne et de ce qu’elle a fait.
+  - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces.
+  - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*.
 
 ## Nouvelle histoire : à trancher
-- [ ] La trame de fond : la succession du Princeps, malade en secret (proposition de Claude) ?
+- [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
+- [ ] Le lien entre le joueur et la première arme à feu.
 - [ ] Le fil et l’intermédiaire de chaque faction.
 
 ## Inspirations données par Théo
