@@ -102,7 +102,7 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - Rome tire son courant de ses aqueducs et de ses barrages.
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
 - **Pas de feux d'artifice non plus** (souhait de Théo, 27 décembre 2026) : la poudre n'a jamais eu d'usage.
-- À confirmer, proposition de Claude : il existe seulement des explosifs de chantier, inventés tard par la chimie, pour les mines et les tunnels. L'État les contrôle et presque personne ne les connaît. Ils rendent possibles un attentat à la bombe et l'invention de la première arme à feu.
+- **Pas d'explosifs dans les mines ni sur les chantiers** (Théo, 27 décembre 2026) : on creuse avec des pelleteuses et des foreuses électriques.
 
 **Pas de pétrole** (décidé par Théo, 27 décembre 2026) : il est connu depuis l'Antiquité sous forme de bitume, mais n'a jamais été exploité.
 - Presque pas de plastique, seulement un peu à base de plantes : objets en métal, verre, céramique, bois et cuir.
