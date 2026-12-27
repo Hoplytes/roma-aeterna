@@ -1,6 +1,6 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo. Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
@@ -82,11 +82,19 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - **La langue :** dans le décor, tout est en latin et en chiffres romains. Dans l'interface, tout est en français (ou en anglais) avec des chiffres arabes.
 
 ## La technique et les armes
-- Même niveau que notre monde, IA comprise, sans IA omniprésente. Les loups robots restent, dans l'esprit des chiens robots armés actuels.
-- Les armes à feu sont tracées, contrôlées par l'État et verrouillées par empreinte.
-- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame.
-- Les armures pare-balles sont très avancées : quelques balles ne tuent pas le joueur.
-- Les tireurs sont rares et s'éliminent en premier, comme les archers des Souls. Le joueur peut avoir une arme à feu piratée, avec très peu de balles.
+- Même niveau que notre monde, IA comprise, sans IA omniprésente.
+- **Les armes à feu n'ont jamais été inventées** (Théo, 27 décembre 2026). C'est la grande différence avec notre monde. Elle permet un vrai combat façon Souls. Cette décision remplace toutes les précédentes sur les armes à feu.
+- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. Les armures sont très avancées.
+- **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
+- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
+- **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
+- **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
+
+Proposition de Claude, à confirmer, pour expliquer l'absence d'armes à feu :
+1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que bien plus tard.
+2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
+3. Le tonnerre et le feu sont sacrés : la foudre appartient à Jupiter, le feu à Ahura Mazda. Tuer avec est un sacrilège.
+Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
@@ -121,6 +129,7 @@ Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, �
 - le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
 - les 41 217 personnes effacées : la damnatio memoriae devient rare ;
 - les textes du décor, à passer en latin et en chiffres romains ;
+- le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
 - Nox en hologramme, à retirer.
 
 L'ancienne description des lieux et des intérieurs reste dans l'historique Git de ce fichier (version du 26 décembre 2026).
