@@ -70,7 +70,8 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
 - [ ] Pourquoi le joueur ne peut pas utiliser l’arme (proposition de Claude : personne n’a jamais vu d’arme à feu, le personnage ignore longtemps ce qu’il porte).
-- [ ] L’effacé : qui est cette personne, et qu’a-t-elle fait ?
+- [ ] L’effacé : Théo hésite entre l’enfant du Princeps (une fille cachée, opposée à lui, dont il a signé l’effacement) et un historien qui avait trouvé un document sur Aurélien. Laissé de côté le 27 déc. 2026.
+- [ ] La guerre fabriquée : qui est derrière l’attentat ?
 - [ ] Le fil et l’intermédiaire de chaque faction.
 
 ## Inspirations données par Théo
