@@ -112,9 +112,7 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
 **Ce que le joueur voit et affronte**
 11. La ville : architecture, monuments, quartiers riches, pauvres, à néons.
 12. Les factions : qui s'oppose à qui, et peut-on rejoindre un camp ?
-13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ? Première liste de Claude, demandée par Théo le 27 décembre 2026, à trier :
-   - Ennemis courants : voyou de Suburre, vigile (police de rue), prétorien au glaive, tireur prétorien, légionnaire au bouclier, loup robot, aigle drone, rétiaire (filet et trident), frumentaire (agent secret en civil).
-   - Boss : le Champion du Colisée ; le Centurion de Syrie, en exosquelette ; la Meute et son maître-chien ; la Frumentaire, dans la vapeur des thermes ; le Grand Pontife, dans la fumée du temple ; le Taureau, blindé antiémeute dans le métro ; le Préfet du prétoire, qui exige un duel d'honneur puis sort un pistolet quand il perd.
+13. Les adversaires : d'où viennent des boss impressionnants dans un monde réaliste ? À voir plus tard dans la discussion Gameplay, à la demande de Théo (27 décembre 2026).
 14. Les médias : que montrent les écrans, la presse, la propagande, les jeux retransmis ?
 15. L'ambiance : lumière, sons, météo, ce qu'on doit ressentir en marchant dans Rome.
 
