@@ -74,7 +74,10 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - [ ] L’intérêt de la Hanse : affaiblir deux superpuissances (piste de Théo), et empêcher une route terrestre entre la Chine et la Méditerranée (proposition de Claude) ?
 - [ ] Les deux fausses pistes (proposition de Claude) : chacune révèle une vraie faute, sans lien avec la bombe. L’armée vend des explosifs au marché noir ; la famille du Sénat a parié en bourse sur la fin du cessez-le-feu.
 - [ ] La fin de l’enquête (proposition de Claude) : dire la vérité à l’OCN, la donner à Rome, ou se taire contre un service.
-- [ ] La succession : comment se décide-t-elle, et quel rôle joue le joueur ?
+- [ ] La succession. Théo aime les trois pistes et décidera plus tard (27 déc. 2026). Trois prétendants proposés : le préfet des prétoriens, une sénatrice des grandes familles, un général populaire.
+  - Par l’arme : celui à qui le joueur la remet prend le pouvoir ; détruite, les trois se partagent Rome.
+  - Par un choix direct dans les dernières heures, indépendant de l’arme.
+  - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
 
 ## Inspirations données par Théo
