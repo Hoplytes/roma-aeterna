@@ -112,11 +112,11 @@ Idées de Claude que Théo n'a pas encore validées mot pour mot :
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
-- **Histoire :** pourquoi toutes les factions font appel au même personnage, et ce que devient Nox, qui n'est plus un hologramme.
+- **Histoire :** pourquoi toutes les factions font appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
 - **Plus tard :** les alliances, la carte de la ville, Lutèce, Carthage et Alexandrie.
 
 ## Ce qui change dans le jeu
-Rien n'est encore fait dans `rome/`. À reprendre lors d'un chantier :
+Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, à reprendre lors d'un chantier :
 - le titre, et la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
 - l'Empereur invisible et Séjan, remplacés par le Princeps ;
 - le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
