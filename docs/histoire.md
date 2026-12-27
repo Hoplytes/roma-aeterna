@@ -68,6 +68,7 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Le joueur doit porter un paquet à une adresse. Le destinataire est mort, le client ne répond plus, personne ne réclame. Il garde le paquet, puis des gens commencent à poser des questions. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie. Elle n’ira sans doute pas plus loin que les campagnes autour de Rome.
 - 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
+- 27 déc. 2026 : Théo penche pour que les feux d’artifice n’existent pas non plus dans ce monde.
 
 ## Nouvelle histoire : les fils des factions
 ### Les chrétiens (validé par Théo, 27 déc. 2026)
