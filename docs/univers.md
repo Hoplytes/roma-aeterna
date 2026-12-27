@@ -1,6 +1,6 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à revoir » ou « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
@@ -59,7 +59,11 @@ Rome est une dictature qui se dit république. Trois pouvoirs se détestent et s
 ## La société
 L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont condamnées à des **travaux forcés**, comme en Chine ou en Russie aujourd'hui. C'est une peine, pas une caste ni une catégorie de la population.
 
-**À revoir avec Théo :** les différents niveaux de la société. Les quatre étages proposés par Claude sont écartés.
+**Les citoyens** ont tous les mêmes droits sur le papier, provinces comprises. Comme dans la vraie vie, l'argent, le statut social et les relations font la vie d'une personne. On croise des très riches, une classe moyenne plutôt contente de son sort et des quartiers populaires.
+
+**Les étrangers** installés à Rome n'ont pas de droits civiques, comme dans beaucoup de pays, avec une touche de « métèque » de l'Antiquité. Ils dépendent d'un permis de séjour et peuvent être expulsés.
+
+Propositions de Claude, à confirmer : comme les métèques d'Athènes, l'étranger paie une taxe spéciale et doit avoir un citoyen pour garant. Le mot officiel est « pérégrin », le vrai terme romain ; « métèque » est l'insulte de la rue.
 
 ## La religion
 - Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival : Ahura Mazda, Anahita et Mithra. Mithra a des fidèles secrets dans l'armée romaine, soupçonnés de trahison.
