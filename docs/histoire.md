@@ -67,6 +67,7 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
   - **La guerre fabriquée**, plus politique. Le Moyen-Orient est stabilisé par un cessez-le-feu. Quelqu’un prépare un attentat pour rallumer la guerre ; il faut enquêter sur la cellule terroriste et l’en empêcher. Le joueur n’a pas forcément transporté de pièces. **La Hanse est derrière l’attentat, en secret.** Pendant une grande partie du jeu, beaucoup d’éléments font croire que ce pays a un meilleur fond que les autres ; on découvre qu’il se salit aussi les mains pour ses intérêts. Tous les mêmes, finalement. Le joueur soupçonne d’abord, dans un ordre ou dans l’autre, l’armée romaine et une famille du Sénat, avant de découvrir que cela vient de l’extérieur. Ingrid, son contact à la Hanse, s’en doutait et a préféré ne pas poser de questions.
   - **La première arme à feu**, qui fait écho à la relique de *Cyberpunk 2077*. Un contrat tourne mal et le joueur repart avec, sans que personne le sache. Il ne peut jamais s’en servir. À la fin, il aura peut-être le choix de la remettre à quelqu’un ou de la détruire.
 - 27 déc. 2026 : l’histoire ne se limite pas à la carte actuelle ni à ses quartiers, la carte sera sûrement très agrandie.
+- 27 déc. 2026 : aucun choix ne peut fermer le fil des chrétiens. Le joueur peut l’ignorer ou aller jusqu’au bout, jamais passer à côté. (Claude l’applique aussi aux autres fils, sauf avis contraire de Théo.)
 
 ## Nouvelle histoire : à trancher
 - [ ] Le moment de la mort du Princeps (proposition de Claude : au milieu du jeu).
