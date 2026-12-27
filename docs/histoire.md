@@ -57,9 +57,11 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026 : aucun sacrifice dans ce monde, ni humain ni autre. On fait seulement des offrandes aux dieux.
 - 27 déc. 2026, la chute du militaire : à la frontière de Syrie, il découvre que son général vend du matériel à la Perse. Il fait un rapport, le rapport disparaît, et c’est lui qu’on renvoie pour vol.
 - 27 déc. 2026, le quatrième passé : l’enfant de Suburre. Coursier pour la pègre, il se fait voler une livraison et doit une somme impossible à rembourser.
+- 27 déc. 2026, la chute de l’enfant de grande famille : enfant unique, parents aimants. Son père meurt et lui confie la famille et la banque. Son oncle, frère du père, déjà écarté une fois de l’héritage, lui fait signer des papiers « pour l’aider ». La fraude éclate, tout porte son nom, il perd tout et l’oncle prend la tête de la famille.
 
 ## Nouvelle histoire : à trancher
-- [ ] La chute de l’enfant de grande famille. Théo aime « la signature » (la banque familiale a triché, les papiers portent sa signature, son père lui laisse porter la faute) et veut voir d’autres idées.
+- [ ] Qui est l’intermédiaire, et comment les quatre débuts mènent à lui ?
+- [ ] Le centre de l’intrigue.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
