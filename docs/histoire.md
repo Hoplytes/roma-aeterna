@@ -82,6 +82,11 @@ Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport
 ### L’armée : les fidèles de Mithra (choisi par Théo, 27 déc. 2026)
 Des soldats prient en secret un dieu de la Perse, l’ennemie. Varro, centurion et recruteur, demande au joueur de s’infiltrer et de trouver les traîtres. Le joueur passe les épreuves dans des temples souterrains et découvre des hommes loyaux. Mais les chefs veulent des coupables.
 
+### Les prétoriens : le médecin (choisi par Théo, 27 déc. 2026)
+Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sache, même les autres prétoriens. Le joueur comprend pour qui il vient : il fait partie des rares à savoir que le Princeps est mourant. Ce fil ouvre la succession. Il ne commence pas en cellule (Théo).
+
+Proposition de Claude, à valider : Cassian, officier prétorien, aborde le joueur aux thermes de Fausta, sans uniforme. Après la visite, il reçoit l’ordre de faire disparaître la chirurgienne, qui en sait trop.
+
 ### Quêtes secondaires
 - **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
 - **Le loup** (validé par Théo, 27 déc. 2026), enquête courte : un loup robot a tué des civils pendant un exercice. Officiellement, une panne. En réalité, il a parfaitement obéi.
@@ -99,7 +104,7 @@ Des soldats prient en secret un dieu de la Perse, l’ennemie. Varro, centurion 
   - Sans le joueur : il ne change que le sort des gens qu’il a aidés.
 - [ ] Le fil et l’intermédiaire de chaque faction.
   - Pègre, avec Brocchus, grossiste des marchés de nuit : Théo hésite (27 déc. 2026) entre l’orichalque trafiqué (de fausses armures qui cassent, filière tenue par le fils de Brocchus) et le combat truqué au Colisée (protéger le combattant, le pari et le secret). Cela dépend du nombre d’autres quêtes sur le Colisée. Proposition de Claude : garder les deux, l’orichalque pour la pègre et le combat dans un fil propre au Colisée.
-  - Restent les prétoriens et la Hanse.
+  - Reste la Hanse.
 - [ ] Le début du militaire se passe en Syrie, hors de la carte : scène à part, ou début au retour à Rome ?
 
 ## Inspirations données par Théo
