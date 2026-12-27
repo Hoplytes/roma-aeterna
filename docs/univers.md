@@ -1,12 +1,14 @@
-# Univers de Roma 2780
+# Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf la partie « Propositions à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf le titre et la partie « Propositions à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
 
-## Le titre
-**Roma 2780.** On croit d'abord à un futur lointain, puis on comprend que l'histoire se passe à notre époque : les Romains comptent les années depuis la fondation de Rome, en 753 avant notre ère. 2027 + 753 = 2780, soit MMDCCLXXX.
+## Le titre : à confirmer
+Théo hésite et ne veut pas l'arrêter tout de suite (27 décembre 2026).
+- **Nox Romana**, « la nuit romaine », l'inverse de la *Pax Romana*. Théo cherche d'autres noms de cette forme.
+- **Roma 2780.** On croit d'abord à un futur lointain, puis on comprend que l'histoire se passe à notre époque : les Romains comptent les années depuis la fondation de Rome, en 753 avant notre ère. 2027 + 753 = 2780, soit MMDCCLXXX.
 
 ## Règles
 - Pixel art isométrique, un seul angle de vue. Jour et nuit, météo variable. Pas de contour noir sur les personnages, pas d'aspect « plastique ».
@@ -117,7 +119,7 @@ Idées de Claude que Théo n'a pas encore validées mot pour mot :
 
 ## Ce qui change dans le jeu
 Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, à reprendre lors d'un chantier :
-- le titre, et la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
+- la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
 - l'Empereur invisible et Séjan, remplacés par le Princeps ;
 - le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
 - les 41 217 personnes effacées : la damnatio memoriae devient rare ;
