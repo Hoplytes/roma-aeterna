@@ -50,6 +50,10 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 26 déc. 2026 : Nox n’est plus un hologramme, mais une voix dans une oreillette volée aux archives, que Rufus donne au départ. On ne la voit jamais. Pas encore changé dans le jeu.
 - 26 déc. 2026 : histoire en pause. Les fondations de l’univers passent d’abord (`univers.md`) et l’histoire sera probablement refaite ensuite.
 
+## Inspirations données par Théo
+- 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
+- 27 déc. 2026, *Cyberpunk 2077* : écriture des personnages et interactions avec les factions.
+
 ## À trancher avec Théo
 En pause, à reprendre une fois l’univers posé.
 
