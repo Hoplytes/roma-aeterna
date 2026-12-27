@@ -65,6 +65,7 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 
 ## La religion
 - Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival : Ahura Mazda, Anahita et Mithra. Mithra a des fidèles secrets dans l'armée romaine, soupçonnés de trahison.
+- **Plus aucun sacrifice,** ni humain ni animal, seulement des offrandes aux dieux (Théo, 27 décembre 2026).
 - **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
 - **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
 - La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
