@@ -90,11 +90,13 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
 - **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
 
-Proposition de Claude, à confirmer, pour expliquer l'absence d'armes à feu :
-1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que bien plus tard.
+**Pourquoi pas d'armes à feu ?** Décidé par Théo, 27 décembre 2026 :
+1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
 2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
-3. Le tonnerre et le feu sont sacrés : la foudre appartient à Jupiter, le feu à Ahura Mazda. Tuer avec est un sacrilège.
-Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
+
+**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole tient peu de place.
+
+Propositions de Claude, à confirmer : Rome tire son courant de ses aqueducs et barrages ; les puissances se disputent le cuivre et le lithium plutôt que le pétrole ; les avions existent mais restent rares et chers, on voyage surtout en train rapide ; les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
@@ -119,7 +121,7 @@ On ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
-- **Histoire :** pourquoi toutes les factions font appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
+- **Histoire :** un fil narratif autour de la **première arme à feu**, idée retenue par Théo le 27 décembre 2026. Quelqu'un à Rome vient de la fabriquer, et toutes les factions la veulent. Cela peut expliquer pourquoi elles font toutes appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
 - **Plus tard :** les alliances, la carte de la ville, Lutèce, Carthage et Alexandrie.
 
 ## Ce qui change dans le jeu
@@ -130,6 +132,7 @@ Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, �
 - les 41 217 personnes effacées : la damnatio memoriae devient rare ;
 - les textes du décor, à passer en latin et en chiffres romains ;
 - le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
+- le bruit de moteur de la voiture, à rendre électrique ;
 - Nox en hologramme, à retirer.
 
 L'ancienne description des lieux et des intérieurs reste dans l'historique Git de ce fichier (version du 26 décembre 2026).
