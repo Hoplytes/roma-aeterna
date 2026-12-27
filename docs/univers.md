@@ -96,7 +96,7 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Le triomphe : une parade militaire chaque année, comme le 14 juillet. Pas de prisonniers montrés à la foule, cela ne passerait pas diplomatiquement.
    - Le Colisée : un sport très violent, comme le MMA en pire, avec parfois des morts accidentelles. Pas de mise à mort organisée.
    - Écartés : le patronage et les masques des ancêtres.
-7. La langue et les signes : latin, enseignes, chiffres, calendrier.
+7. La langue et les signes. **Décidé par Théo, 27 décembre 2026 :** dans le décor, tout est écrit en latin et en chiffres romains. Quand le joueur lit un texte dans une interface, il est en français (ou en anglais si le jeu est traduit), avec des chiffres arabes.
 8. La technique : téléphones, réseau, voitures, armes, loups robots.
 9. L'argent : monnaie, entreprises, blé distribué, marchés.
 10. L'ordre : prétoriens, surveillance, tribunaux, damnatio memoriae.
