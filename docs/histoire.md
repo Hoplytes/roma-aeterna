@@ -55,11 +55,11 @@ Le nom comme dernière chose qu'on possède. La part de chacun : transmettre, si
 - 27 déc. 2026 : passés retenus : le combattant du Colisée, de milieu de tableau, que certains reconnaissent en parlant de sa carrière « ratée » ; l’enfant de grande famille ; le militaire. Le pérégrin est refusé.
 - 27 déc. 2026 : point commun validé. Chacun perd sa place dans Rome et se retrouve à travailler pour le même intermédiaire.
 - 27 déc. 2026 : aucun sacrifice dans ce monde, ni humain ni autre. On fait seulement des offrandes aux dieux.
+- 27 déc. 2026, la chute du militaire : à la frontière de Syrie, il découvre que son général vend du matériel à la Perse. Il fait un rapport, le rapport disparaît, et c’est lui qu’on renvoie pour vol.
+- 27 déc. 2026, le quatrième passé : l’enfant de Suburre. Coursier pour la pègre, il se fait voler une livraison et doit une somme impossible à rembourser.
 
 ## Nouvelle histoire : à trancher
-- [ ] La chute de l’enfant de grande famille.
-- [ ] La chute du militaire.
-- [ ] Un quatrième passé, à la place du pérégrin ?
+- [ ] La chute de l’enfant de grande famille. Théo aime « la signature » (la banque familiale a triché, les papiers portent sa signature, son père lui laisse porter la faute) et veut voir d’autres idées.
 
 ## Inspirations données par Théo
 - 27 déc. 2026, *The Man in the High Castle* : raconter petit à petit comment le monde a évolué autrement après le point de bascule. Notre Rome est moins fasciste et moins dure que l’empire nazi de la série.
