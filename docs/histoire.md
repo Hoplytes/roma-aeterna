@@ -88,7 +88,9 @@ Faire entrer de nuit un chirurgien étranger au palais, sans que personne le sac
 - Validé : Cassian, officier prétorien, aborde le joueur aux thermes de Fausta, sans uniforme. Le joueur conduit ensuite la chirurgienne au palais, de nuit, par les passages sous le Palatin.
 - Validé : la chirurgienne ne vient pas de la Hanse, déjà trop mise en avant. Proposition de Claude : l’Inde, pays non aligné.
 - Validé : le joueur ne voit jamais directement le Princeps. Tout reste subtil, il comprend par lui-même.
-- À valider : les indices dans l’antichambre, et la suite (au matin, le palais veut faire taire la chirurgienne, et Cassian hésite à obéir).
+- Validé : le joueur n’attend pas pendant l’opération. Il livre la chirurgienne et repart.
+- Validé : Cassian est un salaud. Plusieurs jours après, il fait tuer la chirurgienne et traque le joueur pour l’éliminer aussi. C’est le joueur qui le tue. Cassian est l’un des intermédiaires qu’on peut tuer.
+- À valider : les indices qui font comprendre, pendant le trajet et après, qu’il s’agit du Princeps.
 
 ### Quêtes secondaires
 - **Le faux enlèvement** (validé par Théo, 27 déc. 2026), plus drôle : le fils d’un sénateur a disparu, une rançon est demandée. On le retrouve en pleine forme, il a tout organisé pour échapper à sa famille.
