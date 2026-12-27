@@ -97,7 +97,15 @@ Demande de Théo, 26 décembre 2026 : poser les bases de l'univers avant de repr
    - Le Colisée : un sport très violent, comme le MMA en pire, avec parfois des morts accidentelles. Pas de mise à mort organisée.
    - Écartés : le patronage et les masques des ancêtres.
 7. La langue et les signes. **Décidé par Théo, 27 décembre 2026 :** dans le décor, tout est écrit en latin et en chiffres romains. Quand le joueur lit un texte dans une interface, il est en français (ou en anglais si le jeu est traduit), avec des chiffres arabes.
-8. La technique : téléphones, réseau, voitures, armes, loups robots.
+8. La technique. **Décidé par Théo, 27 décembre 2026 :**
+   - Même niveau que notre monde, IA comprise, au même degré de déploiement. Pas d'IA omniprésente façon cyberpunk.
+   - Les armes à feu sont très tracées, contrôlées par l'État et verrouillées par empreinte.
+   - Les gilets et armures pare-balles sont très avancés.
+   - Les citoyens ont le droit de porter une arme blanche en public, par tradition.
+   - Les combats honorables se font à l'arme blanche, comme le katana chez les samouraïs.
+   - Les combattants du Colisée ont la popularité de nos joueurs de foot.
+   - Question de Théo, ouverte : comment justifier que des ennemis tirent et que le joueur réponde au glaive ? Proposition de Claude : l'armure du joueur encaisse les balles, et chaque tir doit être autorisé à distance, ce qui prend quelques secondes et laisse le temps d'approcher.
+   - Proposition de Claude, à confirmer : internet romain fermé et surveillé, chaînes de la Hanse captées en contrebande.
 9. L'argent : monnaie, entreprises, blé distribué, marchés.
 10. L'ordre : prétoriens, surveillance, tribunaux, damnatio memoriae.
 
