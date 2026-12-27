@@ -1,6 +1,6 @@
 # Univers du jeu
 
-Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo. Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
+Statut : fondations posées avec Théo les 26 et 27 décembre 2026. Tout ce qui suit est décidé par Théo, sauf ce qui est marqué « à confirmer ». Le jeu dans `rome/` montre encore l'ancien univers : voir « Ce qui change dans le jeu ».
 
 ## En une phrase
 Rome n'est jamais tombée. En 2027, c'est une grande puissance moderne, belle, riche et autoritaire, où l'on vit bien tant qu'on ne pose pas de questions.
@@ -95,14 +95,19 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
 2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
 
-**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole tient peu de place.
+**Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole n'a jamais été exploité.
 
 - **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
 - Rome tire son courant de ses aqueducs et de ses barrages.
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
 - Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
 
-Question ouverte de Théo, 27 décembre 2026 : supprimer complètement le pétrole ? Proposition de Claude : il est connu depuis l'Antiquité sous forme de bitume, mais personne ne l'a jamais exploité à grande échelle. Conséquence visible : presque pas de plastique, donc une ville de métal, verre, céramique, cuir, bois et tissu.
+**Pas de pétrole** (décidé par Théo, 27 décembre 2026) : il est connu depuis l'Antiquité sous forme de bitume, mais n'a jamais été exploité.
+- Presque pas de plastique, seulement un peu à base de plantes : objets en métal, verre, céramique, bois et cuir.
+- Des pavés et du béton au lieu du goudron.
+- Des vêtements en laine, lin, coton et soie.
+- Des pneus en caoutchouc naturel d'Amazonie, qui enrichit Marajó.
+- Le charbon a servi aux débuts de l'industrie et à l'acier.
 
 ## La ville
 Tout est mélangé : une tour de verre derrière un temple, un tram sous un aqueduc, des enseignes sur des colonnes.
@@ -124,6 +129,12 @@ Quartiers gardés pour l'instant, la carte pourra changer :
 
 ## Les factions
 On ne rejoint aucun camp. Chaque faction propose ses quêtes, sans effet sur les autres, et on peut faire celles de toutes : le Princeps et ses prétoriens, le Sénat, l'armée, les chrétiens, la pègre de Suburre, les agents étrangers (Hanse, Perse).
+
+## Inspirations de Théo
+- ***The Man in the High Castle*** : la façon de révéler petit à petit comment le monde a changé depuis la bascule. Son empire nazi ressemble par moments à notre Rome, mais Rome est moins fasciste et moins dure.
+- ***Cyberpunk 2077*** : l'écriture des personnages et les relations avec les factions. L'inspiration ne porte pas sur le décor.
+
+Propositions de Claude, à confirmer : ne jamais expliquer la bascule d'un bloc, mais par des indices (statues, monnaies, manuels, publicités) ; faire du joueur quelqu'un qu'on engage, avec un intermédiaire qui lui trouve du travail auprès de tous les camps.
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
