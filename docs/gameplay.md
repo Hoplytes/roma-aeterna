@@ -10,6 +10,7 @@ Décidées par Théo. Rien n'est encore fait dans `rome/`.
 - **Butin** (28 décembre 2026) : ces familles donnent les styles de combat. Dans chacune, armes et boucliers se trouvent en jeu, avec des caractéristiques qui varient.
 - **Modèles, qualité et hasard** (28 décembre 2026) : le butin se compose de modèles d'armes, de qualité variable, avec des statistiques générées au hasard. Chaque arme aura plusieurs apparences. Proposition de Claude : la qualité fixe les limites du hasard, pour qu'une arme de maître reste toujours meilleure qu'une arme usée du même modèle.
 - **Arc et arbalète** (28 décembre 2026) : des armes comme les autres pour le joueur. L'arc prend les deux mains, l'arbalète légère une seule. On peut jouer archer. Proposition de Claude : peu de munitions, pour garder la lame au centre.
+- **Casque et armure** (28 décembre 2026) : deux pièces, visibles à l'écran, avec la même qualité variable et les mêmes statistiques au hasard que les armes. Leur poids ralentit l'esquive. Proposition de Claude : l'orichalque protège autant que l'acier en pesant moins.
 
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.

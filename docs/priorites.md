@@ -40,6 +40,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Une arme dans chaque main ou une à deux mains ; cinq familles, avec du butin aux caractéristiques variables (`gameplay.md`) |
 | 28 déc. 2026 | Butin : modèles d'armes, qualité variable, statistiques au hasard, plusieurs apparences par arme (`gameplay.md`) |
 | 28 déc. 2026 | Arc (deux mains) et arbalète légère (une main) s'équipent comme les autres armes (`gameplay.md`) |
+| 28 déc. 2026 | Casque et armure : deux pièces, même butin que les armes, le poids ralentit l'esquive (`gameplay.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
