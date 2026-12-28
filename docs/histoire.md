@@ -48,7 +48,7 @@ Le Princeps meurt au milieu du jeu, et la ville change ensuite (drapeaux en bern
 ### 2. L'effacé, enquête policière
 **Inspiration de Théo : *Blade Runner*,** où l'intrigue tourne autour de la question « qui est l'enfant ? ».
 
-Proposition : le joueur soupçonne un temps la mauvaise personne, Nox, qui a le bon âge et dont l'identité a été effacée.
+Pendant un moment, tout semble désigner Nox : elle a le bon âge, son identité a été effacée, et elle devient étrange dès qu'on parle de cette affaire. Le joueur croit avoir trouvé. Ce n'est pas elle, et la vraie fille reste à chercher. (Validé par Théo, 28 déc. 2026)
 
 La fille du Princeps, née hors mariage, est son seul enfant. La mère est morte à la naissance. Il a fait assassiner toutes les personnes au courant et l'a envoyée dans un orphelinat. Une vieille femme l'a adoptée. Elle n'a jamais su qui elle était.
 
