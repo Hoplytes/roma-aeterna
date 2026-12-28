@@ -84,6 +84,21 @@ Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir p
 
 À trancher : le boss final, qui dépend de la personne à qui le joueur remet l'arme.
 
+### Police
+Décidé par Théo le 28 décembre 2026 : des niveaux de recherche classiques. Aux niveaux bas, les forces de l'ordre cherchent seulement à arrêter le joueur. Plus le niveau monte, plus elles veulent le tuer et appellent des unités puissantes. On peut leur échapper comme dans un GTA, de plus en plus difficilement. Refusé : une traque secrète par les frumentaires.
+
+Détail des niveaux, proposition de Claude :
+
+| Niveau | Qui vient | Leur but |
+| --- | --- | --- |
+| 1 | Vigiles à pied | Arrêter |
+| 2 | Vigiles antiémeute, voitures, un drone guetteur | Arrêter |
+| 3 | Prétoriens, premiers barrages | Tuer |
+| 4 | Arbalétriers sur les toits, loups robots | Tuer |
+| 5 | Légionnaires en ligne, quartier bouclé | Tuer |
+
+Pour s'échapper, proposition : sortir de la zone de recherche sans être vu. Elle s'agrandit et dure plus longtemps à chaque niveau, avec plus de drones. Ruelles, souterrains ou changement de casque et d'armure aident à disparaître. Pas de voyage rapide tant qu'on est recherché. Sans témoin ni drone, pas d'alerte (règle actuelle du jeu).
+
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
 

@@ -51,6 +51,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Carte : les rues visibles dès le début, les secrets à découvrir, les lieux sensibles laissés en blanc (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de onze ennemis courants, à étoffer (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de huit boss, à revoir ; boss final à trancher (`gameplay.md`) |
+| 28 déc. 2026 | Police : niveaux de recherche classiques, d'abord arrêter puis tuer ; fuite possible, de plus en plus dure (`gameplay.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
