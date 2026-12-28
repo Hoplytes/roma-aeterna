@@ -12,7 +12,12 @@ Décidées par Théo. Rien n'est encore fait dans `rome/`.
 - **Arc et arbalète** (28 décembre 2026) : des armes comme les autres pour le joueur. L'arc prend les deux mains, l'arbalète légère une seule. On peut jouer archer. Proposition de Claude : peu de munitions, pour garder la lame au centre.
 - **Casque et armure** (28 décembre 2026) : deux pièces, visibles à l'écran, avec la même qualité variable et les mêmes statistiques au hasard que les armes. Leur poids ralentit l'esquive. Proposition de Claude : l'orichalque protège autant que l'acier en pesant moins.
 - **Niveaux et attributs** (28 décembre 2026) : le personnage gagne des niveaux et répartit des points. Liste ci-dessous ; ils doivent rester cohérents dans un monde moderne.
-- **Techniques** (28 décembre 2026) : des coups spéciaux au choix, pour que deux joueurs avec la même arme n'aient pas le même style. Inspiration de Théo : les cendres de guerre d'*Elden Ring*.
+- **Techniques** (28 décembre 2026) : des coups spéciaux au choix, pour que deux joueurs avec la même arme n'aient pas le même style. Inspiration de Théo : les cendres de guerre d'*Elden Ring*. Une technique est un objet, qu'on obtient de trois façons :
+  - du butin à un emplacement fixe ;
+  - la récompense d'une quête de personnage, sans maître attitré ;
+  - certains boss, qui laissent la leur quand on les bat.
+
+  Proposition de Claude : une technique par arme, qu'on peut retirer et poser sur une autre arme compatible.
 
 ### Attributs
 Noms de l'endurance et de la dextérité, règle des armes et charge liée à la force : Théo, 28 décembre 2026. Le reste est une proposition de Claude à discuter.
