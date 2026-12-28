@@ -90,7 +90,8 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 - Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. 
 - **L'orichalque** (idée de Théo, 27 décembre 2026) : un alliage découvert dans ce monde, qui permet des armures très résistantes, légères et confortables. Elles sont donc répandues. C'est la petite touche d'Antiquité et de fantaisie, dans un ensemble qui reste cohérent.
 - **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
-- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
+- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue.
+- **Ni Taser ni fusil électrique** (Théo, 28 décembre 2026). Raison possible, proposition de Claude : les armures répandues rendraient le Taser inutile, et les canons électriques sont encore des prototypes trop lourds.
 - **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
 - **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
 
