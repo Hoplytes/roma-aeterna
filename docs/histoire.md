@@ -29,6 +29,8 @@ Un créateur de personnage ouvre le jeu. On choisit un passé parmi quatre. Chaq
 
 On en rencontre ensuite d'autres, présentés les uns par les autres ou croisés au détail d'une rue : Miriam, Quintilla, Varro, Cassian, Brocchus, Ingrid. Certains peuvent être tués.
 
+**Nox** est la voix dans l'oreillette du joueur pendant les missions. Ce n'est plus une IA, mais une vraie personne qui travaille pour Fausta. On ne la voit pas ; on la rencontre tard dans le jeu. (Théo, 28 déc. 2026)
+
 ## Les quatre grands fils
 ### 1. La succession, point central
 Le Princeps est vieux et n'est plus apparu depuis longtemps. Rome se doute qu'il est sur la fin ; seuls les proches du pouvoir savent que c'est imminent. Sa mort bouscule tout. Le joueur l'approche sans jamais le voir, par le fil du médecin (plus bas).
@@ -99,7 +101,7 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
   - par l'arme : celui à qui le joueur la remet prend le pouvoir ; détruite, les trois se partagent Rome ;
   - par un choix direct dans les dernières heures, indépendant de l'arme ;
   - sans le joueur : il ne change que le sort des gens qu'il a aidés.
-- [ ] **Nox.** Théo l'a voulue en voix dans l'oreillette (26 déc. 2026), pour l'ancienne histoire. Garde-t-elle un rôle dans la nouvelle ?
+- [ ] **Nox :** qui est cette personne ? Conseil de Claude : quelqu'un que l'État a effacé, et qui a survécu.
 - [ ] L'OCN est-elle vraiment neutre ? Lui remettre l'arme serait une fin possible.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
