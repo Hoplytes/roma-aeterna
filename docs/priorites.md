@@ -42,6 +42,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Arc (deux mains) et arbalète légère (une main) s'équipent comme les autres armes (`gameplay.md`) |
 | 28 déc. 2026 | Casque et armure : deux pièces, même butin que les armes, le poids ralentit l'esquive (`gameplay.md`) |
 | 28 déc. 2026 | Des niveaux, des attributs (liste en discussion) et des techniques à choisir, dans l'esprit des cendres de guerre (`gameplay.md`) |
+| 28 déc. 2026 | Chaque modèle d'arme progresse avec ses propres attributs ; la force augmente la charge portée (`gameplay.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |

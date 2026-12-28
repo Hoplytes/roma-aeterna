@@ -11,19 +11,23 @@ Décidées par Théo. Rien n'est encore fait dans `rome/`.
 - **Modèles, qualité et hasard** (28 décembre 2026) : le butin se compose de modèles d'armes, de qualité variable, avec des statistiques générées au hasard. Chaque arme aura plusieurs apparences. Proposition de Claude : la qualité fixe les limites du hasard, pour qu'une arme de maître reste toujours meilleure qu'une arme usée du même modèle.
 - **Arc et arbalète** (28 décembre 2026) : des armes comme les autres pour le joueur. L'arc prend les deux mains, l'arbalète légère une seule. On peut jouer archer. Proposition de Claude : peu de munitions, pour garder la lame au centre.
 - **Casque et armure** (28 décembre 2026) : deux pièces, visibles à l'écran, avec la même qualité variable et les mêmes statistiques au hasard que les armes. Leur poids ralentit l'esquive. Proposition de Claude : l'orichalque protège autant que l'acier en pesant moins.
-- **Niveaux et attributs** (28 décembre 2026) : le personnage gagne des niveaux et répartit des points. Le nombre et la liste des attributs sont en discussion ; ils doivent rester cohérents dans un monde moderne.
+- **Niveaux et attributs** (28 décembre 2026) : le personnage gagne des niveaux et répartit des points. Liste ci-dessous ; ils doivent rester cohérents dans un monde moderne.
 - **Techniques** (28 décembre 2026) : des coups spéciaux au choix, pour que deux joueurs avec la même arme n'aient pas le même style. Inspiration de Théo : les cendres de guerre d'*Elden Ring*.
 
-### Attributs, proposition de Claude à discuter
+### Attributs
+Noms de l'endurance et de la dextérité, règle des armes et charge liée à la force : Théo, 28 décembre 2026. Le reste est une proposition de Claude à discuter.
+
 | Attribut | Effet |
 | --- | --- |
-| Vigueur | La vie |
-| Souffle | L'endurance et le poids porté |
-| Force | Armes contondantes, boucliers, armes à deux mains |
-| Adresse | Dague, arc |
-| Sang-froid | La concentration dépensée par les techniques ; mentir, passer un contrôle, rester discret |
+| Vigueur (proposition) | La vie |
+| Endurance | Courir, frapper, esquiver, bloquer |
+| Force | La charge : le poids qu'on porte sans ralentir, comme dans les Souls |
+| Dextérité | Proposition : coups critiques plus forts (dans le dos, après une parade) et gestes plus rapides (recharger, changer d'arme, boire la posca) |
+| Sang-froid (proposition) | La taille de la barre de concentration, dépensée par les techniques ; mentir, passer un contrôle, rester discret |
 
-Le glaive et la lance profitent de la force et de l'adresse. L'arbalète est mécanique : aucun attribut ne change ses dégâts.
+**Chaque modèle d'arme a ses propres attributs** (Théo, 28 décembre 2026) : ses dégâts progressent avec un ou plusieurs attributs, quelle que soit sa famille, arbalète comprise. Un arc lourd suit plutôt la force, un arc léger la dextérité.
+
+**Concentration**, proposition : une barre qui se remplit en touchant et en parant, pas avec des potions. Elle commence chaque combat en partie pleine.
 
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
