@@ -42,11 +42,11 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 - **La mort** (Théo, 28 décembre 2026) : on réapparaît à l'autel le plus proche, sans ses deniers. Pas d'explication dans l'histoire, seulement un court tutoriel au début.
 - **Récupérer ses deniers** (Théo, 28 décembre 2026) : ils restent là où on est tombé. Une seule chance : mourir avant d'y retourner les fait perdre.
 - **Les autels** (Théo, 28 décembre 2026) : l'équivalent des feux de camp. De petits autels en extérieur, près de tous les points d'intérêt, dédiés à un ou plusieurs dieux. Ce sont aussi les points de voyage rapide sur la carte.
+- **Le retour des ennemis** (Théo, 28 décembre 2026) : cela dépend du lieu. Dans les rues, les patrouilles sont permanentes, repos ou pas. Dans les lieux de contrat, les ennemis reviennent à chaque repos, jusqu'à la fin du contrat. Proposition de Claude : un boss battu ne revient jamais.
 
 Propositions de Claude, à discuter :
 - **Le dieu des autels :** toujours Mercure, dieu des voyageurs et de l'argent, qui guide aussi les morts. De vrais petits autels existaient aux carrefours de la Rome antique.
 - **Pourquoi du liquide :** le joueur est payé au noir. Un virement laisserait une trace que l'État peut lire, et déposer du liquide oblige à dire d'où il vient. Fausta peut garder l'argent, contre une part.
-- **Le retour des ennemis :** se reposer fait passer des heures, donc la garde est relevée. Dans les rues, les patrouilles sont permanentes. Dans les lieux de contrat, les ennemis reviennent après un repos, jusqu'à la fin du contrat. Un boss ne revient jamais.
 - **La carte :** la ville est visible dès le début, comme sur un téléphone. Les lieux sensibles y sont effacés par l'État. Autels, passages et marchands s'ajoutent quand on les découvre. Les souterrains n'ont aucune carte.
 
 # Règles du jeu actuel
