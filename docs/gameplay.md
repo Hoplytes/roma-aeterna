@@ -1,6 +1,14 @@
 # Gameplay
 
-Statut : règles en place au 26 décembre 2026. Les chiffres viennent du code ; la vie du héros commence à 10.
+Statut : en cours de refonte avec Théo depuis le 28 décembre 2026, sur le nouvel univers (`univers.md`) et la nouvelle histoire (`histoire.md`).
+
+## Nouvelles règles
+Décidées par Théo. Rien n'est encore fait dans `rome/`.
+
+- **Réussir un contrat** (28 décembre 2026) : le combat reste au centre. Certains contrats se règlent aussi autrement, en se cachant, en payant ou en parlant.
+
+# Règles du jeu actuel
+Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
 
 ## Principes
 - Combat façon Souls : endurance, esquive, parade, coups lisibles.
