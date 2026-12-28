@@ -38,13 +38,15 @@ Une guerre froide oppose plusieurs puissances. Les alliances sont mises de côt�
 | Yamato (Japon) | Champion de la robotique, vend à Rome les pièces des loups robots |
 | Le Mexique, Tiwanaku (Andes), Cahokia | Puissances plus lointaines |
 
-Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse.
+Le reste du monde est fait de vrais pays établis, plus petits et moins puissants, nommés sur la carte. La Syrie et le Caucase sont disputés entre Rome et la Perse. Au Moyen-Orient, un cessez-le-feu a stabilisé la situation, mais elle reste fragile (Théo, 27 décembre 2026).
 
-**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
+**La ligne Chine, Perse, Rome :** une nouvelle ligne de train relie les trois puissances. Son premier train est la cible de l'attentat, un déraillement (Théo, 27 décembre 2026 ; voir `docs/histoire.md`).
+
+**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome. C'est une institution vraiment neutre (Théo, 28 décembre 2026).
 
 ## Le pouvoir
 Rome est une dictature qui se dit république. Trois pouvoirs se détestent et se trahissent ; le peuple voit un pouvoir uni.
-- **Le Princeps**, « premier citoyen » : la force. Il commande la police, les prétoriens, les services secrets, la propagande et la diplomatie. Il doit payer tout cela et n'est jamais sûr de l'armée.
+- **Le Princeps**, « premier citoyen » : la force. Il commande la police, les prétoriens, les services secrets, la propagande et la diplomatie. Il doit payer tout cela et n'est jamais sûr de l'armée. Il est vieux et n'est plus apparu en public depuis longtemps. La population se doute qu'il est sur la fin ; seuls les proches du gouvernement savent que c'est imminent (Théo, 27 décembre 2026).
 - **Le Sénat** des grandes familles : l'argent. Banques, usines, médias, terres. Il nomme le Princeps sur le papier et signe en pratique. Il veut un Princeps faible.
 - **L'armée :** l'arbitre. Celui qu'elle suit gagne.
 
@@ -65,6 +67,7 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 
 ## La religion
 - Les anciens dieux (Jupiter, Mercure...) sont majoritaires. Sol Invictus existe à côté d'eux. La Perse a son propre panthéon, rival : Ahura Mazda, Anahita et Mithra. Mithra a des fidèles secrets dans l'armée romaine, soupçonnés de trahison.
+- **Plus aucun sacrifice,** ni humain ni animal, seulement des offrandes aux dieux (Théo, 27 décembre 2026).
 - **Une offrande annuelle au temple est obligatoire.** Elle donne un certificat, enregistré sur la carte d'identité. L'État récupère l'argent.
 - **On croit comme aujourd'hui :** beaucoup sont fidèles, beaucoup n'y croient plus. Ces derniers ne le disent pas, mais chacun sait que l'autre doute peut-être.
 - La religion est mise en scène en politique : on prête serment devant les dieux, à Rome comme dans les autres pays polythéistes.
@@ -84,23 +87,30 @@ L'esclavage est aboli. Les personnes qui posent trop de problèmes au pays sont 
 ## La technique et les armes
 - Même niveau que notre monde, IA comprise, sans IA omniprésente.
 - **Les armes à feu n'ont jamais été inventées** (Théo, 27 décembre 2026). C'est la grande différence avec notre monde. Elle permet un vrai combat façon Souls. Cette décision remplace toutes les précédentes sur les armes à feu.
-- Chacun peut porter une arme blanche en public, par tradition. Un combat honorable se fait à la lame. 
+- **Le port d'arme est un droit** (Théo, 28 décembre 2026), garanti par la constitution de la République ou son équivalent. Les Romains y sont très attachés, comme les Américains aux armes à feu. Chacun peut donc porter une arme blanche en public, et un combat honorable se fait à la lame. Le jeu doit le raconter à plusieurs moments, plus clairement que le reste : cela justifie les nombreux combats au corps à corps.
+- **La Treizième Table** (validée par Théo, 28 décembre 2026) est le nom de ce droit, ajouté aux Douze Tables, les plus anciennes lois de Rome. Sa phrase, *Civis arma ferto* (« que le citoyen porte les armes »), est connue de tous. Les étrangers n'ont pas ce droit. Le pouvoir n'ose pas y toucher, et des lames ne menacent ni ses drones ni ses loups robots.
+- **La première lame se reçoit à la majorité** (Théo, 28 décembre 2026). Le joueur, adulte, a donc déjà la sienne au début du jeu.
+- À confirmer, proposition de Claude : la lame est remise le même jour que la toge d'adulte, lors d'une fête de famille. Celle du joueur change selon son passé.
+- **La loi et la première arme à feu** (Théo, 28 décembre 2026) : la Treizième Table pourrait la couvrir, et chacun aurait alors le droit d'en porter une. Ce risque renforce la crainte du joueur et de celle qui l'a découverte.
+- **Où le raconter** (validé par Théo, 28 décembre 2026) : la phrase gravée sur les armureries, peinte sur les murs et criée dans les manifestations ; un débat à la télé après un mort dans une bagarre ; un contrôle où le vigile laisse passer le glaive du joueur mais arrête un étranger pour un couteau.
 - **L'orichalque** (idée de Théo, 27 décembre 2026) : un alliage découvert dans ce monde, qui permet des armures très résistantes, légères et confortables. Elles sont donc répandues. C'est la petite touche d'Antiquité et de fantaisie, dans un ensemble qui reste cohérent.
 - **À distance :** arcs et arbalètes modernes, comme ceux d'aujourd'hui. Les tireurs jouent le rôle des archers des Souls.
-- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue. Pas de pistolet électrique.
+- **Armes électriques :** matraque, bouclier antiémeute électrifié, lance à décharge. Elles neutralisent, la lame tue.
+- **Ni Taser ni fusil électrique** (Théo, 28 décembre 2026). Raison possible, proposition de Claude : les armures répandues rendraient le Taser inutile, et les canons électriques sont encore des prototypes trop lourds.
 - **Drones :** les yeux de l'État, rarement des tueurs. Le guetteur repère et appelle des renforts, le filet ralentit, le crieur diffuse la propagande et les avis de recherche.
 - **Loups robots :** la menace mécanique au combat, dans l'esprit des chiens robots armés actuels. Le drone trouve, le loup chasse.
 
 **Pourquoi pas d'armes à feu ?** Décidé par Théo, 27 décembre 2026 :
-1. La poudre est née par accident chez des alchimistes chinois. Ici, l'accident n'a eu lieu que mille ans plus tard.
-2. Quand elle arrive, armures et arbalètes mécaniques sont déjà meilleures que les premiers tubes à poudre, lents et dangereux. Personne n'investit.
+1. Un alchimiste chinois a écrit la recette de la poudre, mais on l'a prise pour une fable pendant mille ans.
+2. Personne ne la connaît avant sa redécouverte à Rome, en 2027. C'est le point de départ du fil sur la première arme à feu (voir `docs/histoire.md`).
+3. Le besoin ne s'est pas fait sentir : armures, arcs et arbalètes n'ont cessé de progresser.
 
 **Un monde électrique** (idée de Théo, 27 décembre 2026) : l'électricité a été développée plus tôt et très explorée. Les voitures sont électriques dès le début, et le pétrole n'a jamais été exploité.
 
 - **Les avions :** on voyage en avion comme aujourd'hui, grâce à des moteurs électriques perfectionnés. Facilité de scénario assumée par Théo.
 - Rome tire son courant de ses aqueducs et de ses barrages.
 - Les puissances se disputent le cuivre et le lithium plutôt que le pétrole. Tiwanaku, riche en lithium, est très courtisé.
-- Les explosifs servent aux mines, aux tunnels et aux feux d'artifice, sous contrôle strict.
+- **Aucun explosif n'existe,** pas même les feux d'artifice (Théo, 27 décembre 2026). Dans les mines et sur les chantiers, on creuse avec des pelleteuses et des foreuses électriques.
 
 **Pas de pétrole** (décidé par Théo, 27 décembre 2026) : il est connu depuis l'Antiquité sous forme de bitume, mais n'a jamais été exploité.
 - Presque pas de plastique, seulement un peu à base de plantes : objets en métal, verre, céramique, bois et cuir.
@@ -138,19 +148,19 @@ Propositions de Claude, à confirmer : ne jamais expliquer la bascule d'un bloc,
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
-- **Histoire :** un fil narratif autour de la **première arme à feu**, idée retenue par Théo le 27 décembre 2026. Quelqu'un à Rome vient de la fabriquer, et toutes les factions la veulent. Cela peut expliquer pourquoi elles font toutes appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
+- **Histoire :** tout est dans `histoire.md`. La première arme à feu est l'un des quatre grands fils.
 - **Plus tard :** les alliances, la carte de la ville, Lutèce, Carthage et Alexandrie.
 
 ## Ce qui change dans le jeu
 Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, à reprendre lors d'un chantier :
 - la date : 2780 (MMDCCLXXX) au lieu de 2779 ;
-- l'Empereur invisible et Séjan, remplacés par le Princeps ;
+- l'Empereur, remplacé par le Princeps, vieux et absent ; Séjan, à revoir côté histoire ;
 - le rationnement, le couvre-feu, l'eau coupée et les neuf chansons, qui ne vont plus avec une dictature vivable ;
 - les 41 217 personnes effacées : la damnatio memoriae devient rare ;
 - les textes du décor, à passer en latin et en chiffres romains ;
 - le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
 - le bruit de moteur de la voiture, à rendre électrique ;
-- Nox en hologramme, à retirer ;
+- Nox en hologramme, à remplacer par une vraie personne à l'oreillette (`histoire.md`) ;
 - le bruit de foule, à refaire en mieux ;
 - les armures, à montrer en orichalque.
 
