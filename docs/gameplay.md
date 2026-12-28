@@ -52,6 +52,19 @@ Propositions de Claude, à discuter :
 - **Les patrouilles** donnent très peu d'expérience, pour qu'on ne les combatte pas en boucle.
 - Un boss battu ne revient jamais. Aucune carte dans les souterrains. Un intermédiaire appelle quand on arrive dans son quartier.
 
+### Planques
+Décidé par Théo le 28 décembre 2026 : une planque sur la carte, et d'autres à acheter ensuite avec des deniers.
+
+Ce qu'on y fait, propositions de Claude :
+- un coffre commun à toutes les planques, pour ranger le butin ;
+- dormir pour choisir l'heure, de jour ou de nuit ;
+- un mur d'enquête, où les indices trouvés s'accrochent sans être expliqués ;
+- un mannequin pour essayer armes et techniques ;
+- la visite de personnages qu'on a aidés ;
+- semer la police, si on y entre sans être vu.
+
+La première serait une chambre chez Fausta. Chaque planque achetée aurait un avantage propre : passage de contrebande dans le Trastevere, vue sur les toits dans les tours, hangar pour la voiture à Ostie, maison à la campagne.
+
 ### Ennemis courants
 Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifier et à étoffer par la suite.
 
