@@ -101,6 +101,9 @@ De fausses armures d'orichalque circulent. Elles cassent au premier coup, et des
 ### Le Colisée : le combat truqué
 On exige qu'un jeune combattant perde. Il faut protéger le combattant, le pari et le secret, sans pouvoir sauver les trois. Proposition : c'est son entraîneur qui engage le joueur. L'ancien combattant se retrouve de l'autre côté de sa propre histoire.
 
+### Le miracle (idée de Théo, 28 déc. 2026)
+Le joueur enquête sur un miracle attribué à un ou plusieurs dieux romains. Au début, plus il avance, plus une explication logique se dessine. À la fin, il n'y a pas d'explication, ou il assiste lui-même à un événement paranormal. La quête se coupe net, sans réponse, et laisse un doute : y aurait-il une réalité mystique dans ce monde ?
+
 ## Quêtes courtes
 - **Le faux enlèvement**, plus drôle : le fils d'un sénateur a disparu, une rançon est demandée. Il va très bien, il a tout organisé pour échapper à sa famille.
 - **Le loup :** un loup robot a tué des civils pendant un exercice. Officiellement, une panne. En réalité, il a parfaitement obéi.
@@ -111,6 +114,7 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
 ## À trancher
 Des détails, qui n'empêchent pas d'avancer.
 
+- [ ] Le miracle : lequel ? Pistes de Claude : l'homme revenu du Tibre, la flamme de Vesta, la statue qui pleure.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
 - [ ] Le début du militaire, en Syrie, hors de la carte : scène à part, ou début au retour ?
