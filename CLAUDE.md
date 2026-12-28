@@ -8,6 +8,7 @@ Ce dépôt contient **Roma Aeterna**, un jeu d'aventure en pixel art isométriqu
 | Monde, lieux, ambiance | `docs/univers.md` |
 | Scénario, personnages, dialogues | `docs/histoire.md` |
 | Règles, combat, équilibrage | `docs/gameplay.md` |
+| Style visuel, portraits | `docs/direction-artistique.md` |
 | Ce qu'on fait ensuite, et décisions prises | `docs/priorites.md` |
 
 Seul le dossier `rome/` est vivant. `paris/`, `halogene*/`, `nostos*/`, `fusion/`, `paname-*/`, `outils-paris/` et `voix/` sont d'anciens mondes : ne pas y toucher sans demande explicite.
