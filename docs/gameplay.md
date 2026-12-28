@@ -64,10 +64,15 @@ Ce qu'on y fait, gardé par Théo pour l'instant :
 
 La première serait une chambre chez Fausta. Chaque planque achetée aurait un avantage propre : passage de contrebande dans le Trastevere, vue sur les toits dans les tours, hangar pour la voiture à Ostie, maison à la campagne.
 
-### Salle d'entraînement
-Demandé par Théo le 28 décembre 2026 : un bâtiment pour essayer armes et techniques, l'équivalent du stand de tir d'un GTA.
+### Le ludus, salle d'entraînement
+Décidé par Théo le 28 décembre 2026 : l'équivalent du stand de tir d'un GTA, dans un *ludus*, école de combattants comme il en existait dans l'Antiquité. C'est l'ancienne salle du combattant du Colisée.
 
-Propositions de Claude : un *ludus*, école de combattants près du Colisée, comme il en existait dans l'Antiquité. On y essaie une arme avant de l'acheter, et on y passe des épreuves chronométrées (parade, tir à l'arc, esquive) avec trois rangs et une récompense la première fois.
+- On y vient avec ses propres armes, achetées ou trouvées. Pas d'essai avant achat.
+- On s'entraîne sans risque sur un mannequin, ou contre des partenaires de puissance différente.
+- On y passe des épreuves, avec des récompenses. Leur forme reste à trancher : chronomètre ou autre type de défi.
+
+### Armureries
+Décidé par Théo le 28 décembre 2026 : des armureries sur la carte, où l'on achète ses armes.
 
 ### Ennemis courants
 Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifier et à étoffer par la suite.

@@ -49,7 +49,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | De petits autels servent au voyage rapide, à la réapparition et aux niveaux ; remplace le voyage rapide vers tous les lieux du 26 décembre (`gameplay.md`) |
 | 28 déc. 2026 | Un contrat reprend à sa dernière étape après une mort ; patrouilles permanentes dans les rues (`gameplay.md`) |
 | 28 déc. 2026 | Une planque sur la carte, d'autres à acheter ensuite (`gameplay.md`) |
-| 28 déc. 2026 | Un bâtiment pour s'entraîner, comme le stand de tir d'un GTA (`gameplay.md`) |
+| 28 déc. 2026 | Un ludus pour s'entraîner sans risque et passer des épreuves ; des armureries sur la carte (`gameplay.md`) |
 | 28 déc. 2026 | Carte : les rues visibles dès le début, les secrets à découvrir, les lieux sensibles laissés en blanc (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de onze ennemis courants, à étoffer (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de huit boss, à revoir ; boss final à trancher (`gameplay.md`) |
