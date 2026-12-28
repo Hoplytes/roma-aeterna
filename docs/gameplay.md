@@ -49,6 +49,25 @@ Propositions de Claude, à discuter :
 - **Le dieu des autels :** toujours Mercure, dieu des voyageurs et de l'argent, qui guide aussi les morts. De vrais petits autels existaient aux carrefours de la Rome antique.
 - **Pourquoi du liquide :** le joueur est payé au noir. Un virement laisserait une trace que l'État peut lire, et déposer du liquide oblige à dire d'où il vient. Fausta peut garder l'argent, contre une part.
 
+### Ennemis courants
+Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifier et à étoffer par la suite.
+
+| Ennemi | Ce qu'il oblige à faire |
+| --- | --- |
+| Voyou de Suburre | Dague ou barre de fer. Faible seul, dangereux en groupe |
+| Vigile | Matraque électrique qui vide l'endurance, appelle des renforts |
+| Vigile antiémeute | Bouclier électrifié : le frapper de face sonne le joueur, il faut passer sur le côté |
+| Prétorien | Glaive et armure lourde. Pare et punit les attaques trop pressées |
+| Prétorien à la lance | Lance à décharge : tient à distance et paralyse un court instant |
+| Arbalétrier | Posté en hauteur. Redoutable de loin, fragile de près |
+| Légionnaire | Avance en ligne derrière de grands boucliers : casser la ligne |
+| Rétiaire | Ancien du Colisée, trident et filet qui ralentit |
+| Frumentaire | Agent secret habillé en passant, lame cachée |
+| Loup robot | Rapide, en meute, batterie à viser à l'arrière |
+| Drone guetteur | N'attaque pas, repère et appelle les autres |
+
+Proposition de Claude pour un premier essai : voyou, vigile, prétorien, arbalétrier et loup.
+
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
 
