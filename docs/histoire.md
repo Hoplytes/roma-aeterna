@@ -9,6 +9,7 @@ Statut : refaite avec Théo du 26 au 28 décembre 2026, sur le nouvel univers (`
 - **Les fils sont indépendants.** Ils n'ont pas à mener au même dénouement. Quelques-uns se touchent.
 - **Aucun fil ne se ferme** à cause d'un choix : on l'ignore ou on va au bout.
 - **Des indices plutôt que des explications.** Le joueur comprend par lui-même. La bascule ne s'explique jamais d'un bloc : statues, monnaies, manuels, publicités.
+- **Exception : le port de la lame.** Il est garanti par la constitution romaine, ou son équivalent, et les Romains y sont très attachés, comme les Américains aux armes à feu. À raconter à plusieurs moments, de façon moins subtile que le reste, pour justifier les nombreux combats au corps à corps. (Théo, 28 déc. 2026 ; détail dans `univers.md`)
 - **La ville d'abord.** Rome est dense et garde la majorité de l'intrigue. La carte ira au plus loin jusqu'aux campagnes voisines.
 - Pas de sacrifice dans ce monde, seulement des offrandes. Ni explosifs, ni feux d'artifice.
 
