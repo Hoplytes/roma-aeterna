@@ -28,7 +28,7 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 | Endurance | Courir, frapper, esquiver, bloquer |
 | Force | La charge : le poids qu'on porte sans ralentir, comme dans les Souls |
 | Dextérité (provisoire) | Coups critiques plus forts (dans le dos, après une parade) et gestes plus rapides (recharger, changer d'arme, boire la posca) |
-| Sang-froid | La taille de la barre de concentration. Proposition : aide aussi à mentir, passer un contrôle, rester discret |
+| Sang-froid | La taille de la barre de concentration. Aucun effet sur les dialogues (Théo, 28 décembre 2026) |
 
 **Dextérité, à surveiller** (Théo, 28 décembre 2026) : gardée ainsi pour l'instant, mais elle lui paraît déjà trop forte. S'il faut choisir, garder seulement les gestes plus rapides et retirer le bonus aux coups critiques.
 
@@ -70,6 +70,12 @@ Décidé par Théo le 28 décembre 2026, dans l'esprit des Souls :
 - **Marcher accroupi** fait moins de bruit.
 - **Pas de champ de vision affiché :** on devine où regarde l'ennemi en l'observant. À revoir en testant le jeu.
 - **Repéré,** on se bat ou on fuit.
+
+### Payer et parler
+Décidé par Théo le 28 décembre 2026 :
+- **Les choix se méritent,** grâce au passé du personnage, à d'autres quêtes effectuées ou à des indices trouvés. Jamais grâce aux attributs.
+- **On peut aussi payer.**
+- **Certains choix lancent un dé.** Propositions de Claude : le joueur sait à l'avance que ce choix est risqué ; un échec ouvre une autre suite au lieu de bloquer le contrat ; recharger la partie ne change pas le résultat.
 
 ### Le ludus, salle d'entraînement
 Décidé par Théo le 28 décembre 2026 : l'équivalent du stand de tir d'un GTA, dans un *ludus*, école de combattants comme il en existait dans l'Antiquité. C'est l'ancienne salle du combattant du Colisée.

@@ -51,6 +51,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Une planque sur la carte, d'autres à acheter ensuite (`gameplay.md`) |
 | 28 déc. 2026 | Un ludus pour s'entraîner sans risque et passer des épreuves ; des armureries sur la carte (`gameplay.md`) |
 | 28 déc. 2026 | Discrétion à la Souls : accroupi, coup critique dans le dos, pas de champ de vision affiché pour l'instant (`gameplay.md`) |
+| 28 déc. 2026 | Dialogues : choix ouverts par le passé, les quêtes et les indices, jamais par les attributs ; payer, et parfois un dé (`gameplay.md`) |
 | 28 déc. 2026 | Carte : les rues visibles dès le début, les secrets à découvrir, les lieux sensibles laissés en blanc (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de onze ennemis courants, à étoffer (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de huit boss, à revoir ; boss final à trancher (`gameplay.md`) |
