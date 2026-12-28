@@ -33,7 +33,9 @@ Rien. Le prochain chantier se choisit ici.
 | 26 déc. 2026 | Voix en latin uniquement, après validation de l'histoire |
 | 26 déc. 2026 | Passants vulnérables, sang, police romaine |
 | 26 déc. 2026 | La voiture va dans la direction appuyée |
-| 26 déc. 2026 | Nox est une IA holographique ; elle disparaît en voiture |
+| 26 déc. 2026 | Nox est une voix dans une oreillette, plus un hologramme (remplace la décision précédente) |
+| 28 déc. 2026 | Nox est une vraie personne, à l'oreillette, plus une IA |
+| 28 déc. 2026 | Nouvelle histoire : quatre passés au choix, quatre grands fils, six fils de factions (`histoire.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
