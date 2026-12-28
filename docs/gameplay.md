@@ -55,15 +55,19 @@ Propositions de Claude, à discuter :
 ### Planques
 Décidé par Théo le 28 décembre 2026 : une planque sur la carte, et d'autres à acheter ensuite avec des deniers.
 
-Ce qu'on y fait, propositions de Claude :
+Ce qu'on y fait, gardé par Théo pour l'instant :
 - un coffre commun à toutes les planques, pour ranger le butin ;
 - dormir pour choisir l'heure, de jour ou de nuit ;
 - un mur d'enquête, où les indices trouvés s'accrochent sans être expliqués ;
-- un mannequin pour essayer armes et techniques ;
-- la visite de personnages qu'on a aidés ;
+- la visite de personnages, seulement dans des scènes écrites pour l'histoire : on ne peut jamais les inviter soi-même ;
 - semer la police, si on y entre sans être vu.
 
 La première serait une chambre chez Fausta. Chaque planque achetée aurait un avantage propre : passage de contrebande dans le Trastevere, vue sur les toits dans les tours, hangar pour la voiture à Ostie, maison à la campagne.
+
+### Salle d'entraînement
+Demandé par Théo le 28 décembre 2026 : un bâtiment pour essayer armes et techniques, l'équivalent du stand de tir d'un GTA.
+
+Propositions de Claude : un *ludus*, école de combattants près du Colisée, comme il en existait dans l'Antiquité. On y essaie une arme avant de l'acheter, et on y passe des épreuves chronométrées (parade, tir à l'arc, esquive) avec trois rangs et une récompense la première fois.
 
 ### Ennemis courants
 Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifier et à étoffer par la suite.
