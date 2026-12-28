@@ -43,11 +43,11 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 - **Récupérer ses deniers** (Théo, 28 décembre 2026) : ils restent là où on est tombé. Une seule chance : mourir avant d'y retourner les fait perdre.
 - **Les autels** (Théo, 28 décembre 2026) : l'équivalent des feux de camp. De petits autels en extérieur, près de tous les points d'intérêt, dédiés à un ou plusieurs dieux. Ce sont aussi les points de voyage rapide sur la carte.
 - **Le retour des ennemis** (Théo, 28 décembre 2026) : cela dépend du lieu. Dans les rues, les patrouilles sont permanentes, repos ou pas. Dans les lieux de contrat, les ennemis reviennent à chaque repos, jusqu'à la fin du contrat. Proposition de Claude : un boss battu ne revient jamais.
+- **La carte** (Théo, 28 décembre 2026) : le plan des rues est visible dès le début, sans brouillard, un peu comme dans *Cyberpunk 2077*. Autels, passages et marchands s'ajoutent quand on les découvre. L'État laisse en blanc les lieux sensibles. Propositions de Claude : aucune carte dans les souterrains ; un intermédiaire appelle quand on arrive dans son quartier.
 
 Propositions de Claude, à discuter :
 - **Le dieu des autels :** toujours Mercure, dieu des voyageurs et de l'argent, qui guide aussi les morts. De vrais petits autels existaient aux carrefours de la Rome antique.
 - **Pourquoi du liquide :** le joueur est payé au noir. Un virement laisserait une trace que l'État peut lire, et déposer du liquide oblige à dire d'où il vient. Fausta peut garder l'argent, contre une part.
-- **La carte :** la ville est visible dès le début, comme sur un téléphone. Les lieux sensibles y sont effacés par l'État. Autels, passages et marchands s'ajoutent quand on les découvre. Les souterrains n'ont aucune carte.
 
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.

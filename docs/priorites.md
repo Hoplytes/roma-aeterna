@@ -48,6 +48,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Une seule monnaie, les deniers, pour les achats et les niveaux (`gameplay.md`) |
 | 28 déc. 2026 | À la mort, on réapparaît à l'autel le plus proche sans ses deniers, récupérables une seule fois là où on est tombé. Le voyage rapide passe par ces autels ; remplace « vers tous les lieux » du 26 décembre (`gameplay.md`) |
 | 28 déc. 2026 | Ennemis : patrouilles permanentes dans les rues, retour à chaque repos dans les lieux de contrat (`gameplay.md`) |
+| 28 déc. 2026 | Carte : les rues visibles dès le début, les secrets à découvrir, les lieux sensibles laissés en blanc (`gameplay.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
