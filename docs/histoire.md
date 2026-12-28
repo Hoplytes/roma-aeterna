@@ -132,7 +132,7 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
 ## À trancher
 Des détails, qui n'empêchent pas d'avancer.
 
-- [ ] Le nom du personnage. Pistes de Claude : Lux, Tiro, Vesper, Ix.
+- [ ] Le nom du personnage : Sica, à confirmer par Théo (réponse « .3 » comprise comme le troisième de la liste). Autres pistes : Rem, Sev, Asper, Dru.
 - [ ] Le miracle : l'homme revenu du Tibre ou la statue qui pleure ? À décider en écrivant l'exécution exacte.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
