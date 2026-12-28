@@ -25,6 +25,8 @@ Statut : refaite avec Théo du 26 au 28 décembre 2026, sur le nouvel univers (`
 ## Le personnage
 Un créateur de personnage ouvre le jeu. On choisit un passé parmi quatre. Chaque début est complètement différent, puis tous se rejoignent chez Fausta. Le passé garde quelques effets sur la suite : répliques réservées, quête personnelle, équipement de départ.
 
+Le personnage n'est pas muet : homme ou femme, il a ses propres répliques, comme V dans *Cyberpunk 2077*. Tout le monde l'appelle par un même nom court, à choisir. (Théo, 28 déc. 2026)
+
 | Passé | La chute | L'arrivée chez Fausta |
 | --- | --- | --- |
 | **Le combattant du Colisée** | Milieu de tableau, douze ans de carrière. Il remplace un blessé face à la jeune star, et on lui demande de perdre. Qu'il obéisse ou non, sa carrière s'arrête. Certains le reconnaissent et parlent de sa carrière « ratée » | Il y soigne ses blessures depuis des années |
@@ -130,6 +132,7 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
 ## À trancher
 Des détails, qui n'empêchent pas d'avancer.
 
+- [ ] Le nom du personnage. Pistes de Claude : Lux, Tiro, Vesper, Ix.
 - [ ] Le miracle : l'homme revenu du Tibre ou la statue qui pleure ? À décider en écrivant l'exécution exacte.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
