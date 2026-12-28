@@ -37,6 +37,8 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 **Concentration** (validée par Théo, 28 décembre 2026) : une barre qui se remplit en touchant et surtout en parant, pas avec des potions. Elle commence chaque combat à moitié pleine. Le sang-froid augmente sa taille, chaque technique en dépense une partie.
 
 ### Argent, mort et repos
+> **Rouvert par Théo le 28 décembre 2026 :** récupérer ses deniers là où on est mort ne crée aucune tension en ville, puisqu'on revient sans être recherché. Il envisage un système plus classique, avec argent et expérience séparés. Monnaie unique, perte et récupération des deniers sont donc à retrancher.
+
 **Une seule monnaie** (Théo, 28 décembre 2026) : les deniers servent aux achats et aux niveaux, comme les âmes des Souls. Il faut que ce soit cohérent dans un monde moderne.
 
 - **La mort** (Théo, 28 décembre 2026) : on réapparaît à l'autel le plus proche, sans ses deniers. Pas d'explication dans l'histoire, seulement un court tutoriel au début.
@@ -87,7 +89,7 @@ Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir p
 ### Police
 Décidé par Théo le 28 décembre 2026 : des niveaux de recherche classiques. Aux niveaux bas, les forces de l'ordre cherchent seulement à arrêter le joueur. Plus le niveau monte, plus elles veulent le tuer et appellent des unités puissantes. On peut leur échapper comme dans un GTA, de plus en plus difficilement. Refusé : une traque secrète par les frumentaires.
 
-Détail des niveaux, proposition de Claude :
+Détail des niveaux, gardé par Théo pour l'instant, à affiner plus tard :
 
 | Niveau | Qui vient | Leur but |
 | --- | --- | --- |
@@ -97,7 +99,7 @@ Détail des niveaux, proposition de Claude :
 | 4 | Arbalétriers sur les toits, loups robots | Tuer |
 | 5 | Légionnaires en ligne, quartier bouclé | Tuer |
 
-Pour s'échapper, proposition : sortir de la zone de recherche sans être vu. Elle s'agrandit et dure plus longtemps à chaque niveau, avec plus de drones. Ruelles, souterrains ou changement de casque et d'armure aident à disparaître. Pas de voyage rapide tant qu'on est recherché. Sans témoin ni drone, pas d'alerte (règle actuelle du jeu).
+Pour s'échapper : sortir de la zone de recherche sans être vu. Elle s'agrandit et dure plus longtemps à chaque niveau, avec plus de drones. Ruelles, souterrains ou changement de casque et d'armure aident à disparaître. Pas de voyage rapide tant qu'on est recherché. Sans témoin ni drone, pas d'alerte (règle actuelle du jeu).
 
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
