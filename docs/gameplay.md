@@ -40,6 +40,7 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 **Une seule monnaie** (Théo, 28 décembre 2026) : les deniers servent aux achats et aux niveaux, comme les âmes des Souls. Il faut que ce soit cohérent dans un monde moderne.
 
 - **La mort** (Théo, 28 décembre 2026) : on réapparaît à l'autel le plus proche, sans ses deniers. Pas d'explication dans l'histoire, seulement un court tutoriel au début.
+- **Récupérer ses deniers** (Théo, 28 décembre 2026) : ils restent là où on est tombé. Une seule chance : mourir avant d'y retourner les fait perdre.
 - **Les autels** (Théo, 28 décembre 2026) : l'équivalent des feux de camp. De petits autels en extérieur, près de tous les points d'intérêt, dédiés à un ou plusieurs dieux. Ce sont aussi les points de voyage rapide sur la carte.
 
 Propositions de Claude, à discuter :
