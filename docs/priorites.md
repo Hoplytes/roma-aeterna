@@ -46,6 +46,7 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Barre de concentration pour les techniques, remplie en touchant et en parant (`gameplay.md`) |
 | 28 déc. 2026 | Les techniques sont des objets : butin à emplacement fixe, quêtes de personnages, certains boss (`gameplay.md`) |
 | 28 déc. 2026 | Une seule monnaie, les deniers, pour les achats et les niveaux (`gameplay.md`) |
+| 28 déc. 2026 | À la mort, on réapparaît à l'autel le plus proche sans ses deniers. Le voyage rapide passe par ces autels ; remplace « vers tous les lieux » du 26 décembre (`gameplay.md`) |
 | 26 déc. 2026 | Pas de bruit de foule en fond (changé le 27 décembre) |
 | 26 déc. 2026 | Voyage rapide vers tous les lieux depuis la carte |
 | 26 déc. 2026 | On reste en pixel art isométrique, pas de 3D pour l'instant |
