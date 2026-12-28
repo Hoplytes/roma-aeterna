@@ -11,6 +11,6 @@ Statut : ouvert avec Théo le 28 décembre 2026. Rien n'est encore fait dans `ro
 Ce que Claude relève sur les images de référence : tête et cou de trois quarts, traits noirs fins, deux ou trois tons à plat par matière, couleurs sourdes, liseré clair sur un seul côté du visage, petit cadre avec le nom dessous.
 
 ## En attente
-- [ ] Le réglage fin du style. Six versions montrées le 28 décembre 2026 : A actuel, B gros pixels, C couleurs communes, D traits marqués, E ombres dures, F lumière de la ville. Conseil de Claude : A, avec les traits de D plus ou moins forts selon l'âge du personnage.
+- [ ] Le réglage fin du style : **A (actuel) ou F (lumière de la ville)**. Théo garde les deux et tranchera plus tard (28 décembre 2026). B, C, D et E sont écartés. Exemples : `docs/portraits/`, fichiers `A_` et `F_`.
 - [ ] L'outil d'IA pour fabriquer les portraits, recherche demandée par Théo le 28 décembre 2026. Proposition de Claude : FLUX.2 klein 4B (Hugging Face, gratuit), puis réduction à 96 × 96 pixels et 26 couleurs. Six portraits montrés : Fausta, Cassian, Miriam, Brocchus, Quintilla, Varro.
 - [ ] L'apparence de chaque personnage.
