@@ -36,21 +36,21 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 
 **Concentration** (validée par Théo, 28 décembre 2026) : une barre qui se remplit en touchant et surtout en parant, pas avec des potions. Elle commence chaque combat à moitié pleine. Le sang-froid augmente sa taille, chaque technique en dépense une partie.
 
-### Argent, mort et repos
-> **Rouvert par Théo le 28 décembre 2026 :** récupérer ses deniers là où on est mort ne crée aucune tension en ville, puisqu'on revient sans être recherché. Il envisage un système plus classique, avec argent et expérience séparés. Monnaie unique, perte et récupération des deniers sont donc à retrancher.
+### Argent, mort et autels
+Décidé par Théo le 28 décembre 2026, après avoir envisagé puis abandonné la monnaie unique des Souls, la perte des deniers à récupérer sur place et le retour des ennemis après un repos : dans une ville ouverte, revenir chercher son argent n'a rien de dangereux.
 
-**Une seule monnaie** (Théo, 28 décembre 2026) : les deniers servent aux achats et aux niveaux, comme les âmes des Souls. Il faut que ce soit cohérent dans un monde moderne.
-
-- **La mort** (Théo, 28 décembre 2026) : on réapparaît à l'autel le plus proche, sans ses deniers. Pas d'explication dans l'histoire, seulement un court tutoriel au début.
-- **Récupérer ses deniers** (Théo, 28 décembre 2026) : ils restent là où on est tombé. Une seule chance : mourir avant d'y retourner les fait perdre.
-- **Les autels** (Théo, 28 décembre 2026) : de petits autels en extérieur, près des points d'intérêt. Points de voyage rapide, et endroit où l'on réapparaît. Le métro a été envisagé à leur place, puis écarté : Théo assume une touche de magie. Proposition de Claude, pas encore confirmée : on y monte aussi de niveau, on y change ses techniques et on y remplit la posca, mais jamais en combat ni en étant recherché.
-- **Le retour des ennemis** (Théo, 28 décembre 2026) : cela dépend du lieu. Dans les rues, les patrouilles sont permanentes, repos ou pas. Dans les lieux de contrat, les ennemis reviennent à chaque repos, jusqu'à la fin du contrat. Proposition de Claude : un boss battu ne revient jamais.
-  - À confirmer, proposition de Claude qui remplacerait cette règle : plus de repos ni de retour des ennemis. Un contrat se découpe en étapes, et on reprend à la dernière étape après une mort.
-- **La carte** (Théo, 28 décembre 2026) : le plan des rues est visible dès le début, sans brouillard, un peu comme dans *Cyberpunk 2077*. Autels, passages et marchands s'ajoutent quand on les découvre. L'État laisse en blanc les lieux sensibles. Propositions de Claude : aucune carte dans les souterrains ; un intermédiaire appelle quand on arrive dans son quartier.
+- **L'expérience** vient des combats et des contrats, même réglés sans se battre. Elle fait monter de niveau et ne se perd jamais.
+- **Les deniers** servent aux achats. Ils n'ont pas besoin d'être transportés en liquide.
+- **Mourir** ramène à l'autel le plus proche, avec une petite part des deniers en moins. Pas d'explication dans l'histoire, seulement un court tutoriel au début. En contrat, on reprend à la dernière étape, avec les ennemis de cette étape.
+- **Les autels**, petits et en extérieur, près des points d'intérêt : voyage rapide, réapparition, niveaux, techniques, posca. Jamais en combat ni en étant recherché. Le métro a été envisagé à leur place ; Théo assume cette touche de magie.
+- **Dans les rues,** les patrouilles sont permanentes.
+- **La carte :** le plan des rues est visible dès le début, sans brouillard, un peu comme dans *Cyberpunk 2077*. Autels, passages et marchands s'ajoutent quand on les découvre. L'État laisse en blanc les lieux sensibles.
 
 Propositions de Claude, à discuter :
 - **Le dieu des autels :** toujours Mercure, dieu des voyageurs et de l'argent, qui guide aussi les morts. De vrais petits autels existaient aux carrefours de la Rome antique.
-- **Pourquoi du liquide :** le joueur est payé au noir. Un virement laisserait une trace que l'État peut lire, et déposer du liquide oblige à dire d'où il vient. Fausta peut garder l'argent, contre une part.
+- **Être arrêté** coûte une amende, plus chère à chaque niveau de recherche.
+- **Les patrouilles** donnent très peu d'expérience, pour qu'on ne les combatte pas en boucle.
+- Un boss battu ne revient jamais. Aucune carte dans les souterrains. Un intermédiaire appelle quand on arrive dans son quartier.
 
 ### Ennemis courants
 Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifier et à étoffer par la suite.
