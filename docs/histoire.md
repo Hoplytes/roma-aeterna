@@ -104,6 +104,12 @@ On exige qu'un jeune combattant perde. Il faut protéger le combattant, le pari 
 ### Le miracle (idée de Théo, 28 déc. 2026)
 Le joueur enquête sur un miracle attribué à un ou plusieurs dieux romains. Au début, plus il avance, plus une explication logique se dessine. À la fin, il n'y a pas d'explication, ou il assiste lui-même à un événement paranormal. La quête se coupe net, sans réponse, et laisse un doute : y aurait-il une réalité mystique dans ce monde ?
 
+Validé : aucun autre personnage n'en reparle jamais, et le journal de quête reste sur « en cours » pour toujours.
+
+Deux pistes gardées par Théo, à choisir plus tard selon l'exécution exacte. Proposition : la cliente est une jeune prêtresse qui ne croit plus vraiment.
+- **L'homme revenu du Tibre.** Un docker noyé, vu mort par des témoins, rentre chez lui le lendemain : Mercure, qui guide les morts, l'aurait renvoyé. Tout s'explique par un faux certificat, une assurance et un frère qui lui ressemble. À la fin, il dit au joueur une chose que lui seul pouvait savoir (selon son passé). La morgue appelle : on a repêché son corps, mort depuis le premier jour. La chaise est vide. Coupure.
+- **La statue qui pleure.** Junon pleure avant chaque malheur. Tout s'explique par une fuite, le métro et des dates arrangées après coup. À la fin, le tuyau est réparé, et elle pleure en regardant le joueur. Coupure.
+
 ## Quêtes courtes
 - **Le faux enlèvement**, plus drôle : le fils d'un sénateur a disparu, une rançon est demandée. Il va très bien, il a tout organisé pour échapper à sa famille.
 - **Le loup :** un loup robot a tué des civils pendant un exercice. Officiellement, une panne. En réalité, il a parfaitement obéi.
@@ -114,7 +120,7 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
 ## À trancher
 Des détails, qui n'empêchent pas d'avancer.
 
-- [ ] Le miracle : lequel ? Pistes de Claude : l'homme revenu du Tibre, la flamme de Vesta, la statue qui pleure.
+- [ ] Le miracle : l'homme revenu du Tibre ou la statue qui pleure ? À décider en écrivant l'exécution exacte.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
 - [ ] Le début du militaire, en Syrie, hors de la carte : scène à part, ou début au retour ?
