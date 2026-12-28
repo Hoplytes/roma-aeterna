@@ -68,6 +68,22 @@ Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifi
 
 Proposition de Claude pour un premier essai : voyou, vigile, prétorien, arbalétrier et loup.
 
+### Boss
+Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir plus tard. Seule la mort de Cassian de la main du joueur est déjà dans `histoire.md`.
+
+| Boss | Où | Le combat |
+| --- | --- | --- |
+| Cassian | La traque | Duel au glaive, puis il sort une lance à décharge dès qu'il perd |
+| La jeune star du Colisée | Le Colisée | Plus la foule crie pour elle, plus elle frappe fort ; les parades retournent le public |
+| La Meute | La quête du loup | Trois loups robots et leur maître, qui change leur tactique en plein combat |
+| Le Père | Les fidèles de Mithra | Épreuve presque dans le noir, sans mort |
+| Le saboteur de la Hanse | Le train | À la hache, dans des wagons étroits |
+| Le commandant du camp | Le camp de rééducation | Grand bouclier électrifié, appelle ses gardes au haut-parleur |
+| La frumentaire | Des thermes | Attaque dans la vapeur, on la devine à peine ; elle veut l'arme à feu |
+| Le Taureau | Un tunnel du métro | Blindé antiémeute qui charge |
+
+À trancher : le boss final, qui dépend de la personne à qui le joueur remet l'arme.
+
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
 
