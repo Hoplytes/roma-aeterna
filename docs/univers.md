@@ -42,7 +42,7 @@ Le reste du monde est fait de vrais pays établis, plus petits et moins puissant
 
 **La ligne Chine, Perse, Rome :** une nouvelle ligne de train relie les trois puissances. Son premier train est la cible de l'attentat, un déraillement (Théo, 27 décembre 2026 ; voir `docs/histoire.md`).
 
-**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome.
+**L'OCN**, Organisation de la Concorde des nations, est l'équivalent de l'ONU. Elle siège en Inde. Rome, la Perse, la Chine et la Hanse y ont un droit de veto. Ses inspecteurs peuvent venir à Rome. C'est une institution vraiment neutre (Théo, 28 décembre 2026).
 
 ## Le pouvoir
 Rome est une dictature qui se dit république. Trois pouvoirs se détestent et se trahissent ; le peuple voit un pouvoir uni.
@@ -143,7 +143,7 @@ Propositions de Claude, à confirmer : ne jamais expliquer la bascule d'un bloc,
 
 ## À voir ailleurs
 - **Gameplay :** les ennemis et les boss.
-- **Histoire :** un fil narratif autour de la **première arme à feu**, idée retenue par Théo le 27 décembre 2026. Quelqu'un à Rome vient de la fabriquer, et toutes les factions la veulent. Cela peut expliquer pourquoi elles font toutes appel au même personnage. Nox n'est plus un hologramme mais une voix dans une oreillette (`histoire.md`).
+- **Histoire :** tout est dans `histoire.md`. La première arme à feu est l'un des quatre grands fils.
 - **Plus tard :** les alliances, la carte de la ville, Lutèce, Carthage et Alexandrie.
 
 ## Ce qui change dans le jeu
@@ -155,7 +155,7 @@ Rien n'est encore fait dans `rome/`. Liste déduite des décisions par Claude, �
 - les textes du décor, à passer en latin et en chiffres romains ;
 - le pistolet et les fusils, à remplacer par des arcs, des arbalètes et des armes électriques ;
 - le bruit de moteur de la voiture, à rendre électrique ;
-- Nox en hologramme, à retirer ;
+- Nox en hologramme, à remplacer par une vraie personne à l'oreillette (`histoire.md`) ;
 - le bruit de foule, à refaire en mieux ;
 - les armures, à montrer en orichalque.
 
