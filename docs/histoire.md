@@ -9,9 +9,16 @@ Statut : refaite avec Théo du 26 au 28 décembre 2026, sur le nouvel univers (`
 - **Les fils sont indépendants.** Ils n'ont pas à mener au même dénouement. Quelques-uns se touchent.
 - **Aucun fil ne se ferme** à cause d'un choix : on l'ignore ou on va au bout.
 - **Des indices plutôt que des explications.** Le joueur comprend par lui-même. La bascule ne s'explique jamais d'un bloc : statues, monnaies, manuels, publicités.
-- **Exception : le port de la lame.** Il est garanti par la constitution romaine, ou son équivalent, et les Romains y sont très attachés, comme les Américains aux armes à feu. À raconter à plusieurs moments, de façon moins subtile que le reste, pour justifier les nombreux combats au corps à corps. (Théo, 28 déc. 2026 ; détail dans `univers.md`)
+- **Exception : le port de la lame.** Il est garanti par la **Treizième Table** : *Civis arma ferto*, « que le citoyen porte les armes ». Les étrangers n'ont pas ce droit, et les Romains y sont très attachés, comme les Américains aux armes à feu. À raconter à plusieurs moments, de façon moins subtile que le reste, pour justifier les nombreux combats au corps à corps. (Théo, 28 déc. 2026 ; détail dans `univers.md`)
 - **La ville d'abord.** Rome est dense et garde la majorité de l'intrigue. La carte ira au plus loin jusqu'aux campagnes voisines.
 - Pas de sacrifice dans ce monde, seulement des offrandes. Ni explosifs, ni feux d'artifice.
+
+**Raconter la Treizième Table** (validé par Théo, 28 déc. 2026) :
+- la première lame se reçoit à la majorité, par tradition, donc pas au début du jeu : le personnage a déjà la sienne ;
+- la phrase est gravée sur les armureries, peinte sur les murs, criée dans les manifestations ;
+- à la télé, un débat après un mort dans une bagarre : limiter les lames, ou crier à la trahison ;
+- lors d'un contrôle, un vigile laisse passer le glaive du joueur, mais arrête l'étranger à côté pour un simple couteau ;
+- avec la première arme à feu : voir ce fil.
 
 **Inspirations de Théo :** *The Man in the High Castle* pour la révélation lente du monde, *Cyberpunk 2077* pour les personnages et les factions.
 
@@ -72,6 +79,8 @@ Un cessez-le-feu tient entre Rome et la Perse. Une nouvelle ligne de train doit 
 Une traductrice de l'université lit la recette d'un alchimiste chinois, prise pour une fable depuis mille ans. Un ami chimiste l'essaie au laboratoire, se brûle les mains, puis va plus loin qu'elle ne voulait : il fabrique un tube, en un seul exemplaire. Il veut le vendre et parle à des acheteurs, donc tous les camps sont au courant. Elle veut le faire interdire partout.
 
 Elle prend l'objet et engage le joueur comme coursier, pour le remettre en main propre à un inspecteur de l'OCN. **Le joueur trouve l'inspecteur mort dans sa chambre d'hôtel.** Elle ne répond plus. Il garde le paquet, et des gens commencent à poser des questions.
+
+**La crainte de la Treizième Table** (Théo, 28 déc. 2026). Si cette loi couvre aussi l'arme à feu, chaque citoyen pourra en porter une. Ce risque renforce la peur du joueur et de la traductrice, et leur envie de la voir disparaître.
 
 **Le joueur ne peut jamais utiliser l'arme.** À la fin, il choisit à qui la remettre, ou de la détruire, et ce geste décide de la succession.
 
