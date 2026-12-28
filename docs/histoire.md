@@ -29,7 +29,9 @@ Un créateur de personnage ouvre le jeu. On choisit un passé parmi quatre. Chaq
 
 On en rencontre ensuite d'autres, présentés les uns par les autres ou croisés au détail d'une rue : Miriam, Quintilla, Varro, Cassian, Brocchus, Ingrid. Certains peuvent être tués.
 
-**Nox** est la voix dans l'oreillette du joueur pendant les missions. Ce n'est plus une IA, mais une vraie personne qui travaille pour Fausta. On ne la voit pas ; on la rencontre tard dans le jeu. (Théo, 28 déc. 2026)
+**Nox** est la voix dans l'oreillette du joueur pendant les missions. Ce n'est plus une IA, mais une vraie personne qui travaille pour Fausta. On ne la voit pas ; on la rencontre tard dans le jeu. L'État l'a effacée et elle a survécu : plus de nom, de compte ni de logement. Elle vit cachée sous les thermes et ne peut passer aucun contrôle. « Nox » est le nom qu'elle s'est choisi. (Théo, 28 déc. 2026)
+
+Proposition : pendant l'enquête sur l'effacée, elle réagit autrement que d'habitude, par des silences et des questions de trop.
 
 ## Les quatre grands fils
 ### 1. La succession, point central
@@ -101,7 +103,6 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
   - par l'arme : celui à qui le joueur la remet prend le pouvoir ; détruite, les trois se partagent Rome ;
   - par un choix direct dans les dernières heures, indépendant de l'arme ;
   - sans le joueur : il ne change que le sort des gens qu'il a aidés.
-- [ ] **Nox :** qui est cette personne ? Conseil de Claude : quelqu'un que l'État a effacé, et qui a survécu.
 - [ ] L'OCN est-elle vraiment neutre ? Lui remettre l'arme serait une fin possible.
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
