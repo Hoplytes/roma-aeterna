@@ -7,15 +7,15 @@ Statut : refaite avec Théo du 26 au 28 décembre 2026, sur le nouvel univers (`
 ## Principes
 - **Le joueur est quelqu'un qu'on engage.** Des intermédiaires lui donnent des contrats pour tous les camps, sans qu'il en rejoigne aucun. Derrière chaque contrat, une personne et ses raisons.
 - **Les fils sont indépendants.** Ils n'ont pas à mener au même dénouement. Quelques-uns se touchent.
-- **Le fil des chrétiens ne se ferme jamais** à cause d'un choix : on l'ignore ou on va au bout. (Proposition de Claude : la même règle pour tous les fils.)
-- **Des indices plutôt que des explications.** Le joueur comprend par lui-même. La bascule ne s'explique jamais d'un bloc : statues, monnaies, manuels, publicités (proposition).
+- **Aucun fil ne se ferme** à cause d'un choix : on l'ignore ou on va au bout.
+- **Des indices plutôt que des explications.** Le joueur comprend par lui-même. La bascule ne s'explique jamais d'un bloc : statues, monnaies, manuels, publicités.
 - **La ville d'abord.** Rome est dense et garde la majorité de l'intrigue. La carte ira au plus loin jusqu'aux campagnes voisines.
 - Pas de sacrifice dans ce monde, seulement des offrandes. Ni explosifs, ni feux d'artifice.
 
 **Inspirations de Théo :** *The Man in the High Castle* pour la révélation lente du monde, *Cyberpunk 2077* pour les personnages et les factions.
 
 ## Le personnage
-Un créateur de personnage ouvre le jeu. On choisit un passé parmi quatre. Chaque début est complètement différent, puis tous se rejoignent chez Fausta. Le passé garde quelques effets sur la suite (propositions : répliques réservées, quête personnelle, équipement de départ).
+Un créateur de personnage ouvre le jeu. On choisit un passé parmi quatre. Chaque début est complètement différent, puis tous se rejoignent chez Fausta. Le passé garde quelques effets sur la suite : répliques réservées, quête personnelle, équipement de départ.
 
 | Passé | La chute | L'arrivée chez Fausta |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ On en rencontre ensuite d'autres, présentés les uns par les autres ou croisés
 
 **Nox** est la voix dans l'oreillette du joueur pendant les missions. Ce n'est plus une IA, mais une vraie personne qui travaille pour Fausta. On ne la voit pas ; on la rencontre tard dans le jeu. L'État l'a effacée et elle a survécu : plus de nom, de compte ni de logement. Elle vit cachée sous les thermes et ne peut passer aucun contrôle. « Nox » est le nom qu'elle s'est choisi. (Théo, 28 déc. 2026)
 
-Proposition : pendant l'enquête sur l'effacée, elle réagit autrement que d'habitude, par des silences et des questions de trop.
+Pendant l'enquête sur l'effacée, elle réagit autrement que d'habitude, par des silences et des questions de trop.
 
 ## Les quatre grands fils
 ### 1. La succession, point central
@@ -39,13 +39,17 @@ Le Princeps est vieux et n'est plus apparu depuis longtemps. Rome se doute qu'il
 
 **Trois prétendants** (proposition) : une sénatrice des grandes familles, dont le camp a effacé une innocente ; le préfet des prétoriens, dont Cassian exécutait les ordres ; un général populaire, dont les chefs ont désigné des coupables parmi des soldats loyaux. Aucun n'est le bon choix.
 
-**Le dénouement** (Théo, 28 déc. 2026) : celui à qui le joueur remet l'arme prend le pouvoir. Il peut aussi la donner à l'OCN ou la détruire ; les trois se partagent alors Rome.
+**Le dénouement** (Théo, 28 déc. 2026) : celui à qui le joueur remet l'arme prend le pouvoir. Il peut aussi la donner à l'OCN ou la détruire ; les trois se partagent alors Rome. L'OCN est vraiment présentée comme une institution neutre, mais le joueur doit hésiter à lui remettre l'arme. Il peut préférer la détruire, comme seul vrai bon choix pour l'humanité.
 
 **L'épilogue** (Théo, 28 déc. 2026) montre que le changement de Princeps ne change pas grand-chose. La vie suit son cours, belle et triste, pour chaque habitant. Seul change vraiment le sort des gens que le joueur a aidés.
 
-Proposition : le Princeps meurt au milieu du jeu, et la ville change ensuite (drapeaux en berne, barrages, tensions).
+Le Princeps meurt au milieu du jeu, et la ville change ensuite (drapeaux en berne, barrages, tensions).
 
 ### 2. L'effacé, enquête policière
+**Inspiration de Théo : *Blade Runner*,** où l'intrigue tourne autour de la question « qui est l'enfant ? ».
+
+Proposition : le joueur soupçonne un temps la mauvaise personne, Nox, qui a le bon âge et dont l'identité a été effacée.
+
 La fille du Princeps, née hors mariage, est son seul enfant. La mère est morte à la naissance. Il a fait assassiner toutes les personnes au courant et l'a envoyée dans un orphelinat. Une vieille femme l'a adoptée. Elle n'a jamais su qui elle était.
 
 Le Princeps mourant a réclamé sa fille devant témoins, et quelqu'un a vendu l'information. **Le Sénat** l'a fait disparaître : elle menaçait son plan de placer quelqu'un à lui au pouvoir.
@@ -59,8 +63,8 @@ Le Princeps mourant a réclamé sa fille devant témoins, et quelqu'un a vendu l
 ### 3. La guerre fabriquée, enquête politique
 Un cessez-le-feu tient entre Rome et la Perse. Une nouvelle ligne de train doit relier la Chine, la Perse et Rome. Quelqu'un veut **faire dérailler le premier train** à son arrivée, devant les caméras, pour rallumer la guerre. Le joueur enquête sur la cellule terroriste et doit l'arrêter.
 
-1. **Première et deuxième pistes, dans l'ordre qu'on veut :** l'armée romaine, puis une famille du Sénat. Proposition : chacune révèle une vraie faute, mais pas la bonne. Des officiers ont vendu les plans de sécurité de la ligne ; la famille a parié en bourse sur la fin du cessez-le-feu.
-2. **La vérité : la Hanse.** Pendant tout le jeu, ce pays paraît meilleur que les autres. Il se salit pourtant les mains, en secret, pour ses intérêts : affaiblir deux superpuissances (piste de Théo) et protéger son commerce par la mer contre la ligne de train (proposition). Tous les mêmes, finalement.
+1. **Première et deuxième pistes, dans l'ordre qu'on veut :** l'armée romaine, puis une famille du Sénat. Chacune révèle une vraie faute, mais pas la bonne. Des officiers ont vendu les plans de sécurité de la ligne ; la famille a parié en bourse sur la fin du cessez-le-feu.
+2. **La vérité : la Hanse.** Pendant tout le jeu, ce pays paraît meilleur que les autres. Il se salit pourtant les mains, en secret, pour ses intérêts : affaiblir deux superpuissances et protéger son commerce par la mer contre la ligne de train. Tous les mêmes, finalement.
 3. **Ingrid**, son contact à Rome, s'en doutait et a préféré ne pas poser de questions.
 
 ### 4. La première arme à feu
@@ -70,17 +74,17 @@ Elle prend l'objet et engage le joueur comme coursier, pour le remettre en main 
 
 **Le joueur ne peut jamais utiliser l'arme.** À la fin, il choisit à qui la remettre, ou de la détruire, et ce geste décide de la succession.
 
-Propositions : son personnage ignore longtemps ce qu'il porte, car personne n'a jamais vu cela ; chacun à qui il le montre y voit un objet de son métier. Il retrouve la traductrice, cachée en ville. On n'entend l'arme tirer qu'une seule fois de tout le jeu.
+Son personnage ignore longtemps ce qu'il porte, car personne n'a jamais vu cela ; chacun à qui il le montre y voit un objet de son métier. Il retrouve la traductrice, cachée en ville. On n'entend l'arme tirer qu'une seule fois de tout le jeu.
 
 ## Les fils des factions
 ### Les chrétiens : Miriam
-1. **La rencontre.** Un client fait rechercher une femme qui l'aurait volé. C'est Miriam, qui fabrique de faux certificats d'offrande dans l'arrière-boutique d'une papeterie. Le client travaille pour l'État, et ses agents ont suivi le joueur, devenu gênant lui aussi. Ils s'en sortent ensemble : se battre, lancer une fausse piste, ou brûler l'atelier pour faire croire à sa mort. Elle laisse une adresse, valable tout le jeu.
+1. **La rencontre.** Un client fait rechercher une femme qui l'aurait volé. C'est Miriam, qui fabrique de faux certificats d'offrande dans l'arrière-boutique d'une papeterie, à Rome. Le client travaille pour l'État, et ses agents ont suivi le joueur, devenu gênant lui aussi. Ils s'en sortent ensemble : se battre, lancer une fausse piste, ou brûler l'atelier pour faire croire à sa mort. Elle laisse une adresse, valable tout le jeu.
 2. **Les passages.** Deux ou trois familles à faire sortir, vers Aksoum.
 3. **L'infiltré.** Quelqu'un parle aux services secrets, parmi des gens que le joueur a sauvés. On tient sa fille.
 4. **Le camp.** Infiltration dans un camp de rééducation pour sortir le frère de Miriam. Il récite ce qu'on lui a appris et ne veut plus partir.
 
 ### Le Sénat : Quintilla et le barrage
-Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport chez un ingénieur trop bavard. Un grand barrage se fissure, la famille propriétaire le cache, et des villages vivent en dessous. Lieu proposé : au-dessus de Tibur, sur la rivière qui descend vers Rome.
+Quintilla, avocate des grandes familles, envoie le joueur récupérer un rapport chez un ingénieur trop bavard. Un grand barrage se fissure, la famille propriétaire le cache, et des villages vivent en dessous. Lieu : au-dessus de Tibur, sur la rivière qui descend vers Rome.
 
 ### L'armée : Varro et les fidèles de Mithra
 Des soldats prient en secret un dieu de la Perse. Varro, centurion et recruteur, demande au joueur de s'infiltrer et de trouver les traîtres. Il passe les épreuves dans des temples souterrains et découvre des hommes loyaux. Mais les chefs veulent des coupables.
@@ -92,7 +96,7 @@ Des soldats prient en secret un dieu de la Perse. Varro, centurion et recruteur,
 4. **La traque.** Cassian, un salaud, veut éliminer le joueur aussi. C'est le joueur qui le tue. Ses derniers mots : « Dans un mois, plus personne ne te cherchera. On aura tous d'autres soucis. »
 
 ### La pègre : Brocchus et l'orichalque trafiqué
-De fausses armures d'orichalque circulent. Elles cassent au premier coup, et des gens meurent. Brocchus, grossiste des marchés de nuit, jure que cela ne vient pas de lui et paie le joueur pour remonter la filière. Proposition pour la fin : le trafic est tenu par son propre fils, qui voulait lui prouver sa valeur, et Brocchus demande son avis au joueur.
+De fausses armures d'orichalque circulent. Elles cassent au premier coup, et des gens meurent. Brocchus, grossiste des marchés de nuit, jure que cela ne vient pas de lui et paie le joueur pour remonter la filière. À la fin : le trafic est tenu par son propre fils, qui voulait lui prouver sa valeur, et Brocchus demande son avis au joueur.
 
 ### Le Colisée : le combat truqué
 On exige qu'un jeune combattant perde. Il faut protéger le combattant, le pari et le secret, sans pouvoir sauver les trois. Proposition : c'est son entraîneur qui engage le joueur. L'ancien combattant se retrouve de l'autre côté de sa propre histoire.
@@ -107,8 +111,6 @@ Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de R
 ## À trancher
 Des détails, qui n'empêchent pas d'avancer.
 
-- [ ] L'OCN est-elle vraiment neutre, si on lui remet l'arme ?
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
-- [ ] L'atelier de Miriam : à Rome plutôt que dans une petite ville voisine (proposition).
 - [ ] Le début du militaire, en Syrie, hors de la carte : scène à part, ou début au retour ?
