@@ -106,6 +106,21 @@ Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifi
 
 Proposition de Claude pour un premier essai : voyou, vigile, prétorien, arbalétrier et loup.
 
+### Arène d'essai
+Demandée par Théo le 28 décembre 2026, pour savoir si le combat est agréable avant de l'étendre au jeu. Elle s'ouvre depuis l'écran titre. Dessins provisoires, sons du jeu actuel. À essayer par Théo.
+
+- **Ce qu'on y trouve :** glaive et masse dans la main droite ; bouclier, glaive, masse ou rien dans la gauche ; l'arme de droite à deux mains. Voyou (barre ou dague), prétorien, arbalétrier, seuls ou ensemble.
+- **Vérifié dans le code :** le héros et ses armes sont dessinés séparément et superposés. Toute combinaison est possible sans redessiner le héros.
+
+Propositions de Claude, à juger en jouant :
+- Avec deux armes, pas de garde : on esquive. À deux mains, on bloque avec l'arme, moins bien qu'au bouclier.
+- Une parade réussie, ou un choc trop fort, ouvre l'ennemi à un coup critique. Une flèche parée repart vers le tireur.
+- Le prétorien bloque deux coups de face, sa lame brille, puis il pare le troisième et riposte. Un coup lourd ne peut pas être paré.
+- Un voyou touché trois fois de suite se dégage d'un bond.
+- L'arbalétrier trace une ligne au sol avant de tirer et met plus de deux secondes à recharger.
+
+Pas encore là : concentration et techniques, lance, dague et arc du joueur, armures, qualité des armes, discrétion, arbalétrier posté en hauteur.
+
 ### Boss
 Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir plus tard. Seule la mort de Cassian de la main du joueur est déjà dans `histoire.md`.
 

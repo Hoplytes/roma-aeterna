@@ -43,6 +43,8 @@ Les images finies (`rome/out/monde/`) sont dans le dépôt : le jeu démarre tou
 | `out/js/police.js` | Passants, sang, avis de recherche, prétoriens |
 | `out/js/moteur.js`, `lumiere.js` | Affichage, éclairage, météo |
 | `out/js/son.js`, `auto.js`, `musique.js` | Bruitages, moteur de la voiture, musique |
+| `out/js/arene.js` | Arène d'essai du nouveau combat, ouverte depuis l'écran titre ; réglages en tête de fichier |
+| `src/arene.mjs`, `arene.py` | Images de l'arène : le corps du héros et chaque arme sont des planches séparées |
 | `src/*.mjs` | Modèles de la ville, des pièces et des personnages |
 | `cuire.py`, `sprites.py`, `proc.py`, `pj.py` | Fabrication des images |
 
@@ -63,6 +65,7 @@ Refaire les images : tout avec `tout.sh` puis `pieces.sh` (long). Les neuf pièc
 | `SEC=1 python3 t9.py` | Toutes les activités des neuf pièces ; chercher « !!! » |
 | `SEC=1 python3 t13.py` | Le voyage rapide vers chaque lieu |
 | `python3 c1.py` | La voiture suit la direction appuyée |
+| `python3 ta.py` | L'arène d'essai : chaque règle du combat, puis un robot contre chaque adversaire (`SEUL=voyou` pour un seul) |
 
 ## Mettre le jeu à jour
 Théo joue à la version en ligne, un artefact privé : https://claude.ai/artifact/EM9XhDQh9D6csz1LFKC2KM (identifiant `6c16ef2d-324d-45ec-8cef-42f87d44e2a4`). Un chantier terminé met à jour **ce même artefact**, sans en créer un autre, en n'envoyant que les fichiers changés de `rome/out/`. Puis enregistrer dans Git.
