@@ -22,12 +22,14 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 | Vigueur (proposition) | La vie |
 | Endurance | Courir, frapper, esquiver, bloquer |
 | Force | La charge : le poids qu'on porte sans ralentir, comme dans les Souls |
-| Dextérité | Proposition : coups critiques plus forts (dans le dos, après une parade) et gestes plus rapides (recharger, changer d'arme, boire la posca) |
-| Sang-froid (proposition) | La taille de la barre de concentration, dépensée par les techniques ; mentir, passer un contrôle, rester discret |
+| Dextérité (provisoire) | Coups critiques plus forts (dans le dos, après une parade) et gestes plus rapides (recharger, changer d'arme, boire la posca) |
+| Sang-froid | La taille de la barre de concentration. Proposition : aide aussi à mentir, passer un contrôle, rester discret |
+
+**Dextérité, à surveiller** (Théo, 28 décembre 2026) : gardée ainsi pour l'instant, mais elle lui paraît déjà trop forte. S'il faut choisir, garder seulement les gestes plus rapides et retirer le bonus aux coups critiques.
 
 **Chaque modèle d'arme a ses propres attributs** (Théo, 28 décembre 2026) : ses dégâts progressent avec un ou plusieurs attributs, quelle que soit sa famille, arbalète comprise. Un arc lourd suit plutôt la force, un arc léger la dextérité.
 
-**Concentration**, proposition : une barre qui se remplit en touchant et en parant, pas avec des potions. Elle commence chaque combat en partie pleine.
+**Concentration** (validée par Théo, 28 décembre 2026) : une barre qui se remplit en touchant et surtout en parant, pas avec des potions. Elle commence chaque combat à moitié pleine. Le sang-froid augmente sa taille, chaque technique en dépense une partie.
 
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
