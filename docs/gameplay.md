@@ -36,6 +36,16 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 
 **Concentration** (validée par Théo, 28 décembre 2026) : une barre qui se remplit en touchant et surtout en parant, pas avec des potions. Elle commence chaque combat à moitié pleine. Le sang-froid augmente sa taille, chaque technique en dépense une partie.
 
+### Argent, mort et repos
+**Une seule monnaie** (Théo, 28 décembre 2026) : les deniers servent aux achats et aux niveaux, comme les âmes des Souls. Il faut que ce soit cohérent dans un monde moderne.
+
+Propositions de Claude, à discuter :
+- **Pourquoi du liquide :** le joueur est payé au noir. Un virement laisserait une trace que l'État peut lire, et déposer du liquide oblige à dire d'où il vient. Fausta peut garder l'argent, contre une part.
+- **La mort :** le joueur est assommé, pas tué. Nox donne l'alerte, les gens de Fausta le ramènent au dernier refuge. Celui qui l'a battu a pris tout son argent : le battre pour le récupérer. Une seconde chute avant, et l'argent est perdu.
+- **Les refuges :** les bains de quartier, où le téléphone reste à l'entrée. On s'y soigne, on y monte de niveau, on y change ses techniques. Hors de la ville, une auberge.
+- **Le retour des ennemis :** se reposer fait passer des heures, donc la garde est relevée. Dans les rues, les patrouilles sont permanentes. Dans les lieux de contrat, les ennemis reviennent après un repos, jusqu'à la fin du contrat. Un boss ne revient jamais.
+- **La carte :** la ville est visible dès le début, comme sur un téléphone. Les lieux sensibles y sont effacés par l'État. Bains, passages et marchands s'ajoutent quand on les découvre. Les souterrains n'ont aucune carte.
+
 # Règles du jeu actuel
 Relevé du 26 décembre 2026, à remplacer au fil des décisions. Les armes à feu n'existent plus dans l'univers : pistolet et fusils sont à retirer. Les chiffres viennent du code ; la vie du héros commence à 10.
 
