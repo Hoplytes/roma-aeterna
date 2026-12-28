@@ -64,6 +64,13 @@ Ce qu'on y fait, gardé par Théo pour l'instant :
 
 La première serait une chambre chez Fausta. Chaque planque achetée aurait un avantage propre : passage de contrebande dans le Trastevere, vue sur les toits dans les tours, hangar pour la voiture à Ostie, maison à la campagne.
 
+### Discrétion
+Décidé par Théo le 28 décembre 2026, dans l'esprit des Souls :
+- **Coup dans le dos :** en verrouillant un ennemi par derrière, on déclenche un coup critique très puissant, qui peut tuer d'un coup. Animation spéciale si elle est faisable à dessiner.
+- **Marcher accroupi** fait moins de bruit.
+- **Pas de champ de vision affiché :** on devine où regarde l'ennemi en l'observant. À revoir en testant le jeu.
+- **Repéré,** on se bat ou on fuit.
+
 ### Le ludus, salle d'entraînement
 Décidé par Théo le 28 décembre 2026 : l'équivalent du stand de tir d'un GTA, dans un *ludus*, école de combattants comme il en existait dans l'Antiquité. C'est l'ancienne salle du combattant du Colisée.
 
