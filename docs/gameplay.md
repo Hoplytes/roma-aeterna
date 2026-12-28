@@ -112,6 +112,8 @@ Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir p
 ### Police
 Décidé par Théo le 28 décembre 2026 : des niveaux de recherche classiques. Aux niveaux bas, les forces de l'ordre cherchent seulement à arrêter le joueur. Plus le niveau monte, plus elles veulent le tuer et appellent des unités puissantes. On peut leur échapper comme dans un GTA, de plus en plus difficilement. Refusé : une traque secrète par les frumentaires.
 
+Le port d'arme en public est un droit garanti, auquel tout le pays tient (Théo, 28 décembre 2026, détail tenu dans `univers.md`). Conséquence pour les règles : se promener armé n'alerte personne et les armureries sont des boutiques ordinaires. Seule l'attaque est un crime.
+
 Détail des niveaux, gardé par Théo pour l'instant, à affiner plus tard :
 
 | Niveau | Qui vient | Leur but |
