@@ -37,7 +37,13 @@ Proposition : pendant l'enquête sur l'effacée, elle réagit autrement que d'ha
 ### 1. La succession, point central
 Le Princeps est vieux et n'est plus apparu depuis longtemps. Rome se doute qu'il est sur la fin ; seuls les proches du pouvoir savent que c'est imminent. Sa mort bouscule tout. Le joueur l'approche sans jamais le voir, par le fil du médecin (plus bas).
 
-Propositions : il meurt au milieu du jeu, et la ville change ensuite (drapeaux en berne, barrages, tensions). Trois prétendants : le préfet des prétoriens, une sénatrice des grandes familles, un général populaire.
+**Trois prétendants** (proposition) : une sénatrice des grandes familles, dont le camp a effacé une innocente ; le préfet des prétoriens, dont Cassian exécutait les ordres ; un général populaire, dont les chefs ont désigné des coupables parmi des soldats loyaux. Aucun n'est le bon choix.
+
+**Le dénouement** (Théo, 28 déc. 2026) : celui à qui le joueur remet l'arme prend le pouvoir. Il peut aussi la donner à l'OCN ou la détruire ; les trois se partagent alors Rome.
+
+**L'épilogue** (Théo, 28 déc. 2026) montre que le changement de Princeps ne change pas grand-chose. La vie suit son cours, belle et triste, pour chaque habitant. Seul change vraiment le sort des gens que le joueur a aidés.
+
+Proposition : le Princeps meurt au milieu du jeu, et la ville change ensuite (drapeaux en berne, barrages, tensions).
 
 ### 2. L'effacé, enquête policière
 La fille du Princeps, née hors mariage, est son seul enfant. La mère est morte à la naissance. Il a fait assassiner toutes les personnes au courant et l'a envoyée dans un orphelinat. Une vieille femme l'a adoptée. Elle n'a jamais su qui elle était.
@@ -62,7 +68,7 @@ Une traductrice de l'université lit la recette d'un alchimiste chinois, prise p
 
 Elle prend l'objet et engage le joueur comme coursier, pour le remettre en main propre à un inspecteur de l'OCN. **Le joueur trouve l'inspecteur mort dans sa chambre d'hôtel.** Elle ne répond plus. Il garde le paquet, et des gens commencent à poser des questions.
 
-**Le joueur ne peut jamais utiliser l'arme.** À la fin, il aura peut-être le choix de la remettre à quelqu'un ou de la détruire.
+**Le joueur ne peut jamais utiliser l'arme.** À la fin, il choisit à qui la remettre, ou de la détruire, et ce geste décide de la succession.
 
 Propositions : son personnage ignore longtemps ce qu'il porte, car personne n'a jamais vu cela ; chacun à qui il le montre y voit un objet de son métier. Il retrouve la traductrice, cachée en ville. On n'entend l'arme tirer qu'une seule fois de tout le jeu.
 
@@ -99,11 +105,9 @@ On exige qu'un jeune combattant perde. Il faut protéger le combattant, le pari 
 Vérifié le 28 décembre 2026 : sur dix fils, un seul se joue surtout hors de Rome, le barrage. S'y ajoutent les sorties de familles des chrétiens et le début du militaire en Syrie. À revérifier quand chaque fil sera détaillé.
 
 ## À trancher
-- [ ] **La succession.** Théo aime les trois pistes et décidera plus tard :
-  - par l'arme : celui à qui le joueur la remet prend le pouvoir ; détruite, les trois se partagent Rome ;
-  - par un choix direct dans les dernières heures, indépendant de l'arme ;
-  - sans le joueur : il ne change que le sort des gens qu'il a aidés.
-- [ ] L'OCN est-elle vraiment neutre ? Lui remettre l'arme serait une fin possible.
+Des détails, qui n'empêchent pas d'avancer.
+
+- [ ] L'OCN est-elle vraiment neutre, si on lui remet l'arme ?
 - [ ] La fin de l'enquête sur le train : donner la vérité à l'OCN, à Rome, ou se taire contre un service (proposition).
 - [ ] La fin du barrage et celle des fidèles de Mithra.
 - [ ] L'atelier de Miriam : à Rome plutôt que dans une petite ville voisine (proposition).
