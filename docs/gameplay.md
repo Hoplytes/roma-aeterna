@@ -43,8 +43,9 @@ Noms de l'endurance et de la dextérité, règle des armes et charge liée à la
 
 - **La mort** (Théo, 28 décembre 2026) : on réapparaît à l'autel le plus proche, sans ses deniers. Pas d'explication dans l'histoire, seulement un court tutoriel au début.
 - **Récupérer ses deniers** (Théo, 28 décembre 2026) : ils restent là où on est tombé. Une seule chance : mourir avant d'y retourner les fait perdre.
-- **Les autels** (Théo, 28 décembre 2026) : l'équivalent des feux de camp. De petits autels en extérieur, près de tous les points d'intérêt, dédiés à un ou plusieurs dieux. Ce sont aussi les points de voyage rapide sur la carte.
+- **Les autels** (Théo, 28 décembre 2026) : de petits autels en extérieur, près des points d'intérêt. Points de voyage rapide, et endroit où l'on réapparaît. Le métro a été envisagé à leur place, puis écarté : Théo assume une touche de magie. Proposition de Claude, pas encore confirmée : on y monte aussi de niveau, on y change ses techniques et on y remplit la posca, mais jamais en combat ni en étant recherché.
 - **Le retour des ennemis** (Théo, 28 décembre 2026) : cela dépend du lieu. Dans les rues, les patrouilles sont permanentes, repos ou pas. Dans les lieux de contrat, les ennemis reviennent à chaque repos, jusqu'à la fin du contrat. Proposition de Claude : un boss battu ne revient jamais.
+  - À confirmer, proposition de Claude qui remplacerait cette règle : plus de repos ni de retour des ennemis. Un contrat se découpe en étapes, et on reprend à la dernière étape après une mort.
 - **La carte** (Théo, 28 décembre 2026) : le plan des rues est visible dès le début, sans brouillard, un peu comme dans *Cyberpunk 2077*. Autels, passages et marchands s'ajoutent quand on les découvre. L'État laisse en blanc les lieux sensibles. Propositions de Claude : aucune carte dans les souterrains ; un intermédiaire appelle quand on arrive dans son quartier.
 
 Propositions de Claude, à discuter :

@@ -46,7 +46,8 @@ Rien. Le prochain chantier se choisit ici.
 | 28 déc. 2026 | Barre de concentration pour les techniques, remplie en touchant et en parant (`gameplay.md`) |
 | 28 déc. 2026 | Les techniques sont des objets : butin à emplacement fixe, quêtes de personnages, certains boss (`gameplay.md`) |
 | 28 déc. 2026 | Une seule monnaie, les deniers, pour les achats et les niveaux (`gameplay.md`) |
-| 28 déc. 2026 | À la mort, on réapparaît à l'autel le plus proche sans ses deniers, récupérables une seule fois là où on est tombé. Le voyage rapide passe par ces autels ; remplace « vers tous les lieux » du 26 décembre (`gameplay.md`) |
+| 28 déc. 2026 | À la mort, on réapparaît à l'autel le plus proche sans ses deniers, récupérables une seule fois là où on est tombé (perte des deniers rouverte le soir même). Le voyage rapide passe par ces autels ; remplace « vers tous les lieux » du 26 décembre (`gameplay.md`) |
+| 28 déc. 2026 | Autels gardés pour le voyage rapide et la réapparition, plutôt que le métro, malgré leur touche de magie (`gameplay.md`) |
 | 28 déc. 2026 | Ennemis : patrouilles permanentes dans les rues, retour à chaque repos dans les lieux de contrat (`gameplay.md`) |
 | 28 déc. 2026 | Carte : les rues visibles dès le début, les secrets à découvrir, les lieux sensibles laissés en blanc (`gameplay.md`) |
 | 28 déc. 2026 | Première liste de onze ennemis courants, à étoffer (`gameplay.md`) |
