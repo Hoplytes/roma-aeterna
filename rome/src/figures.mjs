@@ -66,7 +66,7 @@ export function humain(G, st, p = {}) {
   return G.pop();
 }
 function arme(G, w, c, p, st) {
-  const N = M.NEON, L = st.lame ?? 0x22e6ff; if (typeof w === 'function') { G.push().rx(-PI / 2 + (p.poignet || 0)); w(G); return G.pop(); }
+  const N = M.NEON, L = st.lame ?? 0x22e6ff; if (typeof w === 'function') { G.push().ry(p.roulis || 0).rx(-PI / 2 + (p.poignet || 0)); w(G); return G.pop(); }
   if (w === 'katana') { G.push().rx(-PI / 2 + (p.poignet || 0)); G.cyl(0, -.12, 0, .024, .024, .24, 6, ...c(0x5a3a24)).boule(0, -.14, 0, .045, .04, .045, ...c(0xd8a040, M.METAL), 1).box(0, .11, 0, .07, .05, .20, ...c(0xd8a040, M.METAL)); G.box(0, .16, 0, .022, .56, .078, ...c(0xd8e0e8, M.METAL)).box(0, .16, 0, .030, .50, .020, ...c(L, N)); G.face([[.011, .72, -.039], [.011, .72, .039], [.011, .86, 0]], ...c(0xd8e0e8, M.METAL)).face([[-.011, .72, .039], [-.011, .72, -.039], [-.011, .86, 0]], ...c(0xd8e0e8, M.METAL)); G.pop(); }
   if (w === 'machette') { G.push().rx(-PI / 2 + (p.poignet || 0)); G.cyl(0, -.09, 0, .025, .025, .18, 6, ...c(0x20222c)); G.box(0, .09, 0, .024, .52, .10, ...c(0x9aa0ac, M.METAL)).box(0, .12, -.055, .028, .46, .02, ...c(L, N)).box(0, .58, .01, .022, .08, .07, ...c(0x9aa0ac, M.METAL)); G.pop(); }
   if (w === 'matraque') { G.push().rx(-PI / 2 + (p.poignet || 0)); G.cyl(0, -.11, 0, .024, .024, .22, 6, ...c(0x20222c)); G.cyl(0, .10, 0, .030, .030, .52, 8, ...c(0x3a3e4c, M.METAL)); for (let i = 0; i < 4; i++) G.cyl(0, .26 + i * .09, 0, .037, .037, .035, 8, ...c(L, N)); G.pop(); }

@@ -112,8 +112,16 @@ Demandée par Théo le 28 décembre 2026, pour savoir si le combat est agréable
 - **Ce qu'on y trouve :** glaive et masse dans la main droite ; bouclier, glaive, masse ou rien dans la gauche ; l'arme de droite à deux mains. Voyou (barre ou dague), prétorien, arbalétrier, seuls ou ensemble.
 - **Vérifié dans le code :** le héros et ses armes sont dessinés séparément et superposés. Toute combinaison est possible sans redessiner le héros.
 
+Décisions de Théo après son premier essai, 29 décembre 2026 :
+- **Garde à deux mains :** clic droit met l'arme devant soi. Elle protège bien moins qu'un bouclier et ne permet jamais de parer.
+- **Endurance :** elle ne remonte pas tant qu'on se protège. Elle ne peut que baisser, à chaque coup bloqué.
+- **Ennemi de dos :** l'arène permet de commencer un combat avec l'adversaire de dos.
+
 Propositions de Claude, à juger en jouant :
-- Avec deux armes, pas de garde : on esquive. À deux mains, on bloque avec l'arme, moins bien qu'au bouclier.
+- À deux mains, un coup bloqué fait encore 45 % de ses dégâts et coûte presque deux fois plus d'endurance qu'au bouclier.
+- Un ennemi de dos remarque le joueur s'il court ou roule tout près, passe devant lui, ou frappe. L'alerte vaut pour tout le groupe.
+- Une parade au bouclier ne rend plus d'endurance, pour suivre la règle ci-dessus.
+- Avec deux armes, pas de garde : on esquive.
 - Une parade réussie, ou un choc trop fort, ouvre l'ennemi à un coup critique. Une flèche parée repart vers le tireur.
 - Le prétorien bloque deux coups de face, sa lame brille, puis il pare le troisième et riposte. Un coup lourd ne peut pas être paré.
 - Un voyou touché trois fois de suite se dégage d'un bond.

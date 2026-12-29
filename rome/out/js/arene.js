@@ -7,10 +7,10 @@ const sin = Math.sin, cos = Math.cos, PI2 = Math.PI * 2, ang = (dx, dz) => Math.
 
 // ================= réglages =================
 export const REGLES = {
-  pv: 100, endurance: 100, regain: 46, regainGarde: 16, attente: .55, attenteVide: 1.1,
+  pv: 100, endurance: 100, regain: 46, attente: .55, attenteVide: 1.1,
   marche: 4.3, course: 7.2, cible: 3.8, garde: 2.6,
   roulade: { d: .60, cout: 21, v: 11.8, inv: [.04, .60] },
-  parade: .18, parade2: .14, etourdiParade: 2.1, posca: 3, soin: 45,
+  parade: .18, etourdiParade: 2.1, posca: 3, soin: 45,
 };
 // dg dégâts, eq choc (ce qui brise la garde et l'équilibre), cout endurance, d durée en secondes, po allonge en mètres
 export const ARMES = {
@@ -18,7 +18,7 @@ export const ARMES = {
   masse: { n: 'Masse', dg: 20, eq: 2.4, cout: 27, d: 1.06, po: 2.45, lourd: { dg: 45, eq: 6, cout: 42, d: 1.62 }, crit: 2.6, traine: [1, .82, .6] },
   ecu: { n: 'Bouclier', bloc: .85, fuite: 0 },
 };
-const DEUX = { dg: 1.25, eq: 1.35, cout: 1.2, d: 1.08, po: .2, bloc: 1.35, fuite: .25 };
+const DEUX = { dg: 1.25, eq: 1.35, cout: 1.2, d: 1.08, po: .2, bloc: 1.55, fuite: .45 };
 // hit : part du geste où l'arme touche ; el : élan [début, fin, vitesse]
 const LEGER = { hit: [.46, .64], el: [.36, .60, 5.2], arc: 1.3 }, LOURD = { hit: [.53, .68], el: [.46, .62, 8.5], arc: .9, lourd: 1 };
 const GESTES = { coup: LEGER, coup2: LEGER, coup3: { ...LEGER, dg: 1.4, eq: 1.5, d: 1.18, arc: .95 }, lourd: LOURD, gcoup: LEGER, gcoup2: LEGER, glourd: LOURD, dcoup: LEGER, dcoup2: LEGER, dlourd: LOURD };
@@ -42,7 +42,7 @@ export const COMBATS = [
 // ================= état =================
 let J = null, on = false, SA = null, page = 0, combat = null, fin = 0, tl = 0, snap = true, arret = 0, charge_ = null;
 const DR = ['glaive', 'masse'], GA = ['ecu', 'glaive', 'masse', null];
-const p = { x: 0, y: 0, z: 0, a: 0, r: .35, mode: 'pied' }, EQ = Object.assign({ d: 'glaive', g: 'ecu', deux: 0 }, store.get('arene', {}));
+const p = { x: 0, y: 0, z: 0, a: 0, r: .35, mode: 'pied' }, EQ = Object.assign({ d: 'glaive', g: 'ecu', deux: 0, dos: 0 }, store.get('arene', {}));
 if (!DR.includes(EQ.d)) EQ.d = 'glaive'; if (!GA.includes(EQ.g)) EQ.g = 'ecu';
 const M = { S: { q: 0 }, p, ens: [], play: true, pause: false, boss: null, dial: null, course: null, monture: null, VIE: null };
 let bal = [], parts = [], taches = [], tenu = { d: 0, g: 0 }, tenuT = { d: 0, g: 0 }, ST = {}, T = 0;
@@ -90,7 +90,7 @@ const garde_ = () => store.set('arene', EQ);
 
 function heros(dt) {
   p.inv = Math.max(0, p.inv - dt); recul(p, dt, 8); p.enT -= dt;
-  if (p.enT <= 0 && !(p.act?.k)) p.en = Math.min(REGLES.endurance, p.en + dt * (p.garde ? REGLES.regainGarde : REGLES.regain));
+  if (p.enT <= 0 && !p.act?.k && !p.garde) p.en = Math.min(REGLES.endurance, p.en + dt * REGLES.regain); /* rien ne remonte tant qu'on se protège */
   if (p.vise && p.vise.pv <= 0) p.vise = null; if (p.tampon && (p.tampon.t -= dt) <= 0) p.tampon = null;
   const A = p.act; if (A) {
     A.t += dt; const u = A.t / A.d, k = A.k;
@@ -124,8 +124,10 @@ function heros(dt) {
 // ================= coups donnés et reçus =================
 const etourdit = (e, t) => { e.etourdi = Math.max(e.etourdi || 0, t); e.e = 'suit'; e.te = .3; e.k = null; e.suite = null; e.eq_ = 0; e.ouvert = 1; e.presse = 0; son.etourdi(e.x, e.z); };
 const pare = e => e.def.pare && !(e.etourdi > 0) && ['suit', 'pare'].includes(e.e);
+// ennemi de dos : il ne sait pas qu'on est là, jusqu'à un coup, un passage devant lui ou une course trop près
+const alerte = () => { for (const e of vifs()) if (e.e === 'guet') { e.e = 'suit'; e.te = .45 + rnd() * .4; e.bar = 2; } };
 function touche(e, dg, a, o) {
-  if (e.pv <= 0) return; const face = Math.abs(wrap(e.a - (a + Math.PI))) < 1.2, bx = e.x - sin(e.a) * .6, bz = e.z - cos(e.a) * .6;
+  if (e.pv <= 0) return; alerte(); const face = Math.abs(wrap(e.a - (a + Math.PI))) < 1.2, bx = e.x - sin(e.a) * .6, bz = e.z - cos(e.a) * .6;
   if (!o.crit && face && pare(e)) {
     if (e.presse >= 2 && !o.lourd) { // trop pressé : il pare et riposte
       e.presse = 0; ST.punis++; son.parade(); eclats(bx, 1.4, bz, 18, [1, .95, .7]); onde(e.x, e.z, [1, .5, .3], 2.6); freine(.12); secoue(.5); agit('brise', .85); p.tampon = null; p.garde = 0; pousse(p, a + Math.PI, 3); dit('Il a paré : trop pressé'); attaque(e, { ...e.def.atq.find(k => k.n === 'estoc'), arme: .42 }); return; }
@@ -142,7 +144,7 @@ function touche(e, dg, a, o) {
 function blesse(dg, a, o = {}) { // a : direction du coup ; o.src : l'assaillant
   if (p.inv > 0 || p.mort || fin) { if (p.act?.n === 'roulade') ST.esquives++; return 0; } const face = Math.abs(wrap(p.a - (a + Math.PI))) < 1.25, e = o.src, B = EQ.deux ? DEUX : ARMES.ecu, bx = p.x - sin(p.a) * .7, bz = p.z - cos(p.a) * .7;
   if (p.garde && face) {
-    if (T - p.gt < (EQ.deux ? REGLES.parade2 : REGLES.parade)) { ST.parades++; son.parade(); eclats(bx, 1.4, bz, 18, [1, .95, .7]); onde(p.x, p.z, [1, .95, .7], 3.2); freine(.16); secoue(.5); p.en = Math.min(REGLES.endurance, p.en + 20); p.inv = .25; if (e && !o.trait) etourdit(e, REGLES.etourdiParade); dit('Parade'); return 2; }
+    if (!EQ.deux && T - p.gt < REGLES.parade) { /* seul le bouclier pare */ ST.parades++; son.parade(); eclats(bx, 1.4, bz, 18, [1, .95, .7]); onde(p.x, p.z, [1, .95, .7], 3.2); freine(.16); secoue(.5); p.inv = .25; if (e && !o.trait) etourdit(e, REGLES.etourdiParade); dit('Parade'); return 2; }
     depense(dg * B.bloc * (o.lourd ? 1.2 : 1)); if (B.fuite) p.pv -= dg * B.fuite; pousse(p, a, o.lourd ? 7 : 3.5); secoue(o.lourd ? .5 : .28); freine(.05); eclats(bx, 1.3, bz, 8, [1, .85, .55]); p.inv = .1; ST.bloques++;
     if (p.en <= 0) { agit('brise', 1.1); p.garde = 0; p.tampon = null; son.brise_(); dit('Garde brisée'); } else { agit(EQ.deux ? 'dimpact' : 'impact', .28); son.bloc(undefined, undefined, o.lourd); } if (p.pv <= 0) meurt(); return 1; }
   p.pv -= dg; ST.recus++; p.inv = .55; E.mal = .8; secoue(o.lourd ? .9 : .5); freine(.08); pousse(p, a, o.kb ?? (o.lourd ? 9 : 5)); sang(p, a, 8); p.tampon = null; son.aie(); if (p.pv <= 0) return meurt(); if (!(p.act?.k?.lourd && p.act.t / p.act.d > .35)) { agit('mal', .40); p.dern = null; } return 0;
@@ -164,6 +166,7 @@ function ennemis(dt) {
     if (e.e === 'mal' || e.e === 'pare') { if (e.te <= 0) { const v = e.e === 'pare'; e.e = 'suit'; e.te = v ? .7 + rnd() * .5 : .15 + rnd() * .3; if (v && e.presse < 2 && D < 3 && rnd() < .18) attaque(e, d.atq[0]); } return true; }
     if (e.e === 'bond') { e.bouge = 6; e.ph -= dt * 7; va(e, A + Math.PI, dt * 8.5); if (rnd() < dt * 20) poussiere(e, 1); if (e.te <= 0) { e.e = 'suit'; e.te = .25 + rnd() * .3; } return true; }
     if (p.mort || fin) { e.e = 'suit'; return true; }
+    if (e.e === 'guet') { if (D < 7 && Math.abs(wrap(A - e.a)) < 1.1 || D < 4.5 && (p.v > 5 || p.act?.n === 'roulade')) { alerte(); son.vise(); dit('Repérée'); } return true; }
     if (e.e === 'vise') { const t = d.tir; if (e.te > t.fige) tourne(ang(p.x - e.x + (p.wx || 0) * .12, p.z - e.z + (p.wz || 0) * .12), 9); else if (!e.lueur) { e.lueur = 1; e.eclat = .2; } if (e.te <= 0) { bal.push({ x: e.x - sin(e.a) * .8, z: e.z - cos(e.a) * .8, y: 1.35, a: e.a, v: t.v, t: 1.6, dg: t.dg, src: e }); son.bruit(2400, .05, .9, 0, { type: 'highpass' }); son.bruit(500, .14, .8, 0, { type: 'lowpass' }); e.e = 'tire'; e.te = .28; } return true; }
     if (e.e === 'tire') { if (e.te <= 0) { e.e = 'rech'; e.te = d.tir.rech; } return true; }
     if (e.e === 'rech') { if (e.te <= 0) { e.e = 'suit'; e.te = .25; e.arme_ = 1; } return true; }
@@ -185,7 +188,7 @@ function traits(dt) { bal = bal.filter(b => { b.t -= dt; for (let i = 0; i < 4; 
 const pose = () => { const A = p.act, w8 = v => ((Math.floor(p.ph * v) % 8) + 8) % 8, dx = EQ.deux ? 'd' : ''; if (A) return [A.n, Math.min(.99, A.n === 'chute' ? A.t / .7 : A.t / A.d)]; if (p.garde) return [dx + (p.v > .3 ? 'gmarche' : 'garde'), p.v > .3 ? w8(2.2) : Math.floor(T * 1.8) % 2]; if (p.v > 5.8) return ['course', w8(1.55)]; if (p.v > .3) return [dx + 'marche', w8(1.9)]; return [dx + 'idle', Math.floor(T * (EQ.deux ? 1.6 : 3)) % (EQ.deux ? 2 : 4)]; };
 // le corps, puis les armes par-dessus ; la main la plus proche de la caméra se dessine en dernier
 function dessineHeros(o = {}) { const [n, i] = pose(), G = armeG(), droiteDevant = -cos(p.a) - sin(p.a) > 0, l = [EQ.d + '_d', G && G + '_g']; if (!droiteDevant) l.reverse(); for (const s of ['corps', ...l]) if (s && E.at[s]?.an[n]) SP(s, n, i, p.a, p.x, 0, p.z, o); }
-const poseE = e => { const d = e.def, w8 = ((Math.floor(e.ph * 1.9) % 8) + 8) % 8, deux = Math.floor(T * 2 + e.hx) % 2; if (e.e === 'mort') return ['chute', Math.min(.99, e.te / .9)]; if (e.etourdi > 0) return ['etourdi', Math.floor(T * 3) % 2]; if (e.fige > 0) return ['mal', 0]; if (e.e === 'mal') return ['mal', 0]; if (e.e === 'pare') return ['tient', e.te > .15 ? 1 : 0]; if (e.e === 'vise') return ['vise', deux]; if (e.e === 'tire') return ['tire', e.te > .18 ? 0 : 1]; if (e.e === 'rech') return ['rech', clamp(1 - e.te / d.tir.rech, 0, .99)]; if (e.e === 'arme') return [e.k.n, Math.min(.40, (1 - e.te / e.arme) * .52)]; if (e.e === 'frappe') return [e.k.n, Math.min(.72, .46 + (1 - e.te / e.k.frappe) * .26)]; if (e.e === 'repos' && e.k && e.te > e.rep * .4) return [e.k.n, Math.min(.99, .72 + (1 - e.te / e.rep) * .45)]; if (e.bouge) return [d.pare ? 'tmarche' : d.tir && dist(e) > 5 ? 'vmarche' : e.bouge > 4.4 && E.at[d.s].an.course ? 'course' : 'marche', w8]; return [d.pare ? 'tient' : d.tir ? 'vise' : 'idle', deux]; };
+const poseE = e => { const d = e.def, w8 = ((Math.floor(e.ph * 1.9) % 8) + 8) % 8, deux = Math.floor(T * 2 + e.hx) % 2; if (e.e === 'mort') return ['chute', Math.min(.99, e.te / .9)]; if (e.etourdi > 0) return ['etourdi', Math.floor(T * 3) % 2]; if (e.e === 'guet' && !(e.fige > 0)) return ['idle', deux]; if (e.fige > 0) return ['mal', 0]; if (e.e === 'mal') return ['mal', 0]; if (e.e === 'pare') return ['tient', e.te > .15 ? 1 : 0]; if (e.e === 'vise') return ['vise', deux]; if (e.e === 'tire') return ['tire', e.te > .18 ? 0 : 1]; if (e.e === 'rech') return ['rech', clamp(1 - e.te / d.tir.rech, 0, .99)]; if (e.e === 'arme') return [e.k.n, Math.min(.40, (1 - e.te / e.arme) * .52)]; if (e.e === 'frappe') return [e.k.n, Math.min(.72, .46 + (1 - e.te / e.k.frappe) * .26)]; if (e.e === 'repos' && e.k && e.te > e.rep * .4) return [e.k.n, Math.min(.99, .72 + (1 - e.te / e.rep) * .45)]; if (e.bouge) return [d.pare ? 'tmarche' : d.tir && dist(e) > 5 ? 'vmarche' : e.bouge > 4.4 && E.at[d.s].an.course ? 'course' : 'marche', w8]; return [d.pare ? 'tient' : d.tir ? 'vise' : 'idle', deux]; };
 const SCENE = {
   ombres(sh) {
     for (const [x, z, r] of taches) sh(x, 0, z, r, r * .5, .26, .03, .04, .55);
@@ -223,19 +226,19 @@ let vuH = ''; function hud(force) {
   mets('ar-g', '2', EQ.g ? ARMES[EQ.g].n : 'Rien', 'Main gauche', EQ.deux); mets('ar-d', '1', ARMES[EQ.d].n, 'Main droite'); mets('ar-2', 'A', EQ.deux ? 'À deux mains' : 'À une main', 'Prise'); mets('ar-p', 'H', 'Posca : ' + p.posca, 'Soin', !p.posca);
   $('ar-i').textContent = `Clic gauche : ${ARMES[EQ.d].n.toLowerCase()}, maintenir pour un coup lourd · Clic droit : ${EQ.deux ? 'garde' : EQ.g === 'ecu' ? 'bouclier' : EQ.g ? ARMES[EQ.g].n.toLowerCase() + ' de la main gauche' : 'rien'} · Espace : roulade · Tab : verrouiller · Échap : menu`;
 }
-const TOUCHES = [['Z Q S D', 'Se déplacer, Maj pour courir'], ['Clic gauche', 'Main droite. Maintenir : coup lourd'], ['Clic droit', 'Main gauche : bouclier levé, ou deuxième arme'], ['Espace', 'Roulade, invincible au début'], ['Tab ou F', 'Verrouiller un ennemi'], ['X ou molette', 'Changer de cible'], ['1 et 2', 'Changer d’arme, main droite et main gauche'], ['A', 'Tenir l’arme de droite à deux mains'], ['H', 'Boire la posca'], ['R', 'Recommencer le combat']];
-const CONSEILS = 'Lève le bouclier juste avant l’impact pour parer : l’ennemi s’ouvre, frappe-le pour un coup critique. Verrouille un ennemi et passe dans son dos : même effet. Contre le prétorien, deux coups de suite au plus : quand sa lame brille, attends ou frappe lourd.';
+const TOUCHES = [['Z Q S D', 'Se déplacer, Maj pour courir'], ['Clic gauche', 'Main droite. Maintenir : coup lourd'], ['Clic droit', 'Bouclier, ou deuxième arme. À deux mains : garde avec l’arme'], ['Espace', 'Roulade, invincible au début'], ['Tab ou F', 'Verrouiller un ennemi'], ['X ou molette', 'Changer de cible'], ['1 et 2', 'Changer d’arme, main droite et main gauche'], ['A', 'Tenir l’arme de droite à deux mains'], ['H', 'Boire la posca'], ['R', 'Recommencer le combat']];
+const CONSEILS = 'Lève le bouclier juste avant l’impact pour parer : l’ennemi s’ouvre, frappe-le pour un coup critique. Verrouille un ennemi et passe dans son dos : même effet. À deux mains, l’arme protège mal et ne pare pas. L’endurance ne remonte jamais pendant que tu te protèges. Contre le prétorien, deux coups de suite au plus : quand sa lame brille, attends ou frappe lourd.';
 function menu(v, bilan) {
   page = v; M.pause = !!v; const m = $('ar-m'); m.hidden = !v; if (!v) { E.canvas.focus(); return; } for (const k in K()) K()[k] = 0; lache('d'); lache('g');
   const c = m.querySelector('.corps'), h = (n, t) => { const e = document.createElement(n); e.textContent = t; return e; }, liste = l => { const d = document.createElement('div'); d.className = 'l'; d.append(...l); return d; };
   const arme = (m_, l) => liste(l.map(k => bouton(k ? ARMES[k].n : 'Rien', '', () => { EQ[m_] = k; if (m_ === 'g') EQ.deux = 0; garde_(); hud(1); menu(1, bilan); }, { on: EQ[m_] === k && !(m_ === 'g' && EQ.deux) })));
   const dl = document.createElement('dl'); for (const [k, t] of TOUCHES) { const d = document.createElement('div'), a = document.createElement('dt'), b = h('kbd', k); a.append(b); d.append(a, h('dd', t)); dl.append(d); }
   const bas = document.createElement('div'); bas.className = 'bas'; if (combat && !fin) bas.append(bouton('Reprendre', '', () => menu(0), { c: 'fort' })); bas.append(bouton('Retour à l’écran titre', '', quitte));
-  c.replaceChildren(h('h2', bilan ? bilan.t : 'Arène d’essai'), ...(bilan ? [h('p', bilan.d)] : []), h('h3', bilan ? 'Rejouer, ou changer d’adversaire' : 'Adversaire'), liste(COMBATS.map(k => bouton(k.n, k.d, () => lanceCombat(k), { on: k === combat }))), h('h3', 'Main droite'), arme('d', DR), h('h3', 'Main gauche'), arme('g', GA), ...(touch ? [] : [h('h3', 'Touches'), dl]), h('p', CONSEILS), bas); m.scrollTop = 0; (c.querySelector('.l button[aria-pressed=true]') || c.querySelector('.l button')).focus({ preventScroll: true });
+  c.replaceChildren(h('h2', bilan ? bilan.t : 'Arène d’essai'), ...(bilan ? [h('p', bilan.d)] : []), h('h3', 'Au début du combat'), liste([[0, 'De face', 'Il t’attend.'], [1, 'De dos', 'Il ne t’a pas vue : approche sans courir.']].map(([k, n, d]) => bouton(n, d, () => { EQ.dos = k; garde_(); menu(1, bilan); }, { on: +!!EQ.dos === k }))), h('h3', bilan ? 'Rejouer, ou changer d’adversaire' : 'Adversaire'), liste(COMBATS.map(k => bouton(k.n, k.d, () => lanceCombat(k), { on: k === combat }))), h('h3', 'Main droite'), arme('d', DR), h('h3', 'Main gauche'), arme('g', GA), ...(touch ? [] : [h('h3', 'Touches'), dl]), h('p', CONSEILS), bas); m.scrollTop = 0; (c.querySelector('.l button[aria-pressed=true]') || c.querySelector('.l button')).focus({ preventScroll: true });
 }
 const place = () => { Object.assign(p, { x: SA.x + 3.2, z: SA.z + 2.6, y: 0, v: 0, ph: 0, act: null, inv: 0, pv: REGLES.pv, en: REGLES.endurance, enT: 0, garde: 0, gv: 0, gt: -9, kx: 0, kz: 0, vise: null, tampon: null, dern: null, posca: REGLES.posca, mort: 0, essouf: 0 }); p.a = ang(-1, -1); };
 function lanceCombat(k) {
-  combat = k; fin = 0; place(); bal = []; parts = []; taches = []; ST = { t: 0, donnes: 0, recus: 0, parades: 0, bloques: 0, esquives: 0, critiques: 0, roulades: 0, punis: 0 }; const n = k.l.length; M.ens = k.l.map((t, i) => { const a = ang(-1, -1) + (i - (n - 1) / 2) * .75, D = ENNEMIS[t].tir ? 6.5 : 4.4, x = SA.x - sin(a) * D, z = SA.z - cos(a) * D, d = ENNEMIS[t]; return { t, def: d, x, z, y: 0, haut: 0, vu: 1, a: ang(p.x - x, p.z - z), pv: d.pv, ph: rnd() * 8, e: 'suit', te: 1.1 + i * .5 + rnd() * .4, hx: rnd() * 9 }; });
+  combat = k; fin = 0; place(); bal = []; parts = []; taches = []; ST = { t: 0, donnes: 0, recus: 0, parades: 0, bloques: 0, esquives: 0, critiques: 0, roulades: 0, punis: 0 }; const n = k.l.length; M.ens = k.l.map((t, i) => { const a = ang(-1, -1) + (i - (n - 1) / 2) * .75, D = ENNEMIS[t].tir ? 6.5 : 4.4, x = SA.x - sin(a) * D, z = SA.z - cos(a) * D, d = ENNEMIS[t]; return { t, def: d, x, z, y: 0, haut: 0, vu: 1, a: ang(p.x - x, p.z - z) + (EQ.dos ? Math.PI : 0), pv: d.pv, ph: rnd() * 8, e: EQ.dos ? 'guet' : 'suit', te: 1.1 + i * .5 + rnd() * .4, hx: rnd() * 9 }; });
   snap = true; hud(1); menu(0); dit(k.n);
 }
 const termine = gagne => { fin = gagne ? 1.7 : 2.0; M.gagne = gagne; };
