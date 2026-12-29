@@ -127,6 +127,16 @@ Propositions de Claude, à juger en jouant :
 - Un voyou touché trois fois de suite se dégage d'un bond.
 - L'arbalétrier trace une ligne au sol avant de tirer et met plus de deux secondes à recharger.
 
+**Maîtres mots du combat** (Théo, 29 décembre 2026) : **impact, satisfaisant, lourdeur, et une touche de brutal**. Les bruitages y comptent beaucoup, comme dans un Souls, pour les armes tranchantes comme contondantes. La lourdeur actuelle lui convient : ne pas y toucher, la garder en tête.
+
+Ce que Claude en a tiré, à juger en jouant :
+- **Un coup est un empilement :** une attaque très brève, un corps, un grave, une traîne. La lame claque et déchire, la masse est sourde et fait craquer l'os, l'armure ajoute du métal.
+- **Tout tombe au même instant :** le son, l'éclair, le sang et l'arrêt. L'air siffle juste avant.
+- **Plus le coup est fort, plus tout grandit :** arrêt, secousse, recul, sang. Pendant l'arrêt, le corps touché vibre et le sang jaillit.
+- **Le silence sert l'impact :** la musique s'efface un instant avant un coup lourd et au moment d'un choc.
+- **Le coup critique a deux temps :** la lame entre, puis ressort. Le dernier ennemi tombe un peu plus lentement.
+- **Jamais deux fois la même prise de suite.**
+
 Pas encore là : concentration et techniques, lance, dague et arc du joueur, armures, qualité des armes, discrétion, arbalétrier posté en hauteur.
 
 ### Boss

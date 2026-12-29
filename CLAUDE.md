@@ -45,6 +45,7 @@ Les images finies (`rome/out/monde/`) sont dans le dépôt : le jeu démarre tou
 | `out/js/son.js`, `auto.js`, `musique.js` | Bruitages, moteur de la voiture, musique |
 | `out/js/arene.js` | Arène d'essai du nouveau combat, ouverte depuis l'écran titre ; réglages en tête de fichier |
 | `src/arene.mjs`, `arene.py` | Images de l'arène : le corps du héros et chaque arme sont des planches séparées |
+| `bruits.py` | Bruitages du combat : monte de vrais enregistrements du domaine public dans `out/son/` (sources dans `out/son/SOURCES.txt`) |
 | `src/*.mjs` | Modèles de la ville, des pièces et des personnages |
 | `cuire.py`, `sprites.py`, `proc.py`, `pj.py` | Fabrication des images |
 
