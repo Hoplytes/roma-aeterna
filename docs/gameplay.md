@@ -106,6 +106,39 @@ Liste acceptée par Théo le 28 décembre 2026 comme point de départ, à modifi
 
 Proposition de Claude pour un premier essai : voyou, vigile, prétorien, arbalétrier et loup.
 
+### Arène d'essai
+Demandée par Théo le 28 décembre 2026, pour savoir si le combat est agréable avant de l'étendre au jeu. Elle s'ouvre depuis l'écran titre. Dessins provisoires, sons du jeu actuel. À essayer par Théo.
+
+- **Ce qu'on y trouve :** glaive et masse dans la main droite ; bouclier, glaive, masse ou rien dans la gauche ; l'arme de droite à deux mains. Voyou (barre ou dague), prétorien, arbalétrier, seuls ou ensemble.
+- **Vérifié dans le code :** le héros et ses armes sont dessinés séparément et superposés. Toute combinaison est possible sans redessiner le héros.
+
+Décisions de Théo après son premier essai, 29 décembre 2026 :
+- **Garde à deux mains :** clic droit met l'arme devant soi. Elle protège bien moins qu'un bouclier et ne permet jamais de parer.
+- **Endurance :** elle ne remonte pas tant qu'on se protège. Elle ne peut que baisser, à chaque coup bloqué.
+- **Ennemi de dos :** l'arène permet de commencer un combat avec l'adversaire de dos.
+
+Propositions de Claude, à juger en jouant :
+- À deux mains, un coup bloqué fait encore 45 % de ses dégâts et coûte presque deux fois plus d'endurance qu'au bouclier.
+- Un ennemi de dos remarque le joueur s'il court ou roule tout près, passe devant lui, ou frappe. L'alerte vaut pour tout le groupe.
+- Une parade au bouclier ne rend plus d'endurance, pour suivre la règle ci-dessus.
+- Avec deux armes, pas de garde : on esquive.
+- Une parade réussie, ou un choc trop fort, ouvre l'ennemi à un coup critique. Une flèche parée repart vers le tireur.
+- Le prétorien bloque deux coups de face, sa lame brille, puis il pare le troisième et riposte. Un coup lourd ne peut pas être paré.
+- Un voyou touché trois fois de suite se dégage d'un bond.
+- L'arbalétrier trace une ligne au sol avant de tirer et met plus de deux secondes à recharger.
+
+**Maîtres mots du combat** (Théo, 29 décembre 2026) : **impact, satisfaisant, lourdeur, et une touche de brutal**. Les bruitages y comptent beaucoup, comme dans un Souls, pour les armes tranchantes comme contondantes. La lourdeur actuelle lui convient : ne pas y toucher, la garder en tête.
+
+Ce que Claude en a tiré, à juger en jouant :
+- **Un coup est un empilement :** une attaque très brève, un corps, un grave, une traîne. La lame claque et déchire, la masse est sourde et fait craquer l'os, l'armure ajoute du métal.
+- **Tout tombe au même instant :** le son, l'éclair, le sang et l'arrêt. L'air siffle juste avant.
+- **Plus le coup est fort, plus tout grandit :** arrêt, secousse, recul, sang. Pendant l'arrêt, le corps touché vibre et le sang jaillit.
+- **Le silence sert l'impact :** la musique s'efface un instant avant un coup lourd et au moment d'un choc.
+- **Le coup critique a deux temps :** la lame entre, puis ressort. Le dernier ennemi tombe un peu plus lentement.
+- **Jamais deux fois la même prise de suite.**
+
+Pas encore là : concentration et techniques, lance, dague et arc du joueur, armures, qualité des armes, discrétion, arbalétrier posté en hauteur.
+
 ### Boss
 Liste gardée par Théo le 28 décembre 2026 comme point de départ, à revoir plus tard. Seule la mort de Cassian de la main du joueur est déjà dans `histoire.md`.
 
